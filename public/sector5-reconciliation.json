@@ -1,0 +1,2839 @@
+[
+  {
+    "plotId": "5-4",
+    "plotNumber": 4,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6155",
+    "labelMethod": "visual source review",
+    "inventoryArea": 3273,
+    "issues": []
+  },
+  {
+    "plotId": "5-5",
+    "plotNumber": 5,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6154",
+    "labelMethod": "visual source review",
+    "inventoryArea": 3864,
+    "issues": []
+  },
+  {
+    "plotId": "5-7",
+    "plotNumber": 7,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6152",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2045,
+    "issues": []
+  },
+  {
+    "plotId": "5-8",
+    "plotNumber": 8,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6153",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1786,
+    "issues": []
+  },
+  {
+    "plotId": "5-27",
+    "plotNumber": 27,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5868",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1489,
+    "issues": []
+  },
+  {
+    "plotId": "5-29",
+    "plotNumber": 29,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5870",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2015,
+    "issues": []
+  },
+  {
+    "plotId": "5-31",
+    "plotNumber": 31,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5925",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2163,
+    "issues": []
+  },
+  {
+    "plotId": "5-32",
+    "plotNumber": 32,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5926",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2157,
+    "issues": []
+  },
+  {
+    "plotId": "5-33",
+    "plotNumber": 33,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5927",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2383,
+    "issues": []
+  },
+  {
+    "plotId": "5-34",
+    "plotNumber": 34,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5928",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2464,
+    "issues": []
+  },
+  {
+    "plotId": "5-35",
+    "plotNumber": 35,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5929",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2655,
+    "issues": []
+  },
+  {
+    "plotId": "5-36",
+    "plotNumber": 36,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5930",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2887,
+    "issues": []
+  },
+  {
+    "plotId": "5-37",
+    "plotNumber": 37,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5931",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3134,
+    "issues": []
+  },
+  {
+    "plotId": "5-38",
+    "plotNumber": 38,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5932",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3545,
+    "issues": []
+  },
+  {
+    "plotId": "5-39",
+    "plotNumber": 39,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5933",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1722,
+    "issues": []
+  },
+  {
+    "plotId": "5-40",
+    "plotNumber": 40,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5934",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2238,
+    "issues": []
+  },
+  {
+    "plotId": "5-41",
+    "plotNumber": 41,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5935",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3418,
+    "issues": []
+  },
+  {
+    "plotId": "5-42",
+    "plotNumber": 42,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5947",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1454,
+    "issues": []
+  },
+  {
+    "plotId": "5-46",
+    "plotNumber": 46,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5936",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1614,
+    "issues": []
+  },
+  {
+    "plotId": "5-47",
+    "plotNumber": 47,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5937",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1049,
+    "issues": []
+  },
+  {
+    "plotId": "5-48",
+    "plotNumber": 48,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5938",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1049,
+    "issues": []
+  },
+  {
+    "plotId": "5-49",
+    "plotNumber": 49,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5939",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1049,
+    "issues": []
+  },
+  {
+    "plotId": "5-53",
+    "plotNumber": 53,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5943",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2631,
+    "issues": []
+  },
+  {
+    "plotId": "5-54",
+    "plotNumber": 54,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5923",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2902,
+    "issues": []
+  },
+  {
+    "plotId": "5-55",
+    "plotNumber": 55,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5922",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2080,
+    "issues": []
+  },
+  {
+    "plotId": "5-56",
+    "plotNumber": 56,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5913",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2630,
+    "issues": []
+  },
+  {
+    "plotId": "5-58",
+    "plotNumber": 58,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5915",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2012,
+    "issues": []
+  },
+  {
+    "plotId": "5-59",
+    "plotNumber": 59,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5916",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1843,
+    "issues": []
+  },
+  {
+    "plotId": "5-60",
+    "plotNumber": 60,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5917",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1642,
+    "issues": []
+  },
+  {
+    "plotId": "5-61",
+    "plotNumber": 61,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5918",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1459,
+    "issues": []
+  },
+  {
+    "plotId": "5-65",
+    "plotNumber": 65,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5881",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1506,
+    "issues": []
+  },
+  {
+    "plotId": "5-73",
+    "plotNumber": 73,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5897",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1356,
+    "issues": []
+  },
+  {
+    "plotId": "5-88",
+    "plotNumber": 88,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5898",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1356,
+    "issues": []
+  },
+  {
+    "plotId": "5-89",
+    "plotNumber": 89,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5896",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1356,
+    "issues": []
+  },
+  {
+    "plotId": "5-96",
+    "plotNumber": 96,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5882",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3686,
+    "issues": []
+  },
+  {
+    "plotId": "5-98",
+    "plotNumber": 98,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5874",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1636,
+    "issues": []
+  },
+  {
+    "plotId": "5-101",
+    "plotNumber": 101,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5880",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2755,
+    "issues": []
+  },
+  {
+    "plotId": "5-102",
+    "plotNumber": 102,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5879",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2259,
+    "issues": []
+  },
+  {
+    "plotId": "5-103",
+    "plotNumber": 103,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5877",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1636,
+    "issues": []
+  },
+  {
+    "plotId": "5-106",
+    "plotNumber": 106,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5871",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2045,
+    "issues": []
+  },
+  {
+    "plotId": "5-114",
+    "plotNumber": 114,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5721",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-115",
+    "plotNumber": 115,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5720",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-158",
+    "plotNumber": 158,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5659",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2290,
+    "issues": []
+  },
+  {
+    "plotId": "5-161",
+    "plotNumber": 161,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5647",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2167,
+    "issues": []
+  },
+  {
+    "plotId": "5-162",
+    "plotNumber": 162,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5648",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2167,
+    "issues": []
+  },
+  {
+    "plotId": "5-163",
+    "plotNumber": 163,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5649",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2167,
+    "issues": []
+  },
+  {
+    "plotId": "5-164",
+    "plotNumber": 164,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5650",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2167,
+    "issues": []
+  },
+  {
+    "plotId": "5-165",
+    "plotNumber": 165,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5651",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2167,
+    "issues": []
+  },
+  {
+    "plotId": "5-166",
+    "plotNumber": 166,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5652",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2167,
+    "issues": []
+  },
+  {
+    "plotId": "5-167",
+    "plotNumber": 167,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5653",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2167,
+    "issues": []
+  },
+  {
+    "plotId": "5-168",
+    "plotNumber": 168,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5654",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2167,
+    "issues": []
+  },
+  {
+    "plotId": "5-169",
+    "plotNumber": 169,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5655",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2167,
+    "issues": []
+  },
+  {
+    "plotId": "5-170",
+    "plotNumber": 170,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5656",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2167,
+    "issues": []
+  },
+  {
+    "plotId": "5-171",
+    "plotNumber": 171,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5657",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2167,
+    "issues": []
+  },
+  {
+    "plotId": "5-173",
+    "plotNumber": 173,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5967",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2411,
+    "issues": []
+  },
+  {
+    "plotId": "5-192",
+    "plotNumber": 192,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5704",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1404,
+    "issues": []
+  },
+  {
+    "plotId": "5-193",
+    "plotNumber": 193,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5716",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2556,
+    "issues": []
+  },
+  {
+    "plotId": "5-196",
+    "plotNumber": 196,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5710",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1636,
+    "issues": []
+  },
+  {
+    "plotId": "5-197",
+    "plotNumber": 197,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5708",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1636,
+    "issues": []
+  },
+  {
+    "plotId": "5-201",
+    "plotNumber": 201,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5709",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1636,
+    "issues": []
+  },
+  {
+    "plotId": "5-202",
+    "plotNumber": 202,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5711",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1636,
+    "issues": []
+  },
+  {
+    "plotId": "5-203",
+    "plotNumber": 203,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5713",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1636,
+    "issues": []
+  },
+  {
+    "plotId": "5-204",
+    "plotNumber": 204,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5715",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2945,
+    "issues": []
+  },
+  {
+    "plotId": "5-205",
+    "plotNumber": 205,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5949",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1821,
+    "issues": []
+  },
+  {
+    "plotId": "5-206",
+    "plotNumber": 206,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5948",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1963,
+    "issues": []
+  },
+  {
+    "plotId": "5-207",
+    "plotNumber": 207,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5950",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1885,
+    "issues": []
+  },
+  {
+    "plotId": "5-208",
+    "plotNumber": 208,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5951",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1815,
+    "issues": []
+  },
+  {
+    "plotId": "5-209",
+    "plotNumber": 209,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5952",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1661,
+    "issues": []
+  },
+  {
+    "plotId": "5-214",
+    "plotNumber": 214,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5957",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1173,
+    "issues": []
+  },
+  {
+    "plotId": "5-217",
+    "plotNumber": 217,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5960",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1022,
+    "issues": []
+  },
+  {
+    "plotId": "5-237",
+    "plotNumber": 237,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5995",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2290,
+    "issues": []
+  },
+  {
+    "plotId": "5-247",
+    "plotNumber": 247,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6015",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1079,
+    "issues": []
+  },
+  {
+    "plotId": "5-258",
+    "plotNumber": 258,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6006",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1472,
+    "issues": []
+  },
+  {
+    "plotId": "5-264",
+    "plotNumber": 264,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5994",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2290,
+    "issues": []
+  },
+  {
+    "plotId": "5-265",
+    "plotNumber": 265,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6023",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2290,
+    "issues": []
+  },
+  {
+    "plotId": "5-270",
+    "plotNumber": 270,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6033",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1472,
+    "issues": []
+  },
+  {
+    "plotId": "5-271",
+    "plotNumber": 271,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6035",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1472,
+    "issues": []
+  },
+  {
+    "plotId": "5-286",
+    "plotNumber": 286,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6034",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1472,
+    "issues": []
+  },
+  {
+    "plotId": "5-287",
+    "plotNumber": 287,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6032",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1472,
+    "issues": []
+  },
+  {
+    "plotId": "5-292",
+    "plotNumber": 292,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6022",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2290,
+    "issues": []
+  },
+  {
+    "plotId": "5-293",
+    "plotNumber": 293,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6051",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2290,
+    "issues": []
+  },
+  {
+    "plotId": "5-298",
+    "plotNumber": 298,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6061",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1472,
+    "issues": []
+  },
+  {
+    "plotId": "5-299",
+    "plotNumber": 299,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6063",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1472,
+    "issues": []
+  },
+  {
+    "plotId": "5-300",
+    "plotNumber": 300,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6065",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1079,
+    "issues": []
+  },
+  {
+    "plotId": "5-314",
+    "plotNumber": 314,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6062",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1453,
+    "issues": []
+  },
+  {
+    "plotId": "5-315",
+    "plotNumber": 315,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6060",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1453,
+    "issues": []
+  },
+  {
+    "plotId": "5-320",
+    "plotNumber": 320,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6050",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-321",
+    "plotNumber": 321,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6111",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1581,
+    "issues": []
+  },
+  {
+    "plotId": "5-328",
+    "plotNumber": 328,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6097",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1433,
+    "issues": []
+  },
+  {
+    "plotId": "5-329",
+    "plotNumber": 329,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6095",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1433,
+    "issues": []
+  },
+  {
+    "plotId": "5-330",
+    "plotNumber": 330,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6093",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 955,
+    "issues": []
+  },
+  {
+    "plotId": "5-336",
+    "plotNumber": 336,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6081",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2262,
+    "issues": []
+  },
+  {
+    "plotId": "5-337",
+    "plotNumber": 337,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6079",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2262,
+    "issues": []
+  },
+  {
+    "plotId": "5-338",
+    "plotNumber": 338,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6078",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1433,
+    "issues": []
+  },
+  {
+    "plotId": "5-339",
+    "plotNumber": 339,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6080",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1433,
+    "issues": []
+  },
+  {
+    "plotId": "5-346",
+    "plotNumber": 346,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6094",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1433,
+    "issues": []
+  },
+  {
+    "plotId": "5-347",
+    "plotNumber": 347,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6096",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1647,
+    "issues": []
+  },
+  {
+    "plotId": "5-355",
+    "plotNumber": 355,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6113",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2095,
+    "issues": []
+  },
+  {
+    "plotId": "5-356",
+    "plotNumber": 356,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6112",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1586,
+    "issues": []
+  },
+  {
+    "plotId": "5-357",
+    "plotNumber": 357,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6114",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1522,
+    "issues": []
+  },
+  {
+    "plotId": "5-358",
+    "plotNumber": 358,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6115",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1278,
+    "issues": []
+  },
+  {
+    "plotId": "5-359",
+    "plotNumber": 359,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6116",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1254,
+    "issues": []
+  },
+  {
+    "plotId": "5-360",
+    "plotNumber": 360,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6117",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1179,
+    "issues": []
+  },
+  {
+    "plotId": "5-361",
+    "plotNumber": 361,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6118",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1683,
+    "issues": []
+  },
+  {
+    "plotId": "5-362",
+    "plotNumber": 362,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6119",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2092,
+    "issues": []
+  },
+  {
+    "plotId": "5-363",
+    "plotNumber": 363,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6131",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1102,
+    "issues": []
+  },
+  {
+    "plotId": "5-364",
+    "plotNumber": 364,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6130",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1102,
+    "issues": []
+  },
+  {
+    "plotId": "5-365",
+    "plotNumber": 365,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6129",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1102,
+    "issues": []
+  },
+  {
+    "plotId": "5-366",
+    "plotNumber": 366,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6127",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1550,
+    "issues": []
+  },
+  {
+    "plotId": "5-370",
+    "plotNumber": 370,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6120",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1812,
+    "issues": []
+  },
+  {
+    "plotId": "5-375",
+    "plotNumber": 375,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6132",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1472,
+    "issues": []
+  },
+  {
+    "plotId": "5-376",
+    "plotNumber": 376,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6136",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1291,
+    "issues": []
+  },
+  {
+    "plotId": "5-377",
+    "plotNumber": 377,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6135",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1291,
+    "issues": []
+  },
+  {
+    "plotId": "5-378",
+    "plotNumber": 378,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6134",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1550,
+    "issues": []
+  },
+  {
+    "plotId": "5-379",
+    "plotNumber": 379,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6133",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3653,
+    "issues": []
+  },
+  {
+    "plotId": "5-380",
+    "plotNumber": 380,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6137",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3336,
+    "issues": []
+  },
+  {
+    "plotId": "5-381",
+    "plotNumber": 381,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6138",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2761,
+    "issues": []
+  },
+  {
+    "plotId": "5-382",
+    "plotNumber": 382,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5644",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1918,
+    "issues": []
+  },
+  {
+    "plotId": "5-383",
+    "plotNumber": 383,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5643",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2419,
+    "issues": []
+  },
+  {
+    "plotId": "5-384",
+    "plotNumber": 384,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5642",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1903,
+    "issues": []
+  },
+  {
+    "plotId": "5-385",
+    "plotNumber": 385,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5641",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1453,
+    "issues": []
+  },
+  {
+    "plotId": "5-386",
+    "plotNumber": 386,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5640",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2266,
+    "issues": []
+  },
+  {
+    "plotId": "5-387",
+    "plotNumber": 387,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5639",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2274,
+    "issues": []
+  },
+  {
+    "plotId": "5-388",
+    "plotNumber": 388,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5630",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1308,
+    "issues": []
+  },
+  {
+    "plotId": "5-389",
+    "plotNumber": 389,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5632",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1308,
+    "issues": []
+  },
+  {
+    "plotId": "5-390",
+    "plotNumber": 390,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5637",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1816,
+    "issues": []
+  },
+  {
+    "plotId": "5-391",
+    "plotNumber": 391,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5638",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1537,
+    "issues": []
+  },
+  {
+    "plotId": "5-392",
+    "plotNumber": 392,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5636",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2274,
+    "issues": []
+  },
+  {
+    "plotId": "5-397",
+    "plotNumber": 397,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5629",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2274,
+    "issues": []
+  },
+  {
+    "plotId": "5-398",
+    "plotNumber": 398,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5613",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1353,
+    "issues": []
+  },
+  {
+    "plotId": "5-405",
+    "plotNumber": 405,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5627",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1497,
+    "issues": []
+  },
+  {
+    "plotId": "5-406",
+    "plotNumber": 406,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5628",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2274,
+    "issues": []
+  },
+  {
+    "plotId": "5-414",
+    "plotNumber": 414,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5612",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2244,
+    "issues": []
+  },
+  {
+    "plotId": "5-415",
+    "plotNumber": 415,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5593",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1889,
+    "issues": []
+  },
+  {
+    "plotId": "5-424",
+    "plotNumber": 424,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5606",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2227,
+    "issues": []
+  },
+  {
+    "plotId": "5-425",
+    "plotNumber": 425,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5611",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1372,
+    "issues": []
+  },
+  {
+    "plotId": "5-426",
+    "plotNumber": 426,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5610",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1372,
+    "issues": []
+  },
+  {
+    "plotId": "5-427",
+    "plotNumber": 427,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5609",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1372,
+    "issues": []
+  },
+  {
+    "plotId": "5-428",
+    "plotNumber": 428,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5608",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1372,
+    "issues": []
+  },
+  {
+    "plotId": "5-429",
+    "plotNumber": 429,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5607",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1372,
+    "issues": []
+  },
+  {
+    "plotId": "5-430",
+    "plotNumber": 430,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5601",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1372,
+    "issues": []
+  },
+  {
+    "plotId": "5-432",
+    "plotNumber": 432,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5597",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1372,
+    "issues": []
+  },
+  {
+    "plotId": "5-433",
+    "plotNumber": 433,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5594",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2360,
+    "issues": []
+  },
+  {
+    "plotId": "5-434",
+    "plotNumber": 434,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5595",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1146,
+    "issues": []
+  },
+  {
+    "plotId": "5-437",
+    "plotNumber": 437,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5577",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1146,
+    "issues": []
+  },
+  {
+    "plotId": "5-439",
+    "plotNumber": 439,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5575",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1146,
+    "issues": []
+  },
+  {
+    "plotId": "5-440",
+    "plotNumber": 440,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5574",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2115,
+    "issues": []
+  },
+  {
+    "plotId": "5-446",
+    "plotNumber": 446,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5566",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1788,
+    "issues": []
+  },
+  {
+    "plotId": "5-447",
+    "plotNumber": 447,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5568",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1001,
+    "issues": []
+  },
+  {
+    "plotId": "5-450",
+    "plotNumber": 450,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5581",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1453,
+    "issues": []
+  },
+  {
+    "plotId": "5-454",
+    "plotNumber": 454,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5585",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1453,
+    "issues": []
+  },
+  {
+    "plotId": "5-455",
+    "plotNumber": 455,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5586",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-461",
+    "plotNumber": 461,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5564",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1162,
+    "issues": []
+  },
+  {
+    "plotId": "5-467",
+    "plotNumber": 467,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5552",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1162,
+    "issues": []
+  },
+  {
+    "plotId": "5-469",
+    "plotNumber": 469,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5548",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1162,
+    "issues": []
+  },
+  {
+    "plotId": "5-470",
+    "plotNumber": 470,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5546",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1453,
+    "issues": []
+  },
+  {
+    "plotId": "5-472",
+    "plotNumber": 472,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5542",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1533,
+    "issues": []
+  },
+  {
+    "plotId": "5-473",
+    "plotNumber": 473,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6147",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1377,
+    "issues": []
+  },
+  {
+    "plotId": "5-474",
+    "plotNumber": 474,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6146",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1481,
+    "issues": []
+  },
+  {
+    "plotId": "5-475",
+    "plotNumber": 475,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6145",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1908,
+    "issues": []
+  },
+  {
+    "plotId": "5-476",
+    "plotNumber": 476,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6144",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2690,
+    "issues": []
+  },
+  {
+    "plotId": "5-477",
+    "plotNumber": 477,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6143",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1240,
+    "issues": []
+  },
+  {
+    "plotId": "5-478",
+    "plotNumber": 478,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6142",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1395,
+    "issues": []
+  },
+  {
+    "plotId": "5-479",
+    "plotNumber": 479,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6141",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1395,
+    "issues": []
+  },
+  {
+    "plotId": "5-480",
+    "plotNumber": 480,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6140",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1550,
+    "issues": []
+  },
+  {
+    "plotId": "5-481",
+    "plotNumber": 481,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6139",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1453,
+    "issues": []
+  },
+  {
+    "plotId": "5-482",
+    "plotNumber": 482,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5543",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1162,
+    "issues": []
+  },
+  {
+    "plotId": "5-488",
+    "plotNumber": 488,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5555",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-493",
+    "plotNumber": 493,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5565",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-494",
+    "plotNumber": 494,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5540",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1162,
+    "issues": []
+  },
+  {
+    "plotId": "5-502",
+    "plotNumber": 502,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5524",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1162,
+    "issues": []
+  },
+  {
+    "plotId": "5-503",
+    "plotNumber": 503,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5522",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1453,
+    "issues": []
+  },
+  {
+    "plotId": "5-505",
+    "plotNumber": 505,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5518",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1162,
+    "issues": []
+  },
+  {
+    "plotId": "5-510",
+    "plotNumber": 510,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5527",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-517",
+    "plotNumber": 517,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5541",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1472,
+    "issues": []
+  },
+  {
+    "plotId": "5-527",
+    "plotNumber": 527,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5499",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1816,
+    "issues": []
+  },
+  {
+    "plotId": "5-537",
+    "plotNumber": 537,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5485",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2179,
+    "issues": []
+  },
+  {
+    "plotId": "5-538",
+    "plotNumber": 538,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5486",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2145,
+    "issues": []
+  },
+  {
+    "plotId": "5-539",
+    "plotNumber": 539,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5487",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2145,
+    "issues": []
+  },
+  {
+    "plotId": "5-542",
+    "plotNumber": 542,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5509",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2145,
+    "issues": []
+  },
+  {
+    "plotId": "5-545",
+    "plotNumber": 545,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5512",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2145,
+    "issues": []
+  },
+  {
+    "plotId": "5-548",
+    "plotNumber": 548,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5515",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2145,
+    "issues": []
+  },
+  {
+    "plotId": "5-549",
+    "plotNumber": 549,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5516",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3237,
+    "issues": []
+  },
+  {
+    "plotId": "5-551",
+    "plotNumber": 551,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5376",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1722,
+    "issues": []
+  },
+  {
+    "plotId": "5-558",
+    "plotNumber": 558,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5369",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2368,
+    "issues": []
+  },
+  {
+    "plotId": "5-579",
+    "plotNumber": 579,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5367",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1530,
+    "issues": []
+  },
+  {
+    "plotId": "5-617",
+    "plotNumber": 617,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5447",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1870,
+    "issues": []
+  },
+  {
+    "plotId": "5-643",
+    "plotNumber": 643,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5406",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2152,
+    "issues": []
+  },
+  {
+    "plotId": "5-677",
+    "plotNumber": 677,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5379",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2152,
+    "issues": []
+  },
+  {
+    "plotId": "5-678",
+    "plotNumber": 678,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5380",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2152,
+    "issues": []
+  },
+  {
+    "plotId": "5-679",
+    "plotNumber": 679,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5381",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2152,
+    "issues": []
+  },
+  {
+    "plotId": "5-680",
+    "plotNumber": 680,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5382",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2152,
+    "issues": []
+  },
+  {
+    "plotId": "5-681",
+    "plotNumber": 681,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5383",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2152,
+    "issues": []
+  },
+  {
+    "plotId": "5-683",
+    "plotNumber": 683,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5385",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2152,
+    "issues": []
+  },
+  {
+    "plotId": "5-684",
+    "plotNumber": 684,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5386",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2152,
+    "issues": []
+  },
+  {
+    "plotId": "5-685",
+    "plotNumber": 685,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5387",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2152,
+    "issues": []
+  },
+  {
+    "plotId": "5-686",
+    "plotNumber": 686,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5388",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1734,
+    "issues": []
+  },
+  {
+    "plotId": "5-708",
+    "plotNumber": 708,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5769",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1498,
+    "issues": []
+  },
+  {
+    "plotId": "5-718",
+    "plotNumber": 718,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5750",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1498,
+    "issues": []
+  },
+  {
+    "plotId": "5-719",
+    "plotNumber": 719,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5748",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1102,
+    "issues": []
+  },
+  {
+    "plotId": "5-720",
+    "plotNumber": 720,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5746",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2290,
+    "issues": []
+  },
+  {
+    "plotId": "5-728",
+    "plotNumber": 728,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5730",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-729",
+    "plotNumber": 729,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5770",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1453,
+    "issues": []
+  },
+  {
+    "plotId": "5-746",
+    "plotNumber": 746,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5804",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1453,
+    "issues": []
+  },
+  {
+    "plotId": "5-747",
+    "plotNumber": 747,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5805",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 968,
+    "issues": []
+  },
+  {
+    "plotId": "5-748",
+    "plotNumber": 748,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5803",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 968,
+    "issues": []
+  },
+  {
+    "plotId": "5-751",
+    "plotNumber": 751,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5797",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 968,
+    "issues": []
+  },
+  {
+    "plotId": "5-754",
+    "plotNumber": 754,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5791",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1372,
+    "issues": []
+  },
+  {
+    "plotId": "5-756",
+    "plotNumber": 756,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5787",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1372,
+    "issues": []
+  },
+  {
+    "plotId": "5-757",
+    "plotNumber": 757,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5785",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-764",
+    "plotNumber": 764,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5771",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-766",
+    "plotNumber": 766,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5807",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-767",
+    "plotNumber": 767,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5808",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-768",
+    "plotNumber": 768,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5809",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-772",
+    "plotNumber": 772,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5813",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-773",
+    "plotNumber": 773,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5814",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-774",
+    "plotNumber": 774,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5815",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-775",
+    "plotNumber": 775,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5816",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2260,
+    "issues": []
+  },
+  {
+    "plotId": "5-776",
+    "plotNumber": 776,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5817",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 4402,
+    "issues": []
+  },
+  {
+    "plotId": "5-777",
+    "plotNumber": 777,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5818",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3502,
+    "issues": []
+  },
+  {
+    "plotId": "5-778",
+    "plotNumber": 778,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5831",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1550,
+    "issues": []
+  },
+  {
+    "plotId": "5-787",
+    "plotNumber": 787,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5822",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1463,
+    "issues": []
+  },
+  {
+    "plotId": "5-792",
+    "plotNumber": 792,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5834",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1372,
+    "issues": []
+  },
+  {
+    "plotId": "5-793",
+    "plotNumber": 793,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5836",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1372,
+    "issues": []
+  },
+  {
+    "plotId": "5-796",
+    "plotNumber": 796,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5842",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1372,
+    "issues": []
+  },
+  {
+    "plotId": "5-797",
+    "plotNumber": 797,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5844",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2026,
+    "issues": []
+  },
+  {
+    "plotId": "5-800",
+    "plotNumber": 800,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5847",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2287,
+    "issues": []
+  },
+  {
+    "plotId": "5-801",
+    "plotNumber": 801,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5843",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1463,
+    "issues": []
+  },
+  {
+    "plotId": "5-802",
+    "plotNumber": 802,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5841",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1463,
+    "issues": []
+  },
+  {
+    "plotId": "5-803",
+    "plotNumber": 803,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5839",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1463,
+    "issues": []
+  },
+  {
+    "plotId": "5-804",
+    "plotNumber": 804,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5837",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1463,
+    "issues": []
+  },
+  {
+    "plotId": "5-805",
+    "plotNumber": 805,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5835",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1395,
+    "issues": []
+  },
+  {
+    "plotId": "5-808",
+    "plotNumber": 808,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5849",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 4386,
+    "issues": []
+  },
+  {
+    "plotId": "5-809",
+    "plotNumber": 809,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6253",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2690,
+    "issues": []
+  },
+  {
+    "plotId": "5-810",
+    "plotNumber": 810,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6252",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2690,
+    "issues": []
+  },
+  {
+    "plotId": "5-811",
+    "plotNumber": 811,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6251",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2690,
+    "issues": []
+  },
+  {
+    "plotId": "5-812",
+    "plotNumber": 812,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6250",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2690,
+    "issues": []
+  },
+  {
+    "plotId": "5-813",
+    "plotNumber": 813,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6249",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2690,
+    "issues": []
+  },
+  {
+    "plotId": "5-814",
+    "plotNumber": 814,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6248",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2690,
+    "issues": []
+  },
+  {
+    "plotId": "5-815",
+    "plotNumber": 815,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6247",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2690,
+    "issues": []
+  },
+  {
+    "plotId": "5-816",
+    "plotNumber": 816,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6246",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2690,
+    "issues": []
+  },
+  {
+    "plotId": "5-817",
+    "plotNumber": 817,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6245",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1444,
+    "issues": []
+  },
+  {
+    "plotId": "5-823",
+    "plotNumber": 823,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5344",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1586,
+    "issues": []
+  },
+  {
+    "plotId": "5-824",
+    "plotNumber": 824,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5343",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1726,
+    "issues": []
+  },
+  {
+    "plotId": "5-825",
+    "plotNumber": 825,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5342",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2109,
+    "issues": []
+  },
+  {
+    "plotId": "5-826",
+    "plotNumber": 826,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5341",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2553,
+    "issues": []
+  },
+  {
+    "plotId": "5-827",
+    "plotNumber": 827,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5340",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2524,
+    "issues": []
+  },
+  {
+    "plotId": "5-828",
+    "plotNumber": 828,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5339",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1793,
+    "issues": []
+  },
+  {
+    "plotId": "5-829",
+    "plotNumber": 829,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5338",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1840,
+    "issues": []
+  },
+  {
+    "plotId": "5-830",
+    "plotNumber": 830,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5326",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1636,
+    "issues": []
+  },
+  {
+    "plotId": "5-831",
+    "plotNumber": 831,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5327",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1636,
+    "issues": []
+  },
+  {
+    "plotId": "5-832",
+    "plotNumber": 832,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6232",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1636,
+    "issues": []
+  },
+  {
+    "plotId": "5-834",
+    "plotNumber": 834,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6238",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2852,
+    "issues": []
+  },
+  {
+    "plotId": "5-838",
+    "plotNumber": 838,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5325",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2285,
+    "issues": []
+  },
+  {
+    "plotId": "5-839",
+    "plotNumber": 839,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5324",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1636,
+    "issues": []
+  },
+  {
+    "plotId": "5-840",
+    "plotNumber": 840,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6235",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1636,
+    "issues": []
+  },
+  {
+    "plotId": "5-844",
+    "plotNumber": 844,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6230",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1840,
+    "issues": []
+  },
+  {
+    "plotId": "5-845",
+    "plotNumber": 845,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6229",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1362,
+    "issues": []
+  },
+  {
+    "plotId": "5-846",
+    "plotNumber": 846,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5337",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1231,
+    "issues": []
+  },
+  {
+    "plotId": "5-848",
+    "plotNumber": 848,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5335",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1301,
+    "issues": []
+  },
+  {
+    "plotId": "5-849",
+    "plotNumber": 849,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5334",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1370,
+    "issues": []
+  },
+  {
+    "plotId": "5-850",
+    "plotNumber": 850,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5333",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1438,
+    "issues": []
+  },
+  {
+    "plotId": "5-851",
+    "plotNumber": 851,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5332",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1509,
+    "issues": []
+  },
+  {
+    "plotId": "5-852",
+    "plotNumber": 852,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5331",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1577,
+    "issues": []
+  },
+  {
+    "plotId": "5-853",
+    "plotNumber": 853,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5330",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1646,
+    "issues": []
+  },
+  {
+    "plotId": "5-854",
+    "plotNumber": 854,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5329",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1716,
+    "issues": []
+  },
+  {
+    "plotId": "5-855",
+    "plotNumber": 855,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 5328",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1840,
+    "issues": []
+  },
+  {
+    "plotId": "5-856",
+    "plotNumber": 856,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6226",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1840,
+    "issues": []
+  },
+  {
+    "plotId": "5-857",
+    "plotNumber": 857,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6227",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2965,
+    "issues": []
+  },
+  {
+    "plotId": "5-858",
+    "plotNumber": 858,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6228",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 5285,
+    "issues": []
+  },
+  {
+    "plotId": "5-861",
+    "plotNumber": 861,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6178",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-862",
+    "plotNumber": 862,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6177",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-863",
+    "plotNumber": 863,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6176",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-864",
+    "plotNumber": 864,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6175",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-865",
+    "plotNumber": 865,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6174",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-866",
+    "plotNumber": 866,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6173",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2368,
+    "issues": []
+  },
+  {
+    "plotId": "5-867",
+    "plotNumber": 867,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6172",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2368,
+    "issues": []
+  },
+  {
+    "plotId": "5-868",
+    "plotNumber": 868,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6179",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-869",
+    "plotNumber": 869,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6181",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-870",
+    "plotNumber": 870,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6183",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-871",
+    "plotNumber": 871,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6185",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-872",
+    "plotNumber": 872,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6187",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-873",
+    "plotNumber": 873,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6189",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3885,
+    "issues": []
+  },
+  {
+    "plotId": "5-874",
+    "plotNumber": 874,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6191",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3885,
+    "issues": []
+  },
+  {
+    "plotId": "5-875",
+    "plotNumber": 875,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6192",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-876",
+    "plotNumber": 876,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6190",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-877",
+    "plotNumber": 877,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6188",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-878",
+    "plotNumber": 878,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6186",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-879",
+    "plotNumber": 879,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6184",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-880",
+    "plotNumber": 880,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6182",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2368,
+    "issues": []
+  },
+  {
+    "plotId": "5-881",
+    "plotNumber": 881,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6180",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2368,
+    "issues": []
+  },
+  {
+    "plotId": "5-882",
+    "plotNumber": 882,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6208",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-883",
+    "plotNumber": 883,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6210",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-884",
+    "plotNumber": 884,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6212",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-885",
+    "plotNumber": 885,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6213",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-886",
+    "plotNumber": 886,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6214",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 1937,
+    "issues": []
+  },
+  {
+    "plotId": "5-887",
+    "plotNumber": 887,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6215",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 4779,
+    "issues": []
+  },
+  {
+    "plotId": "5-888",
+    "plotNumber": 888,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6216",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3670,
+    "issues": []
+  },
+  {
+    "plotId": "5-889",
+    "plotNumber": 889,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6221",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2154,
+    "issues": []
+  },
+  {
+    "plotId": "5-890",
+    "plotNumber": 890,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6220",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2164,
+    "issues": []
+  },
+  {
+    "plotId": "5-891",
+    "plotNumber": 891,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6219",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2158,
+    "issues": []
+  },
+  {
+    "plotId": "5-892",
+    "plotNumber": 892,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6218",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2252,
+    "issues": []
+  },
+  {
+    "plotId": "5-893",
+    "plotNumber": 893,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6217",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 2346,
+    "issues": []
+  },
+  {
+    "plotId": "5-894",
+    "plotNumber": 894,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6211",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3196,
+    "issues": []
+  },
+  {
+    "plotId": "5-896",
+    "plotNumber": 896,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6193",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3196,
+    "issues": []
+  },
+  {
+    "plotId": "5-897",
+    "plotNumber": 897,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6194",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3196,
+    "issues": []
+  },
+  {
+    "plotId": "5-898",
+    "plotNumber": 898,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6195",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3196,
+    "issues": []
+  },
+  {
+    "plotId": "5-899",
+    "plotNumber": 899,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6196",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3196,
+    "issues": []
+  },
+  {
+    "plotId": "5-900",
+    "plotNumber": 900,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6197",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3196,
+    "issues": []
+  },
+  {
+    "plotId": "5-901",
+    "plotNumber": 901,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6198",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3196,
+    "issues": []
+  },
+  {
+    "plotId": "5-902",
+    "plotNumber": 902,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6199",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3196,
+    "issues": []
+  },
+  {
+    "plotId": "5-903",
+    "plotNumber": 903,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6200",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3196,
+    "issues": []
+  },
+  {
+    "plotId": "5-904",
+    "plotNumber": 904,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6201",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3196,
+    "issues": []
+  },
+  {
+    "plotId": "5-905",
+    "plotNumber": 905,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6202",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": 3211,
+    "issues": []
+  },
+  {
+    "plotId": "5-906",
+    "plotNumber": 906,
+    "mapping": "source-matched",
+    "source": "Source PDF page 1, drawing 6203",
+    "labelMethod": "individual character boxes in source label",
+    "inventoryArea": null,
+    "issues": [
+      "Individual area is unverified; spreadsheet formula must not be used"
+    ]
+  }
+]

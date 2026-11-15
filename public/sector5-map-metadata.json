@@ -1,0 +1,20 @@
+{
+  "width": 2528,
+  "height": 2960,
+  "cropPdfPoints": [
+    0.0,
+    400.0,
+    1580.0,
+    2250.0
+  ],
+  "scale": 1.6,
+  "labelCount": 903,
+  "matchedOutlines": 901,
+  "sourceSha256": "33d2d73816d46a2a25f2afa66613d641b7f4be5d564d511bc767763f2aa972af",
+  "coordinateSystem": "Leaflet CRS.Simple: [height - (pdfY - cropY) * scale, (pdfX - cropX) * scale]",
+  "note": "Source-matched outlines, not a survey certification. Original line and curve commands retained.",
+  "qualityNotes": [
+    "Duplicate source label 770 omitted from mapping.",
+    "Context plots 43/44 retain an approximately 2.13% overlap in their printed source outlines; no inventory plots affected."
+  ]
+}

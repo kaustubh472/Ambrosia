@@ -1,0 +1,12 @@
+{
+  "width": 2528,
+  "height": 2960,
+  "image": "/sector5-digital.svg",
+  "cropPdfPoints": [
+    0.0,
+    400.0,
+    1580.0,
+    2250.0
+  ],
+  "scale": 1.6
+}

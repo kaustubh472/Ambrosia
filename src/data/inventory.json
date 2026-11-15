@@ -1,0 +1,3622 @@
+[
+  {
+    "id": "1-32",
+    "sector": 1,
+    "number": 32,
+    "area": 1550,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "1-93",
+    "sector": 1,
+    "number": 93,
+    "area": 1995,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "1-101",
+    "sector": 1,
+    "number": 101,
+    "area": 1511,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "1-102",
+    "sector": 1,
+    "number": 102,
+    "area": 1995,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "1-107",
+    "sector": 1,
+    "number": 107,
+    "area": 1894,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "1-108",
+    "sector": 1,
+    "number": 108,
+    "area": 1595,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "1-112",
+    "sector": 1,
+    "number": 112,
+    "area": 1595,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "1-113",
+    "sector": 1,
+    "number": 113,
+    "area": 1595,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "1-142",
+    "sector": 1,
+    "number": 142,
+    "area": 1792,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "1-143",
+    "sector": 1,
+    "number": 143,
+    "area": 2252,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "1-144",
+    "sector": 1,
+    "number": 144,
+    "area": 1858,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "1-156",
+    "sector": 1,
+    "number": 156,
+    "area": 1463,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "2-20",
+    "sector": 2,
+    "number": 20,
+    "area": 2027,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "2-111",
+    "sector": 2,
+    "number": 111,
+    "area": 1646,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "2-157",
+    "sector": 2,
+    "number": 157,
+    "area": 1970,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "2-160",
+    "sector": 2,
+    "number": 160,
+    "area": 1762,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "2-167",
+    "sector": 2,
+    "number": 167,
+    "area": 1656,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "2-168",
+    "sector": 2,
+    "number": 168,
+    "area": 1656,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "2-169",
+    "sector": 2,
+    "number": 169,
+    "area": 1656,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "2-172",
+    "sector": 2,
+    "number": 172,
+    "area": 1656,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "3-81",
+    "sector": 3,
+    "number": 81,
+    "area": 1874,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "3-82",
+    "sector": 3,
+    "number": 82,
+    "area": 1902,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "3-83",
+    "sector": 3,
+    "number": 83,
+    "area": 2005,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "3-84",
+    "sector": 3,
+    "number": 84,
+    "area": 2553,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "3-85",
+    "sector": 3,
+    "number": 85,
+    "area": 3202,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "3-86",
+    "sector": 3,
+    "number": 86,
+    "area": 1433,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "3-130",
+    "sector": 3,
+    "number": 130,
+    "area": 1304,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-1",
+    "sector": 4,
+    "number": 1,
+    "area": 3386,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-36",
+    "sector": 4,
+    "number": 36,
+    "area": 1427,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-367",
+    "sector": 4,
+    "number": 367,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-447",
+    "sector": 4,
+    "number": 447,
+    "area": 1851,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-448",
+    "sector": 4,
+    "number": 448,
+    "area": 1745,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-460",
+    "sector": 4,
+    "number": 460,
+    "area": 1376,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-466",
+    "sector": 4,
+    "number": 466,
+    "area": 2116,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-468",
+    "sector": 4,
+    "number": 468,
+    "area": 2494,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-483",
+    "sector": 4,
+    "number": 483,
+    "area": 1697,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-507",
+    "sector": 4,
+    "number": 507,
+    "area": 4335,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-508",
+    "sector": 4,
+    "number": 508,
+    "area": 1715,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-534",
+    "sector": 4,
+    "number": 534,
+    "area": 1323,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-536",
+    "sector": 4,
+    "number": 536,
+    "area": 2494,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-538",
+    "sector": 4,
+    "number": 538,
+    "area": 2682,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-544",
+    "sector": 4,
+    "number": 544,
+    "area": 1565,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-555",
+    "sector": 4,
+    "number": 555,
+    "area": 4484,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-557",
+    "sector": 4,
+    "number": 557,
+    "area": 3845,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-558",
+    "sector": 4,
+    "number": 558,
+    "area": 3536,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-559",
+    "sector": 4,
+    "number": 559,
+    "area": 3396,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "4-560",
+    "sector": 4,
+    "number": 560,
+    "area": 5076,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-4",
+    "sector": 5,
+    "number": 4,
+    "area": 3273,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-5",
+    "sector": 5,
+    "number": 5,
+    "area": 3864,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-7",
+    "sector": 5,
+    "number": 7,
+    "area": 2045,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-8",
+    "sector": 5,
+    "number": 8,
+    "area": 1786,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-27",
+    "sector": 5,
+    "number": 27,
+    "area": 1489,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-29",
+    "sector": 5,
+    "number": 29,
+    "area": 2015,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-31",
+    "sector": 5,
+    "number": 31,
+    "area": 2163,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-32",
+    "sector": 5,
+    "number": 32,
+    "area": 2157,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-33",
+    "sector": 5,
+    "number": 33,
+    "area": 2383,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-34",
+    "sector": 5,
+    "number": 34,
+    "area": 2464,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-35",
+    "sector": 5,
+    "number": 35,
+    "area": 2655,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-36",
+    "sector": 5,
+    "number": 36,
+    "area": 2887,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-37",
+    "sector": 5,
+    "number": 37,
+    "area": 3134,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-38",
+    "sector": 5,
+    "number": 38,
+    "area": 3545,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-39",
+    "sector": 5,
+    "number": 39,
+    "area": 1722,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-40",
+    "sector": 5,
+    "number": 40,
+    "area": 2238,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-41",
+    "sector": 5,
+    "number": 41,
+    "area": 3418,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-42",
+    "sector": 5,
+    "number": 42,
+    "area": 1454,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-46",
+    "sector": 5,
+    "number": 46,
+    "area": 1614,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-47",
+    "sector": 5,
+    "number": 47,
+    "area": 1049,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-48",
+    "sector": 5,
+    "number": 48,
+    "area": 1049,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-49",
+    "sector": 5,
+    "number": 49,
+    "area": 1049,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-53",
+    "sector": 5,
+    "number": 53,
+    "area": 2631,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-54",
+    "sector": 5,
+    "number": 54,
+    "area": 2902,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-55",
+    "sector": 5,
+    "number": 55,
+    "area": 2080,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-56",
+    "sector": 5,
+    "number": 56,
+    "area": 2630,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-58",
+    "sector": 5,
+    "number": 58,
+    "area": 2012,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-59",
+    "sector": 5,
+    "number": 59,
+    "area": 1843,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-60",
+    "sector": 5,
+    "number": 60,
+    "area": 1642,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-61",
+    "sector": 5,
+    "number": 61,
+    "area": 1459,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-65",
+    "sector": 5,
+    "number": 65,
+    "area": 1506,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-73",
+    "sector": 5,
+    "number": 73,
+    "area": 1356,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-88",
+    "sector": 5,
+    "number": 88,
+    "area": 1356,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-89",
+    "sector": 5,
+    "number": 89,
+    "area": 1356,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-96",
+    "sector": 5,
+    "number": 96,
+    "area": 3686,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-98",
+    "sector": 5,
+    "number": 98,
+    "area": 1636,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-101",
+    "sector": 5,
+    "number": 101,
+    "area": 2755,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-102",
+    "sector": 5,
+    "number": 102,
+    "area": 2259,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-103",
+    "sector": 5,
+    "number": 103,
+    "area": 1636,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-106",
+    "sector": 5,
+    "number": 106,
+    "area": 2045,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-114",
+    "sector": 5,
+    "number": 114,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-115",
+    "sector": 5,
+    "number": 115,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-158",
+    "sector": 5,
+    "number": 158,
+    "area": 2290,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-161",
+    "sector": 5,
+    "number": 161,
+    "area": 2167,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-162",
+    "sector": 5,
+    "number": 162,
+    "area": 2167,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-163",
+    "sector": 5,
+    "number": 163,
+    "area": 2167,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-164",
+    "sector": 5,
+    "number": 164,
+    "area": 2167,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-165",
+    "sector": 5,
+    "number": 165,
+    "area": 2167,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-166",
+    "sector": 5,
+    "number": 166,
+    "area": 2167,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-167",
+    "sector": 5,
+    "number": 167,
+    "area": 2167,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-168",
+    "sector": 5,
+    "number": 168,
+    "area": 2167,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-169",
+    "sector": 5,
+    "number": 169,
+    "area": 2167,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-170",
+    "sector": 5,
+    "number": 170,
+    "area": 2167,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-171",
+    "sector": 5,
+    "number": 171,
+    "area": 2167,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-173",
+    "sector": 5,
+    "number": 173,
+    "area": 2411,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-192",
+    "sector": 5,
+    "number": 192,
+    "area": 1404,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-193",
+    "sector": 5,
+    "number": 193,
+    "area": 2556,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-196",
+    "sector": 5,
+    "number": 196,
+    "area": 1636,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-197",
+    "sector": 5,
+    "number": 197,
+    "area": 1636,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-201",
+    "sector": 5,
+    "number": 201,
+    "area": 1636,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-202",
+    "sector": 5,
+    "number": 202,
+    "area": 1636,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-203",
+    "sector": 5,
+    "number": 203,
+    "area": 1636,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-204",
+    "sector": 5,
+    "number": 204,
+    "area": 2945,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-205",
+    "sector": 5,
+    "number": 205,
+    "area": 1821,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-206",
+    "sector": 5,
+    "number": 206,
+    "area": 1963,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-207",
+    "sector": 5,
+    "number": 207,
+    "area": 1885,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-208",
+    "sector": 5,
+    "number": 208,
+    "area": 1815,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-209",
+    "sector": 5,
+    "number": 209,
+    "area": 1661,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-214",
+    "sector": 5,
+    "number": 214,
+    "area": 1173,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-217",
+    "sector": 5,
+    "number": 217,
+    "area": 1022,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-237",
+    "sector": 5,
+    "number": 237,
+    "area": 2290,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-247",
+    "sector": 5,
+    "number": 247,
+    "area": 1079,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-258",
+    "sector": 5,
+    "number": 258,
+    "area": 1472,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-264",
+    "sector": 5,
+    "number": 264,
+    "area": 2290,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-265",
+    "sector": 5,
+    "number": 265,
+    "area": 2290,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-270",
+    "sector": 5,
+    "number": 270,
+    "area": 1472,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-271",
+    "sector": 5,
+    "number": 271,
+    "area": 1472,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-286",
+    "sector": 5,
+    "number": 286,
+    "area": 1472,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-287",
+    "sector": 5,
+    "number": 287,
+    "area": 1472,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-292",
+    "sector": 5,
+    "number": 292,
+    "area": 2290,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-293",
+    "sector": 5,
+    "number": 293,
+    "area": 2290,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-298",
+    "sector": 5,
+    "number": 298,
+    "area": 1472,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-299",
+    "sector": 5,
+    "number": 299,
+    "area": 1472,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-300",
+    "sector": 5,
+    "number": 300,
+    "area": 1079,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-314",
+    "sector": 5,
+    "number": 314,
+    "area": 1453,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-315",
+    "sector": 5,
+    "number": 315,
+    "area": 1453,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-320",
+    "sector": 5,
+    "number": 320,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-321",
+    "sector": 5,
+    "number": 321,
+    "area": 1581,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-328",
+    "sector": 5,
+    "number": 328,
+    "area": 1433,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-329",
+    "sector": 5,
+    "number": 329,
+    "area": 1433,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-330",
+    "sector": 5,
+    "number": 330,
+    "area": 955,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-336",
+    "sector": 5,
+    "number": 336,
+    "area": 2262,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-337",
+    "sector": 5,
+    "number": 337,
+    "area": 2262,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-338",
+    "sector": 5,
+    "number": 338,
+    "area": 1433,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-339",
+    "sector": 5,
+    "number": 339,
+    "area": 1433,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-346",
+    "sector": 5,
+    "number": 346,
+    "area": 1433,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-347",
+    "sector": 5,
+    "number": 347,
+    "area": 1647,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-355",
+    "sector": 5,
+    "number": 355,
+    "area": 2095,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-356",
+    "sector": 5,
+    "number": 356,
+    "area": 1586,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-357",
+    "sector": 5,
+    "number": 357,
+    "area": 1522,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-358",
+    "sector": 5,
+    "number": 358,
+    "area": 1278,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-359",
+    "sector": 5,
+    "number": 359,
+    "area": 1254,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-360",
+    "sector": 5,
+    "number": 360,
+    "area": 1179,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-361",
+    "sector": 5,
+    "number": 361,
+    "area": 1683,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-362",
+    "sector": 5,
+    "number": 362,
+    "area": 2092,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-363",
+    "sector": 5,
+    "number": 363,
+    "area": 1102,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-364",
+    "sector": 5,
+    "number": 364,
+    "area": 1102,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-365",
+    "sector": 5,
+    "number": 365,
+    "area": 1102,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-366",
+    "sector": 5,
+    "number": 366,
+    "area": 1550,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-370",
+    "sector": 5,
+    "number": 370,
+    "area": 1812,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-375",
+    "sector": 5,
+    "number": 375,
+    "area": 1472,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-376",
+    "sector": 5,
+    "number": 376,
+    "area": 1291,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-377",
+    "sector": 5,
+    "number": 377,
+    "area": 1291,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-378",
+    "sector": 5,
+    "number": 378,
+    "area": 1550,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-379",
+    "sector": 5,
+    "number": 379,
+    "area": 3653,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-380",
+    "sector": 5,
+    "number": 380,
+    "area": 3336,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-381",
+    "sector": 5,
+    "number": 381,
+    "area": 2761,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-382",
+    "sector": 5,
+    "number": 382,
+    "area": 1918,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-383",
+    "sector": 5,
+    "number": 383,
+    "area": 2419,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-384",
+    "sector": 5,
+    "number": 384,
+    "area": 1903,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-385",
+    "sector": 5,
+    "number": 385,
+    "area": 1453,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-386",
+    "sector": 5,
+    "number": 386,
+    "area": 2266,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-387",
+    "sector": 5,
+    "number": 387,
+    "area": 2274,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-388",
+    "sector": 5,
+    "number": 388,
+    "area": 1308,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-389",
+    "sector": 5,
+    "number": 389,
+    "area": 1308,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-390",
+    "sector": 5,
+    "number": 390,
+    "area": 1816,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-391",
+    "sector": 5,
+    "number": 391,
+    "area": 1537,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-392",
+    "sector": 5,
+    "number": 392,
+    "area": 2274,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-397",
+    "sector": 5,
+    "number": 397,
+    "area": 2274,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-398",
+    "sector": 5,
+    "number": 398,
+    "area": 1353,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-405",
+    "sector": 5,
+    "number": 405,
+    "area": 1497,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-406",
+    "sector": 5,
+    "number": 406,
+    "area": 2274,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-414",
+    "sector": 5,
+    "number": 414,
+    "area": 2244,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-415",
+    "sector": 5,
+    "number": 415,
+    "area": 1889,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-424",
+    "sector": 5,
+    "number": 424,
+    "area": 2227,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-425",
+    "sector": 5,
+    "number": 425,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-426",
+    "sector": 5,
+    "number": 426,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-427",
+    "sector": 5,
+    "number": 427,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-428",
+    "sector": 5,
+    "number": 428,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-429",
+    "sector": 5,
+    "number": 429,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-430",
+    "sector": 5,
+    "number": 430,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-432",
+    "sector": 5,
+    "number": 432,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-433",
+    "sector": 5,
+    "number": 433,
+    "area": 2360,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-434",
+    "sector": 5,
+    "number": 434,
+    "area": 1146,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-437",
+    "sector": 5,
+    "number": 437,
+    "area": 1146,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-439",
+    "sector": 5,
+    "number": 439,
+    "area": 1146,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-440",
+    "sector": 5,
+    "number": 440,
+    "area": 2115,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-446",
+    "sector": 5,
+    "number": 446,
+    "area": 1788,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-447",
+    "sector": 5,
+    "number": 447,
+    "area": 1001,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-450",
+    "sector": 5,
+    "number": 450,
+    "area": 1453,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-454",
+    "sector": 5,
+    "number": 454,
+    "area": 1453,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-455",
+    "sector": 5,
+    "number": 455,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-461",
+    "sector": 5,
+    "number": 461,
+    "area": 1162,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-467",
+    "sector": 5,
+    "number": 467,
+    "area": 1162,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-469",
+    "sector": 5,
+    "number": 469,
+    "area": 1162,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-470",
+    "sector": 5,
+    "number": 470,
+    "area": 1453,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-472",
+    "sector": 5,
+    "number": 472,
+    "area": 1533,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-473",
+    "sector": 5,
+    "number": 473,
+    "area": 1377,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-474",
+    "sector": 5,
+    "number": 474,
+    "area": 1481,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-475",
+    "sector": 5,
+    "number": 475,
+    "area": 1908,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-476",
+    "sector": 5,
+    "number": 476,
+    "area": 2690,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-477",
+    "sector": 5,
+    "number": 477,
+    "area": 1240,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-478",
+    "sector": 5,
+    "number": 478,
+    "area": 1395,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-479",
+    "sector": 5,
+    "number": 479,
+    "area": 1395,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-480",
+    "sector": 5,
+    "number": 480,
+    "area": 1550,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-481",
+    "sector": 5,
+    "number": 481,
+    "area": 1453,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-482",
+    "sector": 5,
+    "number": 482,
+    "area": 1162,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-488",
+    "sector": 5,
+    "number": 488,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-493",
+    "sector": 5,
+    "number": 493,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-494",
+    "sector": 5,
+    "number": 494,
+    "area": 1162,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-502",
+    "sector": 5,
+    "number": 502,
+    "area": 1162,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-503",
+    "sector": 5,
+    "number": 503,
+    "area": 1453,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-505",
+    "sector": 5,
+    "number": 505,
+    "area": 1162,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-510",
+    "sector": 5,
+    "number": 510,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-517",
+    "sector": 5,
+    "number": 517,
+    "area": 1472,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-527",
+    "sector": 5,
+    "number": 527,
+    "area": 1816,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-537",
+    "sector": 5,
+    "number": 537,
+    "area": 2179,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-538",
+    "sector": 5,
+    "number": 538,
+    "area": 2145,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-539",
+    "sector": 5,
+    "number": 539,
+    "area": 2145,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-542",
+    "sector": 5,
+    "number": 542,
+    "area": 2145,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-545",
+    "sector": 5,
+    "number": 545,
+    "area": 2145,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-548",
+    "sector": 5,
+    "number": 548,
+    "area": 2145,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-549",
+    "sector": 5,
+    "number": 549,
+    "area": 3237,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-551",
+    "sector": 5,
+    "number": 551,
+    "area": 1722,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-558",
+    "sector": 5,
+    "number": 558,
+    "area": 2368,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-579",
+    "sector": 5,
+    "number": 579,
+    "area": 1530,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-617",
+    "sector": 5,
+    "number": 617,
+    "area": 1870,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-643",
+    "sector": 5,
+    "number": 643,
+    "area": 2152,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-677",
+    "sector": 5,
+    "number": 677,
+    "area": 2152,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-678",
+    "sector": 5,
+    "number": 678,
+    "area": 2152,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-679",
+    "sector": 5,
+    "number": 679,
+    "area": 2152,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-680",
+    "sector": 5,
+    "number": 680,
+    "area": 2152,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-681",
+    "sector": 5,
+    "number": 681,
+    "area": 2152,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-683",
+    "sector": 5,
+    "number": 683,
+    "area": 2152,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-684",
+    "sector": 5,
+    "number": 684,
+    "area": 2152,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-685",
+    "sector": 5,
+    "number": 685,
+    "area": 2152,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-686",
+    "sector": 5,
+    "number": 686,
+    "area": 1734,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-708",
+    "sector": 5,
+    "number": 708,
+    "area": 1498,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-718",
+    "sector": 5,
+    "number": 718,
+    "area": 1498,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-719",
+    "sector": 5,
+    "number": 719,
+    "area": 1102,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-720",
+    "sector": 5,
+    "number": 720,
+    "area": 2290,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-728",
+    "sector": 5,
+    "number": 728,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-729",
+    "sector": 5,
+    "number": 729,
+    "area": 1453,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-746",
+    "sector": 5,
+    "number": 746,
+    "area": 1453,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-747",
+    "sector": 5,
+    "number": 747,
+    "area": 968,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-748",
+    "sector": 5,
+    "number": 748,
+    "area": 968,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-751",
+    "sector": 5,
+    "number": 751,
+    "area": 968,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-754",
+    "sector": 5,
+    "number": 754,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-756",
+    "sector": 5,
+    "number": 756,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-757",
+    "sector": 5,
+    "number": 757,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-764",
+    "sector": 5,
+    "number": 764,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-766",
+    "sector": 5,
+    "number": 766,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-767",
+    "sector": 5,
+    "number": 767,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-768",
+    "sector": 5,
+    "number": 768,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-772",
+    "sector": 5,
+    "number": 772,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-773",
+    "sector": 5,
+    "number": 773,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-774",
+    "sector": 5,
+    "number": 774,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-775",
+    "sector": 5,
+    "number": 775,
+    "area": 2260,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-776",
+    "sector": 5,
+    "number": 776,
+    "area": 4402,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-777",
+    "sector": 5,
+    "number": 777,
+    "area": 3502,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-778",
+    "sector": 5,
+    "number": 778,
+    "area": 1550,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-787",
+    "sector": 5,
+    "number": 787,
+    "area": 1463,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-792",
+    "sector": 5,
+    "number": 792,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-793",
+    "sector": 5,
+    "number": 793,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-796",
+    "sector": 5,
+    "number": 796,
+    "area": 1372,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-797",
+    "sector": 5,
+    "number": 797,
+    "area": 2026,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-800",
+    "sector": 5,
+    "number": 800,
+    "area": 2287,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-801",
+    "sector": 5,
+    "number": 801,
+    "area": 1463,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-802",
+    "sector": 5,
+    "number": 802,
+    "area": 1463,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-803",
+    "sector": 5,
+    "number": 803,
+    "area": 1463,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-804",
+    "sector": 5,
+    "number": 804,
+    "area": 1463,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-805",
+    "sector": 5,
+    "number": 805,
+    "area": 1395,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-808",
+    "sector": 5,
+    "number": 808,
+    "area": 4386,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-809",
+    "sector": 5,
+    "number": 809,
+    "area": 2690,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-810",
+    "sector": 5,
+    "number": 810,
+    "area": 2690,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-811",
+    "sector": 5,
+    "number": 811,
+    "area": 2690,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-812",
+    "sector": 5,
+    "number": 812,
+    "area": 2690,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-813",
+    "sector": 5,
+    "number": 813,
+    "area": 2690,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-814",
+    "sector": 5,
+    "number": 814,
+    "area": 2690,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-815",
+    "sector": 5,
+    "number": 815,
+    "area": 2690,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-816",
+    "sector": 5,
+    "number": 816,
+    "area": 2690,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-817",
+    "sector": 5,
+    "number": 817,
+    "area": 1444,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-823",
+    "sector": 5,
+    "number": 823,
+    "area": 1586,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-824",
+    "sector": 5,
+    "number": 824,
+    "area": 1726,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-825",
+    "sector": 5,
+    "number": 825,
+    "area": 2109,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-826",
+    "sector": 5,
+    "number": 826,
+    "area": 2553,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-827",
+    "sector": 5,
+    "number": 827,
+    "area": 2524,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-828",
+    "sector": 5,
+    "number": 828,
+    "area": 1793,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-829",
+    "sector": 5,
+    "number": 829,
+    "area": 1840,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-830",
+    "sector": 5,
+    "number": 830,
+    "area": 1636,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-831",
+    "sector": 5,
+    "number": 831,
+    "area": 1636,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-832",
+    "sector": 5,
+    "number": 832,
+    "area": 1636,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-834",
+    "sector": 5,
+    "number": 834,
+    "area": 2852,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-838",
+    "sector": 5,
+    "number": 838,
+    "area": 2285,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-839",
+    "sector": 5,
+    "number": 839,
+    "area": 1636,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-840",
+    "sector": 5,
+    "number": 840,
+    "area": 1636,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-844",
+    "sector": 5,
+    "number": 844,
+    "area": 1840,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-845",
+    "sector": 5,
+    "number": 845,
+    "area": 1362,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-846",
+    "sector": 5,
+    "number": 846,
+    "area": 1231,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-848",
+    "sector": 5,
+    "number": 848,
+    "area": 1301,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-849",
+    "sector": 5,
+    "number": 849,
+    "area": 1370,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-850",
+    "sector": 5,
+    "number": 850,
+    "area": 1438,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-851",
+    "sector": 5,
+    "number": 851,
+    "area": 1509,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-852",
+    "sector": 5,
+    "number": 852,
+    "area": 1577,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-853",
+    "sector": 5,
+    "number": 853,
+    "area": 1646,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-854",
+    "sector": 5,
+    "number": 854,
+    "area": 1716,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-855",
+    "sector": 5,
+    "number": 855,
+    "area": 1840,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-856",
+    "sector": 5,
+    "number": 856,
+    "area": 1840,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-857",
+    "sector": 5,
+    "number": 857,
+    "area": 2965,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-858",
+    "sector": 5,
+    "number": 858,
+    "area": 5285,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-861",
+    "sector": 5,
+    "number": 861,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-862",
+    "sector": 5,
+    "number": 862,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-863",
+    "sector": 5,
+    "number": 863,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-864",
+    "sector": 5,
+    "number": 864,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-865",
+    "sector": 5,
+    "number": 865,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-866",
+    "sector": 5,
+    "number": 866,
+    "area": 2368,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-867",
+    "sector": 5,
+    "number": 867,
+    "area": 2368,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-868",
+    "sector": 5,
+    "number": 868,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-869",
+    "sector": 5,
+    "number": 869,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-870",
+    "sector": 5,
+    "number": 870,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-871",
+    "sector": 5,
+    "number": 871,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-872",
+    "sector": 5,
+    "number": 872,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-873",
+    "sector": 5,
+    "number": 873,
+    "area": 3885,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-874",
+    "sector": 5,
+    "number": 874,
+    "area": 3885,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-875",
+    "sector": 5,
+    "number": 875,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-876",
+    "sector": 5,
+    "number": 876,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-877",
+    "sector": 5,
+    "number": 877,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-878",
+    "sector": 5,
+    "number": 878,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-879",
+    "sector": 5,
+    "number": 879,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-880",
+    "sector": 5,
+    "number": 880,
+    "area": 2368,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-881",
+    "sector": 5,
+    "number": 881,
+    "area": 2368,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-882",
+    "sector": 5,
+    "number": 882,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-883",
+    "sector": 5,
+    "number": 883,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-884",
+    "sector": 5,
+    "number": 884,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-885",
+    "sector": 5,
+    "number": 885,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-886",
+    "sector": 5,
+    "number": 886,
+    "area": 1937,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-887",
+    "sector": 5,
+    "number": 887,
+    "area": 4779,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-888",
+    "sector": 5,
+    "number": 888,
+    "area": 3670,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-889",
+    "sector": 5,
+    "number": 889,
+    "area": 2154,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-890",
+    "sector": 5,
+    "number": 890,
+    "area": 2164,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-891",
+    "sector": 5,
+    "number": 891,
+    "area": 2158,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-892",
+    "sector": 5,
+    "number": 892,
+    "area": 2252,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-893",
+    "sector": 5,
+    "number": 893,
+    "area": 2346,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-894",
+    "sector": 5,
+    "number": 894,
+    "area": 3196,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-896",
+    "sector": 5,
+    "number": 896,
+    "area": 3196,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-897",
+    "sector": 5,
+    "number": 897,
+    "area": 3196,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-898",
+    "sector": 5,
+    "number": 898,
+    "area": 3196,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-899",
+    "sector": 5,
+    "number": 899,
+    "area": 3196,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-900",
+    "sector": 5,
+    "number": 900,
+    "area": 3196,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-901",
+    "sector": 5,
+    "number": 901,
+    "area": 3196,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-902",
+    "sector": 5,
+    "number": 902,
+    "area": 3196,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-903",
+    "sector": 5,
+    "number": 903,
+    "area": 3196,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-904",
+    "sector": 5,
+    "number": 904,
+    "area": 3196,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-905",
+    "sector": 5,
+    "number": 905,
+    "area": 3211,
+    "status": "available",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  },
+  {
+    "id": "5-906",
+    "sector": 5,
+    "number": 906,
+    "area": null,
+    "status": "unverified",
+    "facing": null,
+    "rate": null,
+    "polygon": null
+  }
+]

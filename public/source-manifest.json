@@ -1,0 +1,139 @@
+[
+  {
+    "name": "IMG_20261115_152145657_DOC.jpg",
+    "archivePath": "project/IMG_20261115_152145657_DOC.jpg",
+    "bytes": 673118,
+    "sha256": "122b86dcb3969170dd05d18481bac5e59489242528a97cbb8dc0d6aa4e89b9b7",
+    "previews": [
+      "/source-review/IMG_20261115_152145657_DOC.jpg"
+    ],
+    "review": "pending",
+    "measurementUse": "Reference only; do not overwrite approved inventory",
+    "pages": 1
+  },
+  {
+    "name": "SCAN_20261115_152059458.pdf",
+    "archivePath": "project/SCAN_20261115_152059458.pdf",
+    "bytes": 744988,
+    "sha256": "63ba84286cbd315118aa038122f1c4287bd72b4d68b502cd7a3ccb5b7fcecc7d",
+    "previews": [
+      "/source-review/SCAN_20261115_152059458-page-1.jpg"
+    ],
+    "review": "pending",
+    "measurementUse": "Reference only; do not overwrite approved inventory",
+    "pages": 1,
+    "kind": "measurement scan"
+  },
+  {
+    "name": "SCAN_20261115_152145618.pdf",
+    "archivePath": "project/SCAN_20261115_152145618.pdf",
+    "bytes": 1174493,
+    "sha256": "8b9a787c30a1cb939016b37491ddd4d03371378d9bb633c621c6216405d0408c",
+    "previews": [
+      "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "/source-review/SCAN_20261115_152145618-page-2.jpg"
+    ],
+    "review": "pending",
+    "measurementUse": "Reference only; do not overwrite approved inventory",
+    "pages": 2,
+    "kind": "measurement scan"
+  },
+  {
+    "name": "IMG_20261115_152145655_DOC.jpg",
+    "archivePath": "project/IMG_20261115_152145655_DOC.jpg",
+    "bytes": 506170,
+    "sha256": "9c5ad2da17f070bae89647f341a43f24522e0f2736737d67fe652cb3fd43388c",
+    "previews": [
+      "/source-review/IMG_20261115_152145655_DOC.jpg"
+    ],
+    "review": "pending",
+    "measurementUse": "Reference only; do not overwrite approved inventory",
+    "pages": 1
+  },
+  {
+    "name": "IMG_20261115_152001411_HDR_PCT.jpg",
+    "archivePath": "project/IMG_20261115_152001411_HDR_PCT.jpg",
+    "bytes": 4428471,
+    "sha256": "9ef97090cc6ec8bac2d2ab9f2df0e9dc2ea55544818c39ddfa90facea64bddb6",
+    "previews": [
+      "/source-review/IMG_20261115_152001411_HDR_PCT.jpg"
+    ],
+    "review": "pending",
+    "measurementUse": "Reference only; do not overwrite approved inventory",
+    "pages": 1
+  },
+  {
+    "name": "IMG_20261115_152059507_DOC.jpg",
+    "archivePath": "project/IMG_20261115_152059507_DOC.jpg",
+    "bytes": 747199,
+    "sha256": "4c072c40ddf511f0b7f374ff095ab08864b04c88db1603648cfedee40900fd90",
+    "previews": [
+      "/source-review/IMG_20261115_152059507_DOC.jpg"
+    ],
+    "review": "pending",
+    "measurementUse": "Reference only; do not overwrite approved inventory",
+    "pages": 1
+  },
+  {
+    "name": "IMG_20261115_152021319_HDR_PCT.jpg",
+    "archivePath": "project/IMG_20261115_152021319_HDR_PCT.jpg",
+    "bytes": 4312173,
+    "sha256": "8f2dded93d3be6f1f2d7bfef5c0420815f4f55e65dad1b674b67e78c41521d9f",
+    "previews": [
+      "/source-review/IMG_20261115_152021319_HDR_PCT.jpg"
+    ],
+    "review": "pending",
+    "measurementUse": "Reference only; do not overwrite approved inventory",
+    "pages": 1
+  },
+  {
+    "name": "sectar 5   map joint new.pdf",
+    "archivePath": "project/sectar 5   map joint new.pdf",
+    "bytes": 43998210,
+    "sha256": "33d2d73816d46a2a25f2afa66613d641b7f4be5d564d511bc767763f2aa972af",
+    "previews": [
+      "/layout-full.jpg"
+    ],
+    "review": "pending",
+    "measurementUse": "Reference only; do not overwrite approved inventory",
+    "pages": 1,
+    "kind": "layout",
+    "sameAsWorkspacePDF": true
+  },
+  {
+    "name": "IMG_20261115_150042514_HDR_PCT.jpg",
+    "archivePath": "project/IMG_20261115_150042514_HDR_PCT.jpg",
+    "bytes": 4328999,
+    "sha256": "196957ded952457ebdad4d5429b67955111721017aed28eeb2ef8df519f53bdb",
+    "previews": [
+      "/source-review/IMG_20261115_150042514_HDR_PCT.jpg"
+    ],
+    "review": "pending",
+    "measurementUse": "Reference only; do not overwrite approved inventory",
+    "pages": 1
+  },
+  {
+    "name": "IMG_20261115_150029515_HDR_PCT.jpg",
+    "archivePath": "project/IMG_20261115_150029515_HDR_PCT.jpg",
+    "bytes": 4877529,
+    "sha256": "031e31c348017a5783d2e7ad03579d2b22f78736d19f3d7fa0e1e4751c12030c",
+    "previews": [
+      "/source-review/IMG_20261115_150029515_HDR_PCT.jpg"
+    ],
+    "review": "pending",
+    "measurementUse": "Reference only; do not overwrite approved inventory",
+    "pages": 1
+  },
+  {
+    "name": "IMG_20261115_150008287_HDR_PCT.jpg",
+    "archivePath": "project/IMG_20261115_150008287_HDR_PCT.jpg",
+    "bytes": 3687282,
+    "sha256": "e4a92397f441392b69d9f0099fb0b6228d17e1d79b1e339479c5beb013e64195",
+    "previews": [
+      "/source-review/IMG_20261115_150008287_HDR_PCT.jpg"
+    ],
+    "review": "pending",
+    "measurementUse": "Reference only; do not overwrite approved inventory",
+    "pages": 1
+  }
+]

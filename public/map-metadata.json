@@ -1,0 +1,14 @@
+{
+  "source": "sectar 5   map joint new.pdf",
+  "page": 1,
+  "cropPdfPoints": [
+    0,
+    250,
+    2400,
+    1850
+  ],
+  "scale": 1.75,
+  "width": 4200,
+  "height": 2801,
+  "sectorPerimeterVerified": false
+}

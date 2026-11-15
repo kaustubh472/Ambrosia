@@ -1,0 +1,204 @@
+{
+  "landmarks": [
+    {
+      "id": "club-house",
+      "name": "Club House",
+      "kind": "clubhouse",
+      "anchor": [
+        1232,
+        435
+      ],
+      "labelSource": "CLUB HOUSE AREA",
+      "sourceLabelAnchor": [
+        1154.05,
+        503.25
+      ],
+      "areaClip": [
+        1067.8,
+        338.9,
+        1427.1,
+        536.1
+      ],
+      "priority": 1,
+      "sourceRef": "PDF page 1, CLUB HOUSE AREA; marker visually located within source artwork",
+      "review": "source-position-reviewed",
+      "description": "Shown in the supplied project layout. Construction and operating status are not verified."
+    },
+    {
+      "id": "party-lawn",
+      "name": "Party Lawn",
+      "kind": "lawn",
+      "anchor": [
+        1038,
+        462
+      ],
+      "labelSource": "PARTY LAWN",
+      "sourceLabelAnchor": [
+        1040.7,
+        487.45
+      ],
+      "priority": 2,
+      "sourceRef": "PDF page 1, PARTY LAWN; marker visually located within source artwork",
+      "review": "source-position-reviewed",
+      "description": "Shown in the supplied project layout. Construction and operating status are not verified."
+    },
+    {
+      "id": "statue-of-liberty",
+      "name": "Statue of Liberty",
+      "kind": "monument",
+      "anchor": [
+        925,
+        1245
+      ],
+      "labelSource": "STATUE OF / LIBERTY",
+      "sourceLabelAnchor": [
+        846.1,
+        1201.75
+      ],
+      "areaClip": [
+        776.1,
+        1031.2,
+        1038,
+        1432.9
+      ],
+      "priority": 1,
+      "sourceRef": "PDF page 1, STATUE OF / LIBERTY; marker visually located within source artwork",
+      "review": "source-position-reviewed",
+      "description": "Shown in the supplied project layout. Construction and operating status are not verified."
+    },
+    {
+      "id": "taj-mahal",
+      "name": "Taj Mahal",
+      "kind": "monument",
+      "anchor": [
+        2237,
+        1770
+      ],
+      "labelSource": "TAJ MAHAL",
+      "sourceLabelAnchor": [
+        2238.25,
+        1814.2
+      ],
+      "areaClip": [
+        2190,
+        1700,
+        2310,
+        1830
+      ],
+      "priority": 1,
+      "sourceRef": "PDF page 1, TAJ MAHAL; marker visually located within source artwork",
+      "review": "source-position-reviewed",
+      "description": "Shown in the supplied project layout. Construction and operating status are not verified."
+    },
+    {
+      "id": "adventure-water-park",
+      "name": "Adventure Park & Water Park",
+      "kind": "waterpark",
+      "anchor": [
+        1850,
+        1610
+      ],
+      "labelSource": "ADVENTURE PARK & WATER PARK",
+      "sourceLabelAnchor": [
+        1817.5,
+        1611.55
+      ],
+      "areaClip": [
+        1765.7,
+        1494.9,
+        1995.1,
+        1694.8
+      ],
+      "priority": 1,
+      "sourceRef": "PDF page 1, ADVENTURE PARK & WATER PARK; marker visually located within source artwork",
+      "review": "source-position-reviewed",
+      "description": "Shown in the supplied project layout. Construction and operating status are not verified."
+    }
+  ],
+  "sectors": [
+    {
+      "id": 1,
+      "anchor": [
+        3225,
+        1210
+      ],
+      "bounds": [
+        2310,
+        670,
+        3360,
+        1390
+      ],
+      "sourceRef": "PDF page 1, SECTOR 01 annotation, visual review"
+    },
+    {
+      "id": 2,
+      "anchor": [
+        2148.53,
+        2340.88
+      ],
+      "bounds": [
+        1930,
+        1560,
+        2370,
+        2350
+      ],
+      "sourceRef": "PDF page 1, SECTOR-2 label"
+    },
+    {
+      "id": 3,
+      "anchor": [
+        1584.64,
+        1679.5
+      ],
+      "bounds": [
+        1500,
+        1030,
+        2370,
+        1850
+      ],
+      "sourceRef": "PDF page 1, SECTOR-3 label"
+    },
+    {
+      "id": 4,
+      "anchor": [
+        1816.27,
+        915.18
+      ],
+      "bounds": [
+        1370,
+        245,
+        2400,
+        1060
+      ],
+      "sourceRef": "PDF page 1, SECTOR-4 label"
+    },
+    {
+      "id": 5,
+      "anchor": [
+        1434.69,
+        1489.38
+      ],
+      "bounds": [
+        10,
+        380,
+        1590,
+        2230
+      ],
+      "sourceRef": "PDF page 1, SECTOR-5 label; legacy camera extent"
+    },
+    {
+      "id": 6,
+      "anchor": [
+        1211.24,
+        330.74
+      ],
+      "bounds": [
+        990,
+        240,
+        1440,
+        555
+      ],
+      "sourceRef": "PDF page 1, SECTOR-6 label"
+    }
+  ]
+}

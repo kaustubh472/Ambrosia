@@ -1,0 +1,1431 @@
+{
+  "policy": "OCR evidence only. Dimensional formulas are not individual side measurements. No inferred direction or frontage.",
+  "rows": [
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "1",
+      "plotNumbers": [
+        1
+      ],
+      "dimensionExpressionMeters": "( 06.55 + 11.60 ) /2 x 23.25",
+      "areaSquareMeters": 210.99,
+      "areaSquareFeet": 2271.1,
+      "rawColumns": [
+        "1",
+        "( 06.55 + 11.60 ) /2 x 23.25",
+        "210.99",
+        "2,271.10"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "2",
+      "plotNumbers": [
+        2
+      ],
+      "dimensionExpressionMeters": "( 16.70 + 17.30 ) /2 x 12.00",
+      "areaSquareMeters": 204.0,
+      "areaSquareFeet": 2195.86,
+      "rawColumns": [
+        "2",
+        "( 16.70 + 17.30 ) /2 x 12.00",
+        "204.00",
+        "2,195.86"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "3",
+      "plotNumbers": [
+        3
+      ],
+      "dimensionExpressionMeters": "( 17.30 + 17.90 ) /2 x 12.00",
+      "areaSquareMeters": 211.2,
+      "areaSquareFeet": 2273.36,
+      "rawColumns": [
+        "3",
+        "( 17.30 + 17.90 ) /2 x 12.00",
+        "211.20",
+        "2,273.36"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "4",
+      "plotNumbers": [
+        4
+      ],
+      "dimensionExpressionMeters": "( 17.90 + 18.45 ) /2 x 11.20",
+      "areaSquareMeters": 203.56,
+      "areaSquareFeet": 2191.12,
+      "rawColumns": [
+        "4",
+        "( 17.90 + 18.45 ) /2 x 11.20",
+        "203.56",
+        "2,191.12"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "5",
+      "plotNumbers": [
+        5
+      ],
+      "dimensionExpressionMeters": "( 18.45 + 19.00 )/2 x 11.00",
+      "areaSquareMeters": 205.97,
+      "areaSquareFeet": 2217.06,
+      "rawColumns": [
+        "5",
+        "( 18.45 + 19.00 )/2 x 11.00",
+        "205.97",
+        "2,217.06"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "6",
+      "plotNumbers": [
+        6
+      ],
+      "dimensionExpressionMeters": "( 19.00 + 19.55 ) /2 x 11.00",
+      "areaSquareMeters": 212.02,
+      "areaSquareFeet": 2282.18,
+      "rawColumns": [
+        "6",
+        "( 19.00 + 19.55 ) /2 x 11.00",
+        "212.02",
+        "2,282.18"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "7",
+      "plotNumbers": [
+        7
+      ],
+      "dimensionExpressionMeters": "( 19.55+20.10 x 10.50",
+      "areaSquareMeters": 208.16,
+      "areaSquareFeet": 2240.63,
+      "rawColumns": [
+        "7",
+        "( 19.55+20.10 x 10.50",
+        "208.16",
+        "2,240.63"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "8",
+      "plotNumbers": [
+        8
+      ],
+      "dimensionExpressionMeters": "( 20.10 + 20.60 ) /2 x 10.50",
+      "areaSquareMeters": 213.67,
+      "areaSquareFeet": 2299.94,
+      "rawColumns": [
+        "8",
+        "( 20.10 + 20.60 ) /2 x 10.50",
+        "213.67",
+        "2,299.94"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "9",
+      "plotNumbers": [
+        9
+      ],
+      "dimensionExpressionMeters": "( 20.60 + 21.10 ) /2 x 10.00",
+      "areaSquareMeters": 208.5,
+      "areaSquareFeet": 2244.29,
+      "rawColumns": [
+        "9",
+        "( 20.60 + 21.10 ) /2 x 10.00",
+        "208.50",
+        "2,244.29"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "10",
+      "plotNumbers": [
+        10
+      ],
+      "dimensionExpressionMeters": "( 21.10+21.65 x 11.00",
+      "areaSquareMeters": 235.12,
+      "areaSquareFeet": 2530.83,
+      "rawColumns": [
+        "10",
+        "( 21.10+21.65 x 11.00",
+        "235,12",
+        "2,530.83"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "11",
+      "plotNumbers": [
+        11
+      ],
+      "dimensionExpressionMeters": "11.00 x 12.00",
+      "areaSquareMeters": 132.0,
+      "areaSquareFeet": 1420.85,
+      "rawColumns": [
+        "11",
+        "11.00 x 12.00",
+        "132.00",
+        "1,420.85"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "12 TO 17",
+      "plotNumbers": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "dimensionExpressionMeters": "7.00 x 12.00",
+      "areaSquareMeters": 84.0,
+      "areaSquareFeet": 904.18,
+      "rawColumns": [
+        "12 TO 17",
+        "7.00 x 12.00",
+        "84.00",
+        "904.18"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "18 & 19",
+      "plotNumbers": [
+        18,
+        19
+      ],
+      "dimensionExpressionMeters": "10.50 x 12.00",
+      "areaSquareMeters": 126.0,
+      "areaSquareFeet": 1356.26,
+      "rawColumns": [
+        "18 & 19",
+        "10.50 x 12.00",
+        "126.00",
+        "1,356.26"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "20 TO 24",
+      "plotNumbers": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "dimensionExpressionMeters": "6.60 x 12.00",
+      "areaSquareMeters": 79.2,
+      "areaSquareFeet": 852.51,
+      "rawColumns": [
+        "20 TO 24",
+        "6.60 x 12.00",
+        "79.20",
+        "852.51"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "25",
+      "plotNumbers": [
+        25
+      ],
+      "dimensionExpressionMeters": "( 08.30 + 13.20 ) /2 x 12.00",
+      "areaSquareMeters": 129.0,
+      "areaSquareFeet": 1388.56,
+      "rawColumns": [
+        "25",
+        "( 08.30 + 13.20 ) /2 x 12.00",
+        "129.00",
+        "1,388.56"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "26",
+      "plotNumbers": [
+        26
+      ],
+      "dimensionExpressionMeters": "( 07.60 + 12.55 ) /2 x 12.20",
+      "areaSquareMeters": 122.91,
+      "areaSquareFeet": 1323.0,
+      "rawColumns": [
+        "26",
+        "( 07.60 + 12.55 ) /2 x 12.20",
+        "122.91",
+        "1,323.00"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "27 TO 32",
+      "plotNumbers": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "dimensionExpressionMeters": "7.00 x 12.20",
+      "areaSquareMeters": 85.4,
+      "areaSquareFeet": 919.25,
+      "rawColumns": [
+        "27 TO 32",
+        "7.00 x 12.20",
+        "85.40",
+        "919.25"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "33 & 34",
+      "plotNumbers": [
+        33,
+        34
+      ],
+      "dimensionExpressionMeters": "10.50 x 12.20",
+      "areaSquareMeters": 128.1,
+      "areaSquareFeet": 1378.87,
+      "rawColumns": [
+        "33 & 34",
+        "10.50 x 12.20",
+        "128.10",
+        "1,378.87"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "35 TO 40",
+      "plotNumbers": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "dimensionExpressionMeters": "7.00 x 12.20",
+      "areaSquareMeters": 85.4,
+      "areaSquareFeet": 919.25,
+      "rawColumns": [
+        "35 TO 40",
+        "7.00 x 12.20",
+        "85.40",
+        "919.25"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "41 & 42",
+      "plotNumbers": [
+        41,
+        42
+      ],
+      "dimensionExpressionMeters": "11.25 x 12.20",
+      "areaSquareMeters": 137.25,
+      "areaSquareFeet": 1477.36,
+      "rawColumns": [
+        "41 & 42",
+        "11.25 x 12.20",
+        "137.25",
+        "1,477.36"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "43 TO 48",
+      "plotNumbers": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "dimensionExpressionMeters": "7.00 x 12.20",
+      "areaSquareMeters": 85.4,
+      "areaSquareFeet": 919.25,
+      "rawColumns": [
+        "43 TO 48",
+        "7.00 x 12.20",
+        "85.40",
+        "919.25"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "49 & 50",
+      "plotNumbers": [
+        49,
+        50
+      ],
+      "dimensionExpressionMeters": "10.50 x 12.20",
+      "areaSquareMeters": 128.1,
+      "areaSquareFeet": 1378.87,
+      "rawColumns": [
+        "49 & 50",
+        "10.50 x 12.20",
+        "128.10",
+        "1,378.87"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "51 TO 56",
+      "plotNumbers": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "dimensionExpressionMeters": "7.00 x 12.20",
+      "areaSquareMeters": 85.4,
+      "areaSquareFeet": 919.25,
+      "rawColumns": [
+        "51 TO 56",
+        "7.00 x 12.20",
+        "85.40",
+        "919.25"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "57",
+      "plotNumbers": [
+        57
+      ],
+      "dimensionExpressionMeters": "( 12.55 + 17.45 ) /2 x 12.20",
+      "areaSquareMeters": 183.0,
+      "areaSquareFeet": 1969.81,
+      "rawColumns": [
+        "57",
+        "( 12.55 + 17.45 ) /2 x 12.20",
+        "183.00",
+        "1,969.81"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "58",
+      "plotNumbers": [
+        58
+      ],
+      "dimensionExpressionMeters": "10.00 x 12.55",
+      "areaSquareMeters": 125.5,
+      "areaSquareFeet": 1350.88,
+      "rawColumns": [
+        "58",
+        "10.00 x 12.55",
+        "125.50",
+        "1,350.88"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "59 TO 68",
+      "plotNumbers": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "dimensionExpressionMeters": "6.90 x 12.55",
+      "areaSquareMeters": 86.6,
+      "areaSquareFeet": 932.11,
+      "rawColumns": [
+        "59 TO 68",
+        "6.90 x 12.55",
+        "86.60",
+        "932.11"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "69",
+      "plotNumbers": [
+        69
+      ],
+      "dimensionExpressionMeters": "11.35 x 12.55",
+      "areaSquareMeters": 142.44,
+      "areaSquareFeet": 1533.25,
+      "rawColumns": [
+        "69",
+        "11.35 x 12.55",
+        "142.44",
+        "1,533.25"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "70",
+      "plotNumbers": [
+        70
+      ],
+      "dimensionExpressionMeters": "( 17.35 + 17.40 ) /2 x 11.00",
+      "areaSquareMeters": 191.12,
+      "areaSquareFeet": 2057.22,
+      "rawColumns": [
+        "70",
+        "( 17.35 + 17.40 ) /2 x 11.00",
+        "191.12",
+        "2,057.22"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "71",
+      "plotNumbers": [
+        71
+      ],
+      "dimensionExpressionMeters": "( 17.40 + 17.45 ) /2 x 8.00",
+      "areaSquareMeters": 139.4,
+      "areaSquareFeet": 1500.5,
+      "rawColumns": [
+        "71",
+        "( 17.40 + 17.45 ) /2 x 8.00",
+        "139.40",
+        "1,500.50"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "72",
+      "plotNumbers": [
+        72
+      ],
+      "dimensionExpressionMeters": "( 17.45 + 17.60 ) /2 x 8.00",
+      "areaSquareMeters": 140.2,
+      "areaSquareFeet": 1509.11,
+      "rawColumns": [
+        "72",
+        "( 17.45 + 17.60 ) /2 x 8.00",
+        "140.20",
+        "1,509.11"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+      "plotRangeText": "73",
+      "plotNumbers": [
+        73
+      ],
+      "dimensionExpressionMeters": "( 17.60 + 17.75 ) /2 x 8.00",
+      "areaSquareMeters": 141.4,
+      "areaSquareFeet": 1522.03,
+      "rawColumns": [
+        "73",
+        "( 17.60 + 17.75 ) /2 x 8.00",
+        "141.40",
+        "1,522.03"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "74",
+      "plotNumbers": [
+        74
+      ],
+      "dimensionExpressionMeters": "( 17.75 + 17.90 x 8.00",
+      "areaSquareMeters": 142.6,
+      "areaSquareFeet": 1534.95,
+      "rawColumns": [
+        "74",
+        "( 17.75 + 17.90 x 8.00",
+        "142.60",
+        "1,534.95"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "75",
+      "plotNumbers": [
+        75
+      ],
+      "dimensionExpressionMeters": "( 17.90+18.05 x 8.00",
+      "areaSquareMeters": 143.8,
+      "areaSquareFeet": 1547.86,
+      "rawColumns": [
+        "75",
+        "( 17.90+18.05 x 8.00",
+        "143.80",
+        "1,547.86"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "76",
+      "plotNumbers": [
+        76
+      ],
+      "dimensionExpressionMeters": "( 18.05 + 18.20)/2 x 8.00",
+      "areaSquareMeters": 145.0,
+      "areaSquareFeet": 1560.78,
+      "rawColumns": [
+        "76",
+        "( 18.05 + 18.20)/2 x 8.00",
+        "145.00",
+        "1,560.78"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "77",
+      "plotNumbers": [
+        77
+      ],
+      "dimensionExpressionMeters": "( 18.20 + 18.35 x 8.00",
+      "areaSquareMeters": 146.2,
+      "areaSquareFeet": 1573.7,
+      "rawColumns": [
+        "77",
+        "( 18.20 + 18.35 x 8.00",
+        "146.20",
+        "1,573.70"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "78",
+      "plotNumbers": [
+        78
+      ],
+      "dimensionExpressionMeters": "( 18.35 + 18.50 ) /2 x 8.00",
+      "areaSquareMeters": 147.4,
+      "areaSquareFeet": 1586.61,
+      "rawColumns": [
+        "78",
+        "( 18.35 + 18.50 ) /2 x 8.00",
+        "147.40",
+        "1,586.61"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "79",
+      "plotNumbers": [
+        79
+      ],
+      "dimensionExpressionMeters": "( 18.50 + 18.65 ) /2 x 8.00",
+      "areaSquareMeters": 148.6,
+      "areaSquareFeet": 1599.53,
+      "rawColumns": [
+        "79",
+        "( 18.50 + 18.65 ) /2 x 8.00",
+        "148.60",
+        "1,599.53"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "80",
+      "plotNumbers": [
+        80
+      ],
+      "dimensionExpressionMeters": "( 18.65 + 18.80 ) /2 x 8.00",
+      "areaSquareMeters": 149.8,
+      "areaSquareFeet": 1612.45,
+      "rawColumns": [
+        "80",
+        "( 18.65 + 18.80 ) /2 x 8.00",
+        "149.80",
+        "1,612.45"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "81",
+      "plotNumbers": [
+        81
+      ],
+      "dimensionExpressionMeters": "( 05.30 + 10.25 ) /2 x 22.40",
+      "areaSquareMeters": 174.16,
+      "areaSquareFeet": 1874.66,
+      "rawColumns": [
+        "81",
+        "( 05.30 + 10.25 ) /2 x 22.40",
+        "174.16",
+        "1,874.66"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "82",
+      "plotNumbers": [
+        82
+      ],
+      "dimensionExpressionMeters": "( 16.10 + 19.25 ) /2 x 10.00",
+      "areaSquareMeters": 176.75,
+      "areaSquareFeet": 1902.54,
+      "rawColumns": [
+        "82",
+        "( 16.10 + 19.25 ) /2 x 10.00",
+        "176.75",
+        "1,902.54"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "83",
+      "plotNumbers": [
+        83
+      ],
+      "dimensionExpressionMeters": "( 19.25 + 22.15 ) /2 x 9.00",
+      "areaSquareMeters": 186.3,
+      "areaSquareFeet": 2005.33,
+      "rawColumns": [
+        "83",
+        "( 19.25 + 22.15 ) /2 x 9.00",
+        "186.30",
+        "2,005.33"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "84",
+      "plotNumbers": [
+        84
+      ],
+      "dimensionExpressionMeters": "( 22.15 + 25.30 ) /2 x",
+      "areaSquareMeters": 237.27,
+      "areaSquareFeet": 2553.97,
+      "rawColumns": [
+        "84",
+        "( 22.15 + 25.30 ) /2 x",
+        "237.27",
+        "2,553.97"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "85",
+      "plotNumbers": [
+        85
+      ],
+      "dimensionExpressionMeters": "( 25.30 + 28.80 ) /2 x",
+      "areaSquareMeters": 297.55,
+      "areaSquareFeet": 3202.83,
+      "rawColumns": [
+        "85",
+        "( 25.30 + 28.80 ) /2 x",
+        "297.55",
+        "3,202.83"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "86",
+      "plotNumbers": [
+        86
+      ],
+      "dimensionExpressionMeters": "( 05.80 + 10.85 ) x",
+      "areaSquareMeters": 133.2,
+      "areaSquareFeet": 1433.76,
+      "rawColumns": [
+        "86",
+        "( 05.80 + 10.85 ) x",
+        "133.20",
+        "1,433.76"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "87 & 88",
+      "plotNumbers": [
+        87,
+        88
+      ],
+      "dimensionExpressionMeters": "7.00 x",
+      "areaSquareMeters": 112.0,
+      "areaSquareFeet": 1205.57,
+      "rawColumns": [
+        "87 & 88",
+        "7.00 x",
+        "112.00",
+        "1,205.57"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "89",
+      "plotNumbers": [
+        89
+      ],
+      "dimensionExpressionMeters": "9.00 x",
+      "areaSquareMeters": 144.0,
+      "areaSquareFeet": 1550.02,
+      "rawColumns": [
+        "89",
+        "9.00 x",
+        "144.00",
+        "1,550.02"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "90",
+      "plotNumbers": [
+        90
+      ],
+      "dimensionExpressionMeters": "10.00",
+      "areaSquareMeters": 170.0,
+      "areaSquareFeet": 1829.88,
+      "rawColumns": [
+        "90",
+        "10.00",
+        "170.00",
+        "1,829.88"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "91 TO 94",
+      "plotNumbers": [
+        91,
+        92,
+        93,
+        94
+      ],
+      "dimensionExpressionMeters": "9.00",
+      "areaSquareMeters": 153.0,
+      "areaSquareFeet": 1646.89,
+      "rawColumns": [
+        "91 TO 94",
+        "9.00",
+        "153.00",
+        "1,646.89"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "95 & 96",
+      "plotNumbers": [
+        95,
+        96
+      ],
+      "dimensionExpressionMeters": "10.00",
+      "areaSquareMeters": 170.0,
+      "areaSquareFeet": 1829.88,
+      "rawColumns": [
+        "95 & 96",
+        "10.00",
+        "170.00",
+        "1,829.88"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "97 TO 100",
+      "plotNumbers": [
+        97,
+        98,
+        99,
+        100
+      ],
+      "dimensionExpressionMeters": "9.00",
+      "areaSquareMeters": 153.0,
+      "areaSquareFeet": 1646.89,
+      "rawColumns": [
+        "97 TO 100",
+        "9.00",
+        "153.00",
+        "1,646.89"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "101",
+      "plotNumbers": [
+        101
+      ],
+      "dimensionExpressionMeters": "10.00 x",
+      "areaSquareMeters": 170.0,
+      "areaSquareFeet": 1829.88,
+      "rawColumns": [
+        "101",
+        "10.00 x",
+        "170.00",
+        "1,829.88"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "102",
+      "plotNumbers": [
+        102
+      ],
+      "dimensionExpressionMeters": "10.00 x",
+      "areaSquareMeters": 180.0,
+      "areaSquareFeet": 1937.52,
+      "rawColumns": [
+        "102",
+        "10.00 x",
+        "180.00",
+        "1,937.52"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "103 TO 106",
+      "plotNumbers": [
+        103,
+        104,
+        105,
+        106
+      ],
+      "dimensionExpressionMeters": "9.00 x",
+      "areaSquareMeters": 162.0,
+      "areaSquareFeet": 1743.77,
+      "rawColumns": [
+        "103 TO 106",
+        "9.00 x",
+        "162.00",
+        "1,743.77"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "107",
+      "plotNumbers": [
+        107
+      ],
+      "dimensionExpressionMeters": "10.00 x 18.00",
+      "areaSquareMeters": 180.0,
+      "areaSquareFeet": 1937.52,
+      "rawColumns": [
+        "107",
+        "10.00 x 18.00",
+        "180.00",
+        "1,937.52"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "108",
+      "plotNumbers": [
+        108
+      ],
+      "dimensionExpressionMeters": "10.00 x 20.00",
+      "areaSquareMeters": 200.0,
+      "areaSquareFeet": 2152.8,
+      "rawColumns": [
+        "108",
+        "10.00 x 20.00",
+        "200.00",
+        "2,152.80"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "109 TO 112",
+      "plotNumbers": [
+        109,
+        110,
+        111,
+        112
+      ],
+      "dimensionExpressionMeters": "9.00 x 20.00",
+      "areaSquareMeters": 180.0,
+      "areaSquareFeet": 1937.52,
+      "rawColumns": [
+        "109 TO 112",
+        "9.00 x 20.00",
+        "180.00",
+        "1,937.52"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "113",
+      "plotNumbers": [
+        113
+      ],
+      "dimensionExpressionMeters": "10.00 x 20.00",
+      "areaSquareMeters": 200.0,
+      "areaSquareFeet": 2152.8,
+      "rawColumns": [
+        "113",
+        "10.00 x 20.00",
+        "200.00",
+        "2,152.80"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "114",
+      "plotNumbers": [
+        114
+      ],
+      "dimensionExpressionMeters": "11.00 x 12.00",
+      "areaSquareMeters": 132.0,
+      "areaSquareFeet": 1420.85,
+      "rawColumns": [
+        "114",
+        "11.00 x 12.00",
+        "132.00",
+        "1,420.85"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "115 TO 120",
+      "plotNumbers": [
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "dimensionExpressionMeters": "7.00 x 12.00",
+      "areaSquareMeters": 84.0,
+      "areaSquareFeet": 904.18,
+      "rawColumns": [
+        "115 TO 120",
+        "7.00 x 12.00",
+        "84.00",
+        "904.18"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "121 & 122",
+      "plotNumbers": [
+        121,
+        122
+      ],
+      "dimensionExpressionMeters": "10.00 x 12.00",
+      "areaSquareMeters": 120.0,
+      "areaSquareFeet": 1291.68,
+      "rawColumns": [
+        "121 & 122",
+        "10.00 x 12.00",
+        "120.00",
+        "1,291.68"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "123 TO 129",
+      "plotNumbers": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "dimensionExpressionMeters": "6.50 x 12.00",
+      "areaSquareMeters": 78.0,
+      "areaSquareFeet": 839.59,
+      "rawColumns": [
+        "123 TO 129",
+        "6.50 x 12.00",
+        "78.00",
+        "839.59"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "130",
+      "plotNumbers": [
+        130
+      ],
+      "dimensionExpressionMeters": "( 08.20 + 12.00 x 12.00",
+      "areaSquareMeters": 121.2,
+      "areaSquareFeet": 1304.6,
+      "rawColumns": [
+        "130",
+        "( 08.20 + 12.00 x 12.00",
+        "121.20",
+        "1,304.60"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "131",
+      "plotNumbers": [
+        131
+      ],
+      "dimensionExpressionMeters": "( 08.70+13.40 x 24.45",
+      "areaSquareMeters": 270.17,
+      "areaSquareFeet": 2908.11,
+      "rawColumns": [
+        "131",
+        "( 08.70+13.40 x 24.45",
+        "270.17",
+        "2,908.11"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "132",
+      "plotNumbers": [
+        132
+      ],
+      "dimensionExpressionMeters": "( 18.00+19.00 x 11.50",
+      "areaSquareMeters": 212.75,
+      "areaSquareFeet": 2290.04,
+      "rawColumns": [
+        "132",
+        "( 18.00+19.00 x 11.50",
+        "212.75",
+        "2,290.04"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    },
+    {
+      "sectorCandidate": 3,
+      "sectorBasis": "Handwritten S-3 header on scan page 1; second page is continuation",
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "plotRangeText": "133",
+      "plotNumbers": [
+        133
+      ],
+      "dimensionExpressionMeters": "( 19.00 + 20.00 x 11.00",
+      "areaSquareMeters": 214.5,
+      "areaSquareFeet": 2308.88,
+      "rawColumns": [
+        "133",
+        "( 19.00 + 20.00 x 11.00",
+        "214.50",
+        "2,308.88"
+      ],
+      "review": "pending source and sector confirmation",
+      "approved": false
+    }
+  ],
+  "inventoryComparisons": [
+    {
+      "plotId": "3-81",
+      "workbookArea": 1874,
+      "scanAreaDraft": 1874.66,
+      "difference": 0.66,
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "review": "pending; no inventory changes applied"
+    },
+    {
+      "plotId": "3-82",
+      "workbookArea": 1902,
+      "scanAreaDraft": 1902.54,
+      "difference": 0.54,
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "review": "pending; no inventory changes applied"
+    },
+    {
+      "plotId": "3-83",
+      "workbookArea": 2005,
+      "scanAreaDraft": 2005.33,
+      "difference": 0.33,
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "review": "pending; no inventory changes applied"
+    },
+    {
+      "plotId": "3-84",
+      "workbookArea": 2553,
+      "scanAreaDraft": 2553.97,
+      "difference": 0.97,
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "review": "pending; no inventory changes applied"
+    },
+    {
+      "plotId": "3-85",
+      "workbookArea": 3202,
+      "scanAreaDraft": 3202.83,
+      "difference": 0.83,
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "review": "pending; no inventory changes applied"
+    },
+    {
+      "plotId": "3-86",
+      "workbookArea": 1433,
+      "scanAreaDraft": 1433.76,
+      "difference": 0.76,
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "review": "pending; no inventory changes applied"
+    },
+    {
+      "plotId": "3-130",
+      "workbookArea": 1304,
+      "scanAreaDraft": 1304.6,
+      "difference": 0.6,
+      "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+      "review": "pending; no inventory changes applied"
+    }
+  ]
+}

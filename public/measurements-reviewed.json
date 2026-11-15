@@ -1,0 +1,1729 @@
+[
+  {
+    "calculatedAreaSqM": 210.99375,
+    "formulaAreaDifferenceSqM": 0.00375,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      1
+    ],
+    "rangeText": "1",
+    "unit": "m",
+    "terms": [
+      6.55,
+      11.6,
+      23.25
+    ],
+    "formulaKind": "average-times",
+    "expression": "(6.55 + 11.60) / 2 x 23.25",
+    "printedAreaSqM": 210.99,
+    "printedAreaSqFt": 2271.1,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 204.0,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      2
+    ],
+    "rangeText": "2",
+    "unit": "m",
+    "terms": [
+      16.7,
+      17.3,
+      12
+    ],
+    "formulaKind": "average-times",
+    "expression": "(16.70 + 17.30) / 2 x 12.00",
+    "printedAreaSqM": 204.0,
+    "printedAreaSqFt": 2195.86,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 211.2,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      3
+    ],
+    "rangeText": "3",
+    "unit": "m",
+    "terms": [
+      17.3,
+      17.9,
+      12
+    ],
+    "formulaKind": "average-times",
+    "expression": "(17.30 + 17.90) / 2 x 12.00",
+    "printedAreaSqM": 211.2,
+    "printedAreaSqFt": 2273.36,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 203.56,
+    "formulaAreaDifferenceSqM": -0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      4
+    ],
+    "rangeText": "4",
+    "unit": "m",
+    "terms": [
+      17.9,
+      18.45,
+      11.2
+    ],
+    "formulaKind": "average-times",
+    "expression": "(17.90 + 18.45) / 2 x 11.20",
+    "printedAreaSqM": 203.56,
+    "printedAreaSqFt": 2191.12,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 205.975,
+    "formulaAreaDifferenceSqM": 0.005,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      5
+    ],
+    "rangeText": "5",
+    "unit": "m",
+    "terms": [
+      18.45,
+      19,
+      11
+    ],
+    "formulaKind": "average-times",
+    "expression": "(18.45 + 19.00) / 2 x 11.00",
+    "printedAreaSqM": 205.97,
+    "printedAreaSqFt": 2217.06,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 212.025,
+    "formulaAreaDifferenceSqM": 0.005,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      6
+    ],
+    "rangeText": "6",
+    "unit": "m",
+    "terms": [
+      19,
+      19.55,
+      11
+    ],
+    "formulaKind": "average-times",
+    "expression": "(19.00 + 19.55) / 2 x 11.00",
+    "printedAreaSqM": 212.02,
+    "printedAreaSqFt": 2282.18,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 208.1625,
+    "formulaAreaDifferenceSqM": 0.0025,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      7
+    ],
+    "rangeText": "7",
+    "unit": "m",
+    "terms": [
+      19.55,
+      20.1,
+      10.5
+    ],
+    "formulaKind": "average-times",
+    "expression": "(19.55 + 20.10) / 2 x 10.50",
+    "printedAreaSqM": 208.16,
+    "printedAreaSqFt": 2240.63,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 213.675,
+    "formulaAreaDifferenceSqM": 0.005,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      8
+    ],
+    "rangeText": "8",
+    "unit": "m",
+    "terms": [
+      20.1,
+      20.6,
+      10.5
+    ],
+    "formulaKind": "average-times",
+    "expression": "(20.10 + 20.60) / 2 x 10.50",
+    "printedAreaSqM": 213.67,
+    "printedAreaSqFt": 2299.94,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 208.5,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      9
+    ],
+    "rangeText": "9",
+    "unit": "m",
+    "terms": [
+      20.6,
+      21.1,
+      10
+    ],
+    "formulaKind": "average-times",
+    "expression": "(20.60 + 21.10) / 2 x 10.00",
+    "printedAreaSqM": 208.5,
+    "printedAreaSqFt": 2244.29,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 235.125,
+    "formulaAreaDifferenceSqM": 0.005,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      10
+    ],
+    "rangeText": "10",
+    "unit": "m",
+    "terms": [
+      21.1,
+      21.65,
+      11
+    ],
+    "formulaKind": "average-times",
+    "expression": "(21.10 + 21.65) / 2 x 11.00",
+    "printedAreaSqM": 235.12,
+    "printedAreaSqFt": 2530.83,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 132,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      11
+    ],
+    "rangeText": "11",
+    "unit": "m",
+    "terms": [
+      11,
+      12
+    ],
+    "formulaKind": "product",
+    "expression": "11.00 x 12.00",
+    "printedAreaSqM": 132.0,
+    "printedAreaSqFt": 1420.85,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 84,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "rangeText": "12 TO 17",
+    "unit": "m",
+    "terms": [
+      7,
+      12
+    ],
+    "formulaKind": "product",
+    "expression": "7.00 x 12.00",
+    "printedAreaSqM": 84.0,
+    "printedAreaSqFt": 904.18,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 126.0,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      18,
+      19
+    ],
+    "rangeText": "18 & 19",
+    "unit": "m",
+    "terms": [
+      10.5,
+      12
+    ],
+    "formulaKind": "product",
+    "expression": "10.50 x 12.00",
+    "printedAreaSqM": 126.0,
+    "printedAreaSqFt": 1356.26,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 79.2,
+    "formulaAreaDifferenceSqM": -0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "rangeText": "20 TO 24",
+    "unit": "m",
+    "terms": [
+      6.6,
+      12
+    ],
+    "formulaKind": "product",
+    "expression": "6.60 x 12.00",
+    "printedAreaSqM": 79.2,
+    "printedAreaSqFt": 852.51,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 129.0,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      25
+    ],
+    "rangeText": "25",
+    "unit": "m",
+    "terms": [
+      8.3,
+      13.2,
+      12
+    ],
+    "formulaKind": "average-times",
+    "expression": "(8.30 + 13.20) / 2 x 12.00",
+    "printedAreaSqM": 129.0,
+    "printedAreaSqFt": 1388.56,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 122.915,
+    "formulaAreaDifferenceSqM": 0.005,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      26
+    ],
+    "rangeText": "26",
+    "unit": "m",
+    "terms": [
+      7.6,
+      12.55,
+      12.2
+    ],
+    "formulaKind": "average-times",
+    "expression": "(7.60 + 12.55) / 2 x 12.20",
+    "printedAreaSqM": 122.91,
+    "printedAreaSqFt": 1323.0,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 85.4,
+    "formulaAreaDifferenceSqM": -0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "rangeText": "27 TO 32",
+    "unit": "m",
+    "terms": [
+      7,
+      12.2
+    ],
+    "formulaKind": "product",
+    "expression": "7.00 x 12.20",
+    "printedAreaSqM": 85.4,
+    "printedAreaSqFt": 919.25,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 128.1,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      33,
+      34
+    ],
+    "rangeText": "33 & 34",
+    "unit": "m",
+    "terms": [
+      10.5,
+      12.2
+    ],
+    "formulaKind": "product",
+    "expression": "10.50 x 12.20",
+    "printedAreaSqM": 128.1,
+    "printedAreaSqFt": 1378.87,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 85.4,
+    "formulaAreaDifferenceSqM": -0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "rangeText": "35 TO 40",
+    "unit": "m",
+    "terms": [
+      7,
+      12.2
+    ],
+    "formulaKind": "product",
+    "expression": "7.00 x 12.20",
+    "printedAreaSqM": 85.4,
+    "printedAreaSqFt": 919.25,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 137.25,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      41,
+      42
+    ],
+    "rangeText": "41 & 42",
+    "unit": "m",
+    "terms": [
+      11.25,
+      12.2
+    ],
+    "formulaKind": "product",
+    "expression": "11.25 x 12.20",
+    "printedAreaSqM": 137.25,
+    "printedAreaSqFt": 1477.36,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 85.4,
+    "formulaAreaDifferenceSqM": -0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "rangeText": "43 TO 48",
+    "unit": "m",
+    "terms": [
+      7,
+      12.2
+    ],
+    "formulaKind": "product",
+    "expression": "7.00 x 12.20",
+    "printedAreaSqM": 85.4,
+    "printedAreaSqFt": 919.25,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 128.1,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      49,
+      50
+    ],
+    "rangeText": "49 & 50",
+    "unit": "m",
+    "terms": [
+      10.5,
+      12.2
+    ],
+    "formulaKind": "product",
+    "expression": "10.50 x 12.20",
+    "printedAreaSqM": 128.1,
+    "printedAreaSqFt": 1378.87,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 85.4,
+    "formulaAreaDifferenceSqM": -0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "rangeText": "51 TO 56",
+    "unit": "m",
+    "terms": [
+      7,
+      12.2
+    ],
+    "formulaKind": "product",
+    "expression": "7.00 x 12.20",
+    "printedAreaSqM": 85.4,
+    "printedAreaSqFt": 919.25,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 183.0,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      57
+    ],
+    "rangeText": "57",
+    "unit": "m",
+    "terms": [
+      12.55,
+      17.45,
+      12.2
+    ],
+    "formulaKind": "average-times",
+    "expression": "(12.55 + 17.45) / 2 x 12.20",
+    "printedAreaSqM": 183.0,
+    "printedAreaSqFt": 1969.81,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 125.5,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      58
+    ],
+    "rangeText": "58",
+    "unit": "m",
+    "terms": [
+      10,
+      12.55
+    ],
+    "formulaKind": "product",
+    "expression": "10.00 x 12.55",
+    "printedAreaSqM": 125.5,
+    "printedAreaSqFt": 1350.88,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 86.595,
+    "formulaAreaDifferenceSqM": -0.005,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+    ],
+    "rangeText": "59 TO 68",
+    "unit": "m",
+    "terms": [
+      6.9,
+      12.55
+    ],
+    "formulaKind": "product",
+    "expression": "6.90 x 12.55",
+    "printedAreaSqM": 86.6,
+    "printedAreaSqFt": 932.11,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 142.4425,
+    "formulaAreaDifferenceSqM": 0.0025,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      69
+    ],
+    "rangeText": "69",
+    "unit": "m",
+    "terms": [
+      11.35,
+      12.55
+    ],
+    "formulaKind": "product",
+    "expression": "11.35 x 12.55",
+    "printedAreaSqM": 142.44,
+    "printedAreaSqFt": 1533.25,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 191.125,
+    "formulaAreaDifferenceSqM": 0.005,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      70
+    ],
+    "rangeText": "70",
+    "unit": "m",
+    "terms": [
+      17.35,
+      17.4,
+      11
+    ],
+    "formulaKind": "average-times",
+    "expression": "(17.35 + 17.40) / 2 x 11.00",
+    "printedAreaSqM": 191.12,
+    "printedAreaSqFt": 2057.22,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 139.4,
+    "formulaAreaDifferenceSqM": -0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      71
+    ],
+    "rangeText": "71",
+    "unit": "m",
+    "terms": [
+      17.4,
+      17.45,
+      8
+    ],
+    "formulaKind": "average-times",
+    "expression": "(17.40 + 17.45) / 2 x 8.00",
+    "printedAreaSqM": 139.4,
+    "printedAreaSqFt": 1500.5,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 140.2,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      72
+    ],
+    "rangeText": "72",
+    "unit": "m",
+    "terms": [
+      17.45,
+      17.6,
+      8
+    ],
+    "formulaKind": "average-times",
+    "expression": "(17.45 + 17.60) / 2 x 8.00",
+    "printedAreaSqM": 140.2,
+    "printedAreaSqFt": 1509.11,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 141.4,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      73
+    ],
+    "rangeText": "73",
+    "unit": "m",
+    "terms": [
+      17.6,
+      17.75,
+      8
+    ],
+    "formulaKind": "average-times",
+    "expression": "(17.60 + 17.75) / 2 x 8.00",
+    "printedAreaSqM": 141.4,
+    "printedAreaSqFt": 1522.03,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-1.jpg",
+    "sourcePage": 1,
+    "sourceSha256": "3705fbeb63e4863e9b349e92076c3a0a0398625413a156bc1075f43d13e5c76e",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 142.6,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      74
+    ],
+    "rangeText": "74",
+    "unit": "m",
+    "terms": [
+      17.75,
+      17.9,
+      8
+    ],
+    "formulaKind": "average-times",
+    "expression": "(17.75 + 17.90) / 2 x 8.00",
+    "printedAreaSqM": 142.6,
+    "printedAreaSqFt": 1534.95,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 143.8,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      75
+    ],
+    "rangeText": "75",
+    "unit": "m",
+    "terms": [
+      17.9,
+      18.05,
+      8
+    ],
+    "formulaKind": "average-times",
+    "expression": "(17.90 + 18.05) / 2 x 8.00",
+    "printedAreaSqM": 143.8,
+    "printedAreaSqFt": 1547.86,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 145.0,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      76
+    ],
+    "rangeText": "76",
+    "unit": "m",
+    "terms": [
+      18.05,
+      18.2,
+      8
+    ],
+    "formulaKind": "average-times",
+    "expression": "(18.05 + 18.20) / 2 x 8.00",
+    "printedAreaSqM": 145.0,
+    "printedAreaSqFt": 1560.78,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 146.2,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      77
+    ],
+    "rangeText": "77",
+    "unit": "m",
+    "terms": [
+      18.2,
+      18.35,
+      8
+    ],
+    "formulaKind": "average-times",
+    "expression": "(18.20 + 18.35) / 2 x 8.00",
+    "printedAreaSqM": 146.2,
+    "printedAreaSqFt": 1573.7,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 147.4,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      78
+    ],
+    "rangeText": "78",
+    "unit": "m",
+    "terms": [
+      18.35,
+      18.5,
+      8
+    ],
+    "formulaKind": "average-times",
+    "expression": "(18.35 + 18.50) / 2 x 8.00",
+    "printedAreaSqM": 147.4,
+    "printedAreaSqFt": 1586.61,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 148.6,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      79
+    ],
+    "rangeText": "79",
+    "unit": "m",
+    "terms": [
+      18.5,
+      18.65,
+      8
+    ],
+    "formulaKind": "average-times",
+    "expression": "(18.50 + 18.65) / 2 x 8.00",
+    "printedAreaSqM": 148.6,
+    "printedAreaSqFt": 1599.53,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 149.8,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      80
+    ],
+    "rangeText": "80",
+    "unit": "m",
+    "terms": [
+      18.65,
+      18.8,
+      8
+    ],
+    "formulaKind": "average-times",
+    "expression": "(18.65 + 18.80) / 2 x 8.00",
+    "printedAreaSqM": 149.8,
+    "printedAreaSqFt": 1612.45,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 174.16,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      81
+    ],
+    "rangeText": "81",
+    "unit": "m",
+    "terms": [
+      5.3,
+      10.25,
+      22.4
+    ],
+    "formulaKind": "average-times",
+    "expression": "(5.30 + 10.25) / 2 x 22.40",
+    "printedAreaSqM": 174.16,
+    "printedAreaSqFt": 1874.66,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 176.75,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      82
+    ],
+    "rangeText": "82",
+    "unit": "m",
+    "terms": [
+      16.1,
+      19.25,
+      10
+    ],
+    "formulaKind": "average-times",
+    "expression": "(16.10 + 19.25) / 2 x 10.00",
+    "printedAreaSqM": 176.75,
+    "printedAreaSqFt": 1902.54,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 186.3,
+    "formulaAreaDifferenceSqM": -0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      83
+    ],
+    "rangeText": "83",
+    "unit": "m",
+    "terms": [
+      19.25,
+      22.15,
+      9
+    ],
+    "formulaKind": "average-times",
+    "expression": "(19.25 + 22.15) / 2 x 9.00",
+    "printedAreaSqM": 186.3,
+    "printedAreaSqFt": 2005.33,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 237.25,
+    "formulaAreaDifferenceSqM": -0.02,
+    "formulaNeedsReview": true,
+    "sector": 3,
+    "plotNumbers": [
+      84
+    ],
+    "rangeText": "84",
+    "unit": "m",
+    "terms": [
+      22.15,
+      25.3,
+      10
+    ],
+    "formulaKind": "average-times",
+    "expression": "(22.15 + 25.30) / 2 x 10.00",
+    "printedAreaSqM": 237.27,
+    "printedAreaSqFt": 2553.97,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 297.55,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      85
+    ],
+    "rangeText": "85",
+    "unit": "m",
+    "terms": [
+      25.3,
+      28.8,
+      11
+    ],
+    "formulaKind": "average-times",
+    "expression": "(25.30 + 28.80) / 2 x 11.00",
+    "printedAreaSqM": 297.55,
+    "printedAreaSqFt": 3202.83,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 133.2,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      86
+    ],
+    "rangeText": "86",
+    "unit": "m",
+    "terms": [
+      5.8,
+      10.85,
+      16
+    ],
+    "formulaKind": "average-times",
+    "expression": "(5.80 + 10.85) / 2 x 16.00",
+    "printedAreaSqM": 133.2,
+    "printedAreaSqFt": 1433.76,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 112,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      87,
+      88
+    ],
+    "rangeText": "87 & 88",
+    "unit": "m",
+    "terms": [
+      7,
+      16
+    ],
+    "formulaKind": "product",
+    "expression": "7.00 x 16.00",
+    "printedAreaSqM": 112.0,
+    "printedAreaSqFt": 1205.57,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 144,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      89
+    ],
+    "rangeText": "89",
+    "unit": "m",
+    "terms": [
+      9,
+      16
+    ],
+    "formulaKind": "product",
+    "expression": "9.00 x 16.00",
+    "printedAreaSqM": 144.0,
+    "printedAreaSqFt": 1550.02,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 170,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      90
+    ],
+    "rangeText": "90",
+    "unit": "m",
+    "terms": [
+      10,
+      17
+    ],
+    "formulaKind": "product",
+    "expression": "10.00 x 17.00",
+    "printedAreaSqM": 170.0,
+    "printedAreaSqFt": 1829.88,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 153,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      91,
+      92,
+      93,
+      94
+    ],
+    "rangeText": "91 TO 94",
+    "unit": "m",
+    "terms": [
+      9,
+      17
+    ],
+    "formulaKind": "product",
+    "expression": "9.00 x 17.00",
+    "printedAreaSqM": 153.0,
+    "printedAreaSqFt": 1646.89,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 170,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      95,
+      96
+    ],
+    "rangeText": "95 & 96",
+    "unit": "m",
+    "terms": [
+      10,
+      17
+    ],
+    "formulaKind": "product",
+    "expression": "10.00 x 17.00",
+    "printedAreaSqM": 170.0,
+    "printedAreaSqFt": 1829.88,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 153,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      97,
+      98,
+      99,
+      100
+    ],
+    "rangeText": "97 TO 100",
+    "unit": "m",
+    "terms": [
+      9,
+      17
+    ],
+    "formulaKind": "product",
+    "expression": "9.00 x 17.00",
+    "printedAreaSqM": 153.0,
+    "printedAreaSqFt": 1646.89,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 170,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      101
+    ],
+    "rangeText": "101",
+    "unit": "m",
+    "terms": [
+      10,
+      17
+    ],
+    "formulaKind": "product",
+    "expression": "10.00 x 17.00",
+    "printedAreaSqM": 170.0,
+    "printedAreaSqFt": 1829.88,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 180,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      102
+    ],
+    "rangeText": "102",
+    "unit": "m",
+    "terms": [
+      10,
+      18
+    ],
+    "formulaKind": "product",
+    "expression": "10.00 x 18.00",
+    "printedAreaSqM": 180.0,
+    "printedAreaSqFt": 1937.52,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 162,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      103,
+      104,
+      105,
+      106
+    ],
+    "rangeText": "103 TO 106",
+    "unit": "m",
+    "terms": [
+      9,
+      18
+    ],
+    "formulaKind": "product",
+    "expression": "9.00 x 18.00",
+    "printedAreaSqM": 162.0,
+    "printedAreaSqFt": 1743.77,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 180,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      107
+    ],
+    "rangeText": "107",
+    "unit": "m",
+    "terms": [
+      10,
+      18
+    ],
+    "formulaKind": "product",
+    "expression": "10.00 x 18.00",
+    "printedAreaSqM": 180.0,
+    "printedAreaSqFt": 1937.52,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 200,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      108
+    ],
+    "rangeText": "108",
+    "unit": "m",
+    "terms": [
+      10,
+      20
+    ],
+    "formulaKind": "product",
+    "expression": "10.00 x 20.00",
+    "printedAreaSqM": 200.0,
+    "printedAreaSqFt": 2152.8,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 180,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      109,
+      110,
+      111,
+      112
+    ],
+    "rangeText": "109 TO 112",
+    "unit": "m",
+    "terms": [
+      9,
+      20
+    ],
+    "formulaKind": "product",
+    "expression": "9.00 x 20.00",
+    "printedAreaSqM": 180.0,
+    "printedAreaSqFt": 1937.52,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 200,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      113
+    ],
+    "rangeText": "113",
+    "unit": "m",
+    "terms": [
+      10,
+      20
+    ],
+    "formulaKind": "product",
+    "expression": "10.00 x 20.00",
+    "printedAreaSqM": 200.0,
+    "printedAreaSqFt": 2152.8,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 132,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      114
+    ],
+    "rangeText": "114",
+    "unit": "m",
+    "terms": [
+      11,
+      12
+    ],
+    "formulaKind": "product",
+    "expression": "11.00 x 12.00",
+    "printedAreaSqM": 132.0,
+    "printedAreaSqFt": 1420.85,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 84,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "rangeText": "115 TO 120",
+    "unit": "m",
+    "terms": [
+      7,
+      12
+    ],
+    "formulaKind": "product",
+    "expression": "7.00 x 12.00",
+    "printedAreaSqM": 84.0,
+    "printedAreaSqFt": 904.18,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 120,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      121,
+      122
+    ],
+    "rangeText": "121 & 122",
+    "unit": "m",
+    "terms": [
+      10,
+      12
+    ],
+    "formulaKind": "product",
+    "expression": "10.00 x 12.00",
+    "printedAreaSqM": 120.0,
+    "printedAreaSqFt": 1291.68,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 78.0,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129
+    ],
+    "rangeText": "123 TO 129",
+    "unit": "m",
+    "terms": [
+      6.5,
+      12
+    ],
+    "formulaKind": "product",
+    "expression": "6.50 x 12.00",
+    "printedAreaSqM": 78.0,
+    "printedAreaSqFt": 839.59,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 121.2,
+    "formulaAreaDifferenceSqM": -0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      130
+    ],
+    "rangeText": "130",
+    "unit": "m",
+    "terms": [
+      8.2,
+      12,
+      12
+    ],
+    "formulaKind": "average-times",
+    "expression": "(8.20 + 12.00) / 2 x 12.00",
+    "printedAreaSqM": 121.2,
+    "printedAreaSqFt": 1304.6,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 270.1725,
+    "formulaAreaDifferenceSqM": 0.0025,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      131
+    ],
+    "rangeText": "131",
+    "unit": "m",
+    "terms": [
+      8.7,
+      13.4,
+      24.45
+    ],
+    "formulaKind": "average-times",
+    "expression": "(8.70 + 13.40) / 2 x 24.45",
+    "printedAreaSqM": 270.17,
+    "printedAreaSqFt": 2908.11,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 212.75,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      132
+    ],
+    "rangeText": "132",
+    "unit": "m",
+    "terms": [
+      18,
+      19,
+      11.5
+    ],
+    "formulaKind": "average-times",
+    "expression": "(18.00 + 19.00) / 2 x 11.50",
+    "printedAreaSqM": 212.75,
+    "printedAreaSqFt": 2290.04,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  },
+  {
+    "calculatedAreaSqM": 214.5,
+    "formulaAreaDifferenceSqM": 0.0,
+    "formulaNeedsReview": false,
+    "sector": 3,
+    "plotNumbers": [
+      133
+    ],
+    "rangeText": "133",
+    "unit": "m",
+    "terms": [
+      19,
+      20,
+      11
+    ],
+    "formulaKind": "average-times",
+    "expression": "(19.00 + 20.00) / 2 x 11.00",
+    "printedAreaSqM": 214.5,
+    "printedAreaSqFt": 2308.88,
+    "sourceImage": "/source-review/SCAN_20261115_152145618-page-2.jpg",
+    "sourcePage": 2,
+    "sourceSha256": "4b62f60fb1a16ab4f0d25495e0fceddb73e17c2c3c520d0078dfcbfa689cc85d",
+    "review": "source-checked",
+    "reviewBasis": "Visually transcribed from handwritten S-3 scan and its continuation; source wording and numbers checked. Not a survey certification.",
+    "sourceHeader": "Dimensions in Meter (3.28 for Feet)"
+  }
+]
