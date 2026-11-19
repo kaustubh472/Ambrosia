@@ -1,6 +1,7 @@
 """Render a clean digital map from source geometry; keep the brochure as a reference."""
 from pathlib import Path
 import fitz,json,math,re,html
+from road_labels import normalize_road_label
 root=Path(__file__).resolve().parent.parent
 b=json.loads((root/'src/data/boundaries.json').read_text());m=json.loads((root/'src/data/map-config.json').read_text())
 if b and 'label' not in next(iter(b.values())):b=json.loads((root/'public/source-boundary-evidence.json').read_text())
@@ -17,13 +18,10 @@ road_labels=[]
 for block in page.get_text('dict')['blocks']:
  for line in block.get('lines',[]):
   for span in line['spans']:
-   t=span['text'].strip();r=fitz.Rect(span['bbox']);cx=(r.x0+r.x1)/2;cy=(r.y0+r.y1)/2
-   if 'ROAD' not in t or not (ox<=cx<=ox+w/scale and oy<=cy<=oy+h/scale):continue
+   source_text=span['text'].strip();t=normalize_road_label(source_text);r=fitz.Rect(span['bbox']);cx=(r.x0+r.x1)/2;cy=(r.y0+r.y1)/2
+   if 'ROAD' not in source_text.upper() or not (ox<=cx<=ox+w/scale and oy<=cy<=oy+h/scale):continue
    x=(cx-ox)*scale;y=(cy-oy)*scale;angle=math.degrees(math.atan2(line['dir'][1],line['dir'][0]))
-   if '930' in t:t='ROAD - WIDTH TO VERIFY'
-   elif 'FET ' in t:t=t.replace('FET ','FEET ')
-   elif 'FEETWIDE' in t:t=t.replace('FEETWIDE','FEET WIDE')
-   road_labels.append(dict(text=t,sourceText=span['text'],anchor=[x,y],angle=angle))
+   road_labels.append(dict(text=t,sourceText=source_text,anchor=[x,y],angle=angle))
    parts.append(f'<text x="{x:.2f}" y="{y:.2f}" transform="rotate({angle:.3f} {x:.2f} {y:.2f})" font-family="Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="1" fill="#7b8b72" text-anchor="middle" dominant-baseline="middle">{html.escape(t)}</text>')
 for n,p in b.items():
  x,y=p['label']['anchor'];x=(x-ox)*scale;y=(y-oy)*scale
@@ -48,11 +46,10 @@ if project_file.exists():
  for block in page.get_text('dict')['blocks']:
   for line in block.get('lines',[]):
    for span in line['spans']:
-    t=span['text'].strip();r=fitz.Rect(span['bbox']);cx=(r.x0+r.x1)/2;cy=(r.y0+r.y1)/2
+    source_text=span['text'].strip();t=normalize_road_label(source_text) if 'ROAD' in source_text.upper() else source_text;r=fitz.Rect(span['bbox']);cx=(r.x0+r.x1)/2;cy=(r.y0+r.y1)/2
     if 'SECTOR-' not in t and 'ROAD' not in t:continue
-    if '930' in t:t='ROAD - WIDTH TO VERIFY'
     angle=math.degrees(math.atan2(line['dir'][1],line['dir'][0]));size=14 if 'SECTOR-' in t else 7
-    elements.append(f'<text x="{cx:.2f}" y="{cy:.2f}" transform="rotate({angle:.2f} {cx:.2f} {cy:.2f})" font-family="Arial,sans-serif" font-size="{size}" fill="#5b7350" text-anchor="middle">{html.escape(t)}</text>')
+    elements.append(f'<text x="{cx:.2f}" y="{cy:.2f}" data-source-text="{html.escape(source_text, quote=True)}" transform="rotate({angle:.2f} {cx:.2f} {cy:.2f})" font-family="Arial,sans-serif" font-size="{size}" fill="#5b7350" text-anchor="middle">{html.escape(t)}</text>')
  elements.append('</svg>');(root/'public/project-digital.svg').write_text(''.join(elements))
 
 # Shared runtime layers use the same full-page PDF coordinates as project roads.
@@ -62,5 +59,9 @@ if project_file.exists():
  for text in ET.parse(root/'public/project-digital.svg').getroot().findall('{http://www.w3.org/2000/svg}text'):
   value=text.text or ''
   rotation=re.search(r'rotate\(([-\d.]+)',text.attrib.get('transform','rotate(0'))
-  runtime_labels.append(dict(text=value,x=float(text.attrib['x']),y=float(text.attrib['y']),angle=float(rotation.group(1)),kind='sector' if 'SECTOR' in value else 'road',needsReview='VERIFY' in value))
+  runtime_labels.append(dict(text=value,sourceText=text.attrib.get('data-source-text',value),x=float(text.attrib['x']),y=float(text.attrib['y']),angle=float(rotation.group(1)),kind='sector' if 'SECTOR' in value else 'road',needsReview='VERIFY' in value))
+ reviews=json.loads((root/'src/data/road-label-reviews.json').read_text())
+ import hashlib
+ assert reviews['sourceSha256']==hashlib.sha256((root/'sectar 5   map joint new.pdf').read_bytes()).hexdigest()
+ runtime_labels.extend(reviews['labels'])
  (root/'src/data/project-map.json').write_text(json.dumps(dict(width=project['width'],height=project['height'],roadPath=project['path'],labels=runtime_labels),separators=(',',':')))

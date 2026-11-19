@@ -3,25 +3,25 @@
     "id": 1,
     "name": "Sector 1",
     "sourceCount": 12,
-    "mapReady": false
+    "mapReady": true
   },
   {
     "id": 2,
     "name": "Sector 2",
     "sourceCount": 8,
-    "mapReady": false
+    "mapReady": true
   },
   {
     "id": 3,
     "name": "Sector 3",
     "sourceCount": 7,
-    "mapReady": false
+    "mapReady": true
   },
   {
     "id": 4,
     "name": "Sector 4",
     "sourceCount": 20,
-    "mapReady": false
+    "mapReady": true
   },
   {
     "id": 5,

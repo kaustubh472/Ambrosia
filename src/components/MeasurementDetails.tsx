@@ -3,10 +3,10 @@ import { ExternalLink, Ruler } from 'lucide-react'
 import type { Plot } from '../types'
 import { dimensionExpression, getMeasurement } from '../lib/measurements'
 
-export function MeasurementDetails({ plot }: { plot: Plot }) {
-  const [unit, setUnit] = useState<'m' | 'ft'>('m')
+export function MeasurementDetails({ plot }: { plot: Pick<Plot,'sector'|'number'|'area'> }) {
+  const [unit, setUnit] = useState<'m' | 'ft'>('ft')
   const record = getMeasurement(plot.sector, plot.number)
-  if (!record) return null
+  if (!record) return <p className="measurement-unavailable">Dimensions not available</p>
 
   const difference = plot.area !== null && record.printedAreaSqFt !== null
     ? record.printedAreaSqFt - plot.area

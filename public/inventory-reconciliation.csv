@@ -1,51 +1,51 @@
 Plot ID,Sector,Mapping,Inventory area sq ft,Measurement review,Measurement source,Issues
-1-32,1,pending,1550,not linked,,Sector map preparation pending
-1-93,1,pending,1995,not linked,,Sector map preparation pending
-1-101,1,pending,1511,not linked,,Sector map preparation pending
-1-102,1,pending,1995,not linked,,Sector map preparation pending
-1-107,1,pending,1894,not linked,,Sector map preparation pending
-1-108,1,pending,1595,not linked,,Sector map preparation pending
-1-112,1,pending,1595,not linked,,Sector map preparation pending
-1-113,1,pending,1595,not linked,,Sector map preparation pending
-1-142,1,pending,1792,not linked,,Sector map preparation pending
-1-143,1,pending,2252,not linked,,Sector map preparation pending
-1-144,1,pending,1858,not linked,,Sector map preparation pending
-1-156,1,pending,1463,not linked,,Sector map preparation pending
-2-20,2,pending,2027,not linked,,Sector map preparation pending
-2-111,2,pending,1646,not linked,,Sector map preparation pending
-2-157,2,pending,1970,not linked,,Sector map preparation pending
-2-160,2,pending,1762,not linked,,Sector map preparation pending
-2-167,2,pending,1656,not linked,,Sector map preparation pending
-2-168,2,pending,1656,not linked,,Sector map preparation pending
-2-169,2,pending,1656,not linked,,Sector map preparation pending
-2-172,2,pending,1656,not linked,,Sector map preparation pending
-3-81,3,pending,1874,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,Sector map preparation pending
-3-82,3,pending,1902,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,Sector map preparation pending
-3-83,3,pending,2005,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,Sector map preparation pending
-3-84,3,pending,2553,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,Sector map preparation pending
-3-85,3,pending,3202,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,Sector map preparation pending
-3-86,3,pending,1433,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,Sector map preparation pending
-3-130,3,pending,1304,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,Sector map preparation pending
-4-1,4,pending,3386,not linked,,Sector map preparation pending
-4-36,4,pending,1427,not linked,,Sector map preparation pending
-4-367,4,pending,1372,not linked,,Sector map preparation pending
-4-447,4,pending,1851,not linked,,Sector map preparation pending
-4-448,4,pending,1745,not linked,,Sector map preparation pending
-4-460,4,pending,1376,not linked,,Sector map preparation pending
-4-466,4,pending,2116,not linked,,Sector map preparation pending
-4-468,4,pending,2494,not linked,,Sector map preparation pending
-4-483,4,pending,1697,not linked,,Sector map preparation pending
-4-507,4,pending,4335,not linked,,Sector map preparation pending
-4-508,4,pending,1715,not linked,,Sector map preparation pending
-4-534,4,pending,1323,not linked,,Sector map preparation pending
-4-536,4,pending,2494,not linked,,Sector map preparation pending
-4-538,4,pending,2682,not linked,,Sector map preparation pending
-4-544,4,pending,1565,not linked,,Sector map preparation pending
-4-555,4,pending,4484,not linked,,Sector map preparation pending
-4-557,4,pending,3845,not linked,,Sector map preparation pending
-4-558,4,pending,3536,not linked,,Sector map preparation pending
-4-559,4,pending,3396,not linked,,Sector map preparation pending
-4-560,4,pending,5076,not linked,,Sector map preparation pending
+1-32,1,source-matched,1550,not linked,,
+1-93,1,source-matched,1995,not linked,,
+1-101,1,source-matched,1511,not linked,,
+1-102,1,source-matched,1995,not linked,,
+1-107,1,source-matched,1894,not linked,,
+1-108,1,source-matched,1595,not linked,,
+1-112,1,source-matched,1595,not linked,,
+1-113,1,source-matched,1595,not linked,,
+1-142,1,source-matched,1792,not linked,,
+1-143,1,source-matched,2252,not linked,,
+1-144,1,source-matched,1858,not linked,,
+1-156,1,source-matched,1463,not linked,,
+2-20,2,source-matched,2027,not linked,,
+2-111,2,source-matched,1646,not linked,,
+2-157,2,source-matched,1970,not linked,,
+2-160,2,source-matched,1762,not linked,,
+2-167,2,source-matched,1656,not linked,,
+2-168,2,source-matched,1656,not linked,,
+2-169,2,source-matched,1656,not linked,,
+2-172,2,source-matched,1656,not linked,,
+3-81,3,source-matched,1874,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,
+3-82,3,source-matched,1902,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,
+3-83,3,source-matched,2005,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,
+3-84,3,source-matched,2553,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,
+3-85,3,source-matched,3202,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,
+3-86,3,source-matched,1433,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,
+3-130,3,source-matched,1304,source-checked,/source-review/SCAN_20261115_152145618-page-2.jpg,
+4-1,4,source-matched,3386,not linked,,
+4-36,4,source-matched,1427,not linked,,
+4-367,4,source-matched,1372,not linked,,
+4-447,4,source-matched,1851,not linked,,
+4-448,4,source-matched,1745,not linked,,
+4-460,4,source-matched,1376,not linked,,
+4-466,4,source-matched,2116,not linked,,
+4-468,4,source-matched,2494,not linked,,
+4-483,4,source-matched,1697,not linked,,
+4-507,4,source-matched,4335,not linked,,
+4-508,4,source-matched,1715,not linked,,
+4-534,4,source-matched,1323,not linked,,
+4-536,4,source-matched,2494,not linked,,
+4-538,4,source-matched,2682,not linked,,
+4-544,4,source-matched,1565,not linked,,
+4-555,4,source-matched,4484,not linked,,
+4-557,4,source-matched,3845,not linked,,
+4-558,4,source-matched,3536,not linked,,
+4-559,4,source-matched,3396,not linked,,
+4-560,4,source-matched,5076,not linked,,
 5-4,5,source-matched,3273,not linked,,
 5-5,5,source-matched,3864,not linked,,
 5-7,5,source-matched,2045,not linked,,

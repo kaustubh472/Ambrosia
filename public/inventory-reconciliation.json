@@ -2,13 +2,11 @@
   {
     "plotId": "1-32",
     "plotNumber": 32,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1114",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1550,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 1,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -16,13 +14,11 @@
   {
     "plotId": "1-93",
     "plotNumber": 93,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 942",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1995,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 1,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -30,13 +26,11 @@
   {
     "plotId": "1-101",
     "plotNumber": 101,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 926",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1511,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 1,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -44,13 +38,11 @@
   {
     "plotId": "1-102",
     "plotNumber": 102,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 916",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1995,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 1,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -58,13 +50,11 @@
   {
     "plotId": "1-107",
     "plotNumber": 107,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 970",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1894,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 1,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -72,13 +62,11 @@
   {
     "plotId": "1-108",
     "plotNumber": 108,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 968",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1595,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 1,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -86,13 +74,11 @@
   {
     "plotId": "1-112",
     "plotNumber": 112,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 960",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1595,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 1,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -100,13 +86,11 @@
   {
     "plotId": "1-113",
     "plotNumber": 113,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 958",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1595,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 1,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -114,13 +98,11 @@
   {
     "plotId": "1-142",
     "plotNumber": 142,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 883",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1792,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 1,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -128,13 +110,11 @@
   {
     "plotId": "1-143",
     "plotNumber": 143,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 877",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 2252,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 1,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -142,13 +122,11 @@
   {
     "plotId": "1-144",
     "plotNumber": 144,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 879",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1858,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 1,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -156,13 +134,11 @@
   {
     "plotId": "1-156",
     "plotNumber": 156,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 821",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1463,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 1,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -170,13 +146,11 @@
   {
     "plotId": "2-20",
     "plotNumber": 20,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 4967",
+    "labelMethod": "Visual source review using printed area and neighbouring labels",
     "inventoryArea": 2027,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 2,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -184,13 +158,11 @@
   {
     "plotId": "2-111",
     "plotNumber": 111,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 5117",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1646,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 2,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -198,13 +170,11 @@
   {
     "plotId": "2-157",
     "plotNumber": 157,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 4507",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1970,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 2,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -212,13 +182,11 @@
   {
     "plotId": "2-160",
     "plotNumber": 160,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 4501",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1762,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 2,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -226,13 +194,11 @@
   {
     "plotId": "2-167",
     "plotNumber": 167,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 5222",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1656,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 2,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -240,13 +206,11 @@
   {
     "plotId": "2-168",
     "plotNumber": 168,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 5206 and original dividing strokes (endpoint stitching within 0.03 PDF point)",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1656,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 2,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -254,13 +218,11 @@
   {
     "plotId": "2-169",
     "plotNumber": 169,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 5221",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1656,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 2,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -268,13 +230,11 @@
   {
     "plotId": "2-172",
     "plotNumber": 172,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 5206 and original dividing strokes (endpoint stitching within 0.03 PDF point)",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1656,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 2,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -282,13 +242,11 @@
   {
     "plotId": "3-81",
     "plotNumber": 81,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 245",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1874,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 3,
     "measurementReview": "source-checked",
     "measurementSource": "/source-review/SCAN_20261115_152145618-page-2.jpg"
@@ -296,13 +254,11 @@
   {
     "plotId": "3-82",
     "plotNumber": 82,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 227",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1902,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 3,
     "measurementReview": "source-checked",
     "measurementSource": "/source-review/SCAN_20261115_152145618-page-2.jpg"
@@ -310,13 +266,11 @@
   {
     "plotId": "3-83",
     "plotNumber": 83,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 229",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 2005,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 3,
     "measurementReview": "source-checked",
     "measurementSource": "/source-review/SCAN_20261115_152145618-page-2.jpg"
@@ -324,13 +278,11 @@
   {
     "plotId": "3-84",
     "plotNumber": 84,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 231",
+    "labelMethod": "Visual review of isolated original PDF vector outlines, including rotated labels",
     "inventoryArea": 2553,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 3,
     "measurementReview": "source-checked",
     "measurementSource": "/source-review/SCAN_20261115_152145618-page-2.jpg"
@@ -338,13 +290,11 @@
   {
     "plotId": "3-85",
     "plotNumber": 85,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 233",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 3202,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 3,
     "measurementReview": "source-checked",
     "measurementSource": "/source-review/SCAN_20261115_152145618-page-2.jpg"
@@ -352,13 +302,11 @@
   {
     "plotId": "3-86",
     "plotNumber": 86,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 235",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1433,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 3,
     "measurementReview": "source-checked",
     "measurementSource": "/source-review/SCAN_20261115_152145618-page-2.jpg"
@@ -366,13 +314,11 @@
   {
     "plotId": "3-130",
     "plotNumber": 130,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 115",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1304,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 3,
     "measurementReview": "source-checked",
     "measurementSource": "/source-review/SCAN_20261115_152145618-page-2.jpg"
@@ -380,13 +326,11 @@
   {
     "plotId": "4-1",
     "plotNumber": 1,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 3048 and original dividing strokes (endpoint stitching within 0.03 PDF point)",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 3386,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -394,13 +338,11 @@
   {
     "plotId": "4-36",
     "plotNumber": 36,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1976",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1427,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -408,13 +350,11 @@
   {
     "plotId": "4-367",
     "plotNumber": 367,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 2747",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1372,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -422,13 +362,11 @@
   {
     "plotId": "4-447",
     "plotNumber": 447,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 681",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1851,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -436,13 +374,11 @@
   {
     "plotId": "4-448",
     "plotNumber": 448,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 717",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1745,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -450,13 +386,11 @@
   {
     "plotId": "4-460",
     "plotNumber": 460,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1637",
+    "labelMethod": "Visual review of isolated original PDF vector outlines, including rotated labels",
     "inventoryArea": 1376,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -464,13 +398,11 @@
   {
     "plotId": "4-466",
     "plotNumber": 466,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1654",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 2116,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -478,13 +410,11 @@
   {
     "plotId": "4-468",
     "plotNumber": 468,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1671",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 2494,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -492,13 +422,11 @@
   {
     "plotId": "4-483",
     "plotNumber": 483,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1669",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1697,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -506,13 +434,11 @@
   {
     "plotId": "4-507",
     "plotNumber": 507,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1707",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 4335,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -520,13 +446,11 @@
   {
     "plotId": "4-508",
     "plotNumber": 508,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1767",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1715,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -534,13 +458,11 @@
   {
     "plotId": "4-534",
     "plotNumber": 534,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1765 and original dividing strokes (endpoint stitching within 0.03 PDF point)",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1323,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -548,13 +470,11 @@
   {
     "plotId": "4-536",
     "plotNumber": 536,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1882",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 2494,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -562,13 +482,11 @@
   {
     "plotId": "4-538",
     "plotNumber": 538,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1832",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 2682,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -576,13 +494,11 @@
   {
     "plotId": "4-544",
     "plotNumber": 544,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1856",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 1565,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -590,13 +506,11 @@
   {
     "plotId": "4-555",
     "plotNumber": 555,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1896",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 4484,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -604,13 +518,11 @@
   {
     "plotId": "4-557",
     "plotNumber": 557,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1900",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 3845,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -618,13 +530,11 @@
   {
     "plotId": "4-558",
     "plotNumber": 558,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1902",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 3536,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -632,13 +542,11 @@
   {
     "plotId": "4-559",
     "plotNumber": 559,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1904",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 3396,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null
@@ -646,13 +554,11 @@
   {
     "plotId": "4-560",
     "plotNumber": 560,
-    "mapping": "pending",
-    "source": null,
-    "labelMethod": null,
+    "mapping": "source-matched",
+    "source": "PDF page 1, drawing 1906",
+    "labelMethod": "isolated PDF vector outline; Windows OCR agreement at two render sizes",
     "inventoryArea": 5076,
-    "issues": [
-      "Sector map preparation pending"
-    ],
+    "issues": [],
     "sector": 4,
     "measurementReview": "not linked",
     "measurementSource": null

@@ -4,7 +4,7 @@ import { ChevronDown, ChevronUp, X } from 'lucide-react'
 import type { Plot } from '../types'
 import { labels } from '../lib/localStore'
 
-export function DetailPanel({id,title,eyebrow,summary,children,onClose,footer}:{id:string;title:string;eyebrow:string;summary:string;children:ReactNode;onClose:()=>void;footer?:ReactNode}) {
+export function DetailPanel({id,title,eyebrow,summary,children,onClose,footer}:{id:string;title:string;eyebrow:string;summary:ReactNode;children:ReactNode;onClose:()=>void;footer?:ReactNode}) {
  const [expanded,setExpanded]=useState(false)
  useEffect(()=>setExpanded(false),[id])
  useEffect(()=>{const key=(e:KeyboardEvent)=>{if(e.key==='Escape')onClose()};document.addEventListener('keydown',key);return()=>document.removeEventListener('keydown',key)},[onClose])
@@ -16,6 +16,6 @@ export function DetailPanel({id,title,eyebrow,summary,children,onClose,footer}:{
 }
 
 export function SelectionPanel({plot,children,onClose,footer}:{plot:Plot;children:ReactNode;onClose:()=>void;footer?:ReactNode}) {
- const summary=labels[plot.status]
+ const summary=<span className={`badge ${plot.status}`} role="status">{labels[plot.status]}</span>
  return <DetailPanel id={plot.id} title={`Plot ${plot.number}`} eyebrow={`SECTOR ${plot.sector}`} summary={summary} onClose={onClose} footer={footer}>{children}</DetailPanel>
 }

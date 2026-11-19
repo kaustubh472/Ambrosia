@@ -9,6 +9,7 @@ from shapely.geometry import Polygon,Point,box
 from shapely.ops import unary_union
 from shapely.strtree import STRtree
 import xml.etree.ElementTree as ET
+from road_labels import normalize_road_label
 ROOT=Path(__file__).resolve().parent.parent
 SOURCE=ROOT/'sectar 5   map joint new.pdf'
 DOC=fitz.open(SOURCE);PAGE=DOC[0];W,H=PAGE.rect.width,PAGE.rect.height
@@ -16,40 +17,7 @@ NS='{http://www.w3.org/2000/svg}';XL='{http://www.w3.org/1999/xlink}href'
 OUT=ROOT/'public/project';OUT.mkdir(exist_ok=True)
 SHA=hashlib.sha256(SOURCE.read_bytes()).hexdigest()
 
-def number(v):return f'{v:.4f}'.rstrip('0').rstrip('.')
-def xy(p):return f'{number(p.x)} {number(p.y)}'
-def drawing_path(d):
- commands=[];rings=[];ring=[];last=None;start=None
- def finish():
-  nonlocal ring,last,start
-  if ring:
-   rings.append(ring);ring=[]
-  last=None;start=None
- for item in d['items']:
-  kind=item[0]
-  if kind=='re':
-   finish();r=item[1];points=[r.tl,r.tr,r.br,r.bl]
-   if item[2]<0:points.reverse()
-   commands.append('M'+' L'.join(xy(p) for p in points)+' Z');rings.append([(p.x,p.y) for p in points]+[(points[0].x,points[0].y)]);continue
-  if kind=='qu':
-   finish();q=item[1];points=[q.ul,q.ur,q.lr,q.ll];commands.append('M'+' L'.join(xy(p) for p in points)+' Z');rings.append([(p.x,p.y) for p in points]+[(points[0].x,points[0].y)]);continue
-  if kind not in ['l','c']:continue
-  a=item[1]
-  if last is None or abs(a-last)>.02:
-   finish();start=a;commands.append('M'+xy(a));ring=[(a.x,a.y)]
-  if kind=='l':
-   end=item[2];commands.append('L'+xy(end));ring.append((end.x,end.y))
-  else:
-   a,b,c,end=item[1:];commands.append('C'+' '.join(xy(p) for p in [b,c,end]))
-   for j in range(1,33):
-    t=j/32;ring.append(tuple((1-t)**3*a[k]+3*(1-t)**2*t*b[k]+3*(1-t)*t*t*c[k]+t**3*end[k] for k in [0,1]))
-  last=end
-  if start is not None and abs(last-start)<.02:
-   commands.append('Z');finish()
- if ring:
-  if d.get('closePath') or d['type'] in ['f','fs','clip']:commands.append('Z');ring.append(ring[0])
-  finish()
- return ' '.join(commands),rings
+from pdf_paths import drawing_path
 
 def shape_of(rings):
  polys=[]
@@ -62,9 +30,7 @@ def shape_of(rings):
 
 # Broad reviewed inclusion envelopes only exclude brochure material; they do not
 # alter extracted paths or claim sector/ownership boundaries.
-WEST=[(8,1410),(78,1040),(1060,365),(1700,230),(2410,250),(2340,900),(1920,1080),(1920,865),(1690,905),(1760,1280),(1590,1470),(1445,1970),(1150,1980),(1110,1810),(965,1890),(965,2230),(420,2190),(570,1880),(1120,1780),(1020,1530),(995,1420),(355,1660),(345,1380)]
-CENTRE=[(1490,1270),(2220,1020),(2400,1190),(2340,1390),(2000,1640),(1930,1840),(1590,1860)]
-REGIONS=unary_union([Polygon(WEST),Polygon(CENTRE),box(1930,1560,2370,2350),Polygon([(2310,1200),(3280,660),(3355,1230),(2330,1390)])]).buffer(8)
+from pdf_regions import REGIONS
 # Full source SVG is transient; the output contains only selected paths, no photos.
 svg=ET.fromstring(PAGE.get_svg_image(text_as_path=True));parents={c:p for p in svg.iter() for c in p};by_id={e.get('id'):e for e in svg.iter() if e.get('id')}
 road_sizes=set();road_images=[]
@@ -92,9 +58,15 @@ for im in svg.iter(NS+'image'):
    break
   parent=parents.get(parent)
 
+# Sector 5 uses a tiled grey road pattern rather than a standalone road image.
+# Its clipping path is the source road backdrop, beneath parcel and amenity fills.
+for path in by_id['clip_189'].iter(NS+'path'):
+ road_paths.append(dict(id='road-western-pattern',path=path.get('d'),transform=path.get('transform',''),sourceRef='PDF page 1, grey road texture pattern_190 clipping path clip_189',review='source-position-reviewed'))
+
 DRAWINGS=PAGE.get_drawings()
 # Reviewed vector access roads and the national highway are outside the texture clips.
-for index in [4261,4325,4394,4395,4445,6293,6319,6320,6321]:
+# Drawing 6321 is the direction sign and pole beside the highway, not a road.
+for index in [4261,4325,4394,4395,4445,6293,6319,6320]:
  d=DRAWINGS[index];path,_=drawing_path(d)
  road_paths.append(dict(id=f'road-drawing-{index}',path=path,transform='',strokeWidth=d.get('width') if d['type']=='s' else None,sourceRef=f'PDF page 1, access road drawing {index}',review='source-position-reviewed'))
 paths=[];candidates=[];exclusions=collections.Counter();seen=set()
@@ -113,19 +85,18 @@ for index,d in enumerate(DRAWINGS):
  paths.append((geom,index))
 
 # All numeric source text is considered; spatial containment determines candidates.
-text_labels=[];map_labels=[];seen_labels=set()
+text_labels=[];area_labels=[];map_labels=[];seen_labels=set()
 for block in PAGE.get_text('rawdict')['blocks']:
  for line in block.get('lines',[]):
   angle=math.degrees(math.atan2(line['dir'][1],line['dir'][0]))
   for span in line['spans']:
    raw=''.join(c['c'] for c in span['chars']).strip();r=fitz.Rect(span['bbox']);centre=[(r.x0+r.x1)/2,(r.y0+r.y1)/2]
-   if re.search(r'ROAD|PANDHAN|HIGHWAY|SECTOR[- ]',raw,re.I):
-    if (raw,tuple(round(v,1) for v in centre)) in seen_labels:continue
+   is_annotation=bool(re.search(r'SQ\.?\s*FT|SQ\.\s*FT|CANEL|CANNEL|OPEN SPACE|Reserved|for Cottage',raw,re.I)) and REGIONS.covers(Point(centre))
+   if re.search(r'ROAD|PANDHAN|HIGHWAY|SECTOR[- ]',raw,re.I) or is_annotation:
+    if any(old==raw and math.dist(centre,position)<4 for old,position in seen_labels):continue
     seen_labels.add((raw,tuple(round(v,1) for v in centre)))
-    label=raw
-    if '930' in raw:label='ROAD - WIDTH TO VERIFY'
-    label=label.replace('FET ','FEET ').replace('FEETWIDE','FEET WIDE')
-    map_labels.append(dict(text=label,sourceText=raw,x=centre[0],y=centre[1],angle=angle,kind='sector' if 'SECTOR' in raw else 'road',needsReview='VERIFY' in label))
+    label=normalize_road_label(raw)
+    map_labels.append(dict(text=label,sourceText=raw,x=centre[0],y=centre[1],angle=angle,kind='sector' if 'SECTOR' in raw else 'annotation' if is_annotation else 'road',sourceSize=span['size'],needsReview='VERIFY' in label))
    groups=[];group=[]
    for ch in span['chars']:
     if ch['c'].isspace():
@@ -134,11 +105,18 @@ for block in PAGE.get_text('rawdict')['blocks']:
    if group:groups.append(group)
    for chars in groups:
     text=''.join(c['c'] for c in chars)
-    if not text.isdigit():continue
+    is_area=span['color']==14876687 and bool(re.fullmatch(r'\d[\d,]*(?:\.\d+)?',text))
+    if not text.isdigit() and not is_area:continue
     rect=fitz.Rect(chars[0]['bbox'])
     for ch in chars[1:]:rect|=fitz.Rect(ch['bbox'])
     anchor=[(rect.x0+rect.x1)/2,(rect.y0+rect.y1)/2]
-    text_labels.append(dict(number=int(text),anchor=anchor,color=span['color'],font=span['font'],size=span['size'],bbox=list(rect),angle=angle))
+    if is_area:
+     area_labels.append(dict(value=float(text.replace(',','')),text=text,unit='sq ft',anchor=anchor,color=span['color'],size=span['size'],bbox=list(rect),angle=angle,sourceRef='PDF page 1, red area text '+text))
+    else:text_labels.append(dict(number=int(text),anchor=anchor,color=span['color'],font=span['font'],size=span['size'],bbox=list(rect),angle=angle))
+
+road_label_reviews=json.loads((ROOT/'src/data/road-label-reviews.json').read_text())
+assert road_label_reviews['sourceSha256']==SHA,'Road label review belongs to another PDF'
+map_labels.extend(road_label_reviews['labels'])
 
 # Existing reviewed matches remain authoritative and immutable. Match new source
 # paths by overlap, never by number alone or proximity to a sector label.
@@ -151,6 +129,9 @@ for n,b in legacy.items():
 legacy_tree=STRtree([g for _,g in legacy_shapes])
 label_tree=STRtree([Point(l['anchor']) for l in text_labels])
 parcel_tree=STRtree([g for g,_ in paths])
+
+# Red area values are square feet. Associate only by containment and retain
+# every candidate when a source parcel has multiple printed values.
 for f,(geom,_) in zip(candidates,paths):
  hits=[text_labels[int(i)] for i in label_tree.query(geom,predicate='covers')]
  # Source plot numbers use the dark source ink. Areas are red; retaining both
@@ -174,17 +155,43 @@ for n,b in legacy.items():
  candidates.append(dict(id=f'source-path-{index}',path=path,polygon=[[round(x,4),round(y,4)] for x,y in geom.exterior.coords[:-1]],sourceRef=b['provenance'],drawingIndex=index,number=int(n),sector=5,review='legacy-source-matched',inventoryId='5-'+n,labelAnchor=b['label']['anchor'],numericEvidence=[]))
  paths.append((geom,index))
 parcel_tree=STRtree([g for g,_ in paths])
+area_tree=STRtree([Point(l['anchor']) for l in area_labels])
+for f,(geom,_) in zip(candidates,paths):
+ hits=[area_labels[int(i)] for i in area_tree.query(geom,predicate='covers')]
+ values={l['value'] for l in hits}
+ f.update(printedAreaSqFt=next(iter(values)) if len(values)==1 else None,areaUnit='sq ft',areaEvidence=hits)
+
+from complete_pdf_map import complete_parcels
+completion=complete_parcels(candidates,paths,DRAWINGS,SHA)
+seed=json.loads((ROOT/'src/data/inventory.json').read_text())
+grouped=collections.defaultdict(list)
+for parcel in candidates:
+ if parcel['featureKind']=='plot' and parcel['sector'] is not None and parcel['number'] is not None:grouped[f'{parcel["sector"]}-{parcel["number"]}'].append(parcel)
+inventory_links=[]
+manual_inventory_links=json.loads((ROOT/'src/data/pdf-label-reviews.json').read_text()).get('inventoryLinks',{})
+for record in seed:
+ hits=grouped.get(record['id'],[])
+ if not hits:
+  hits=[p for p in candidates if manual_inventory_links.get(str(p['drawingIndex']),{}).get('inventoryId')==record['id'] and p['featureKind']=='plot']
+ if record['sector']==5 or len(hits)!=1:continue
+ parcel=hits[0];parcel['inventoryMatchId']=record['id']
+ inventory_links.append(dict(sourceId=parcel['id'],inventoryId=record['id'],parentId=parcel.get('parentId'),aliasIds=parcel.get('aliasIds',[])))
+(ROOT/'src/data/source-inventory-links.json').write_text(json.dumps(inventory_links,indent=2))
+parcel_tree=STRtree([g for g,_ in paths])
 
 # Keep exact vector outlines of plot numbers that were converted to curves in
 # the source PDF. No OCR guess is necessary for faithful display.
-label_paths=[]
+label_paths=[];area_paths=[]
 for index,d in enumerate(DRAWINGS):
- if d['type']!='f' or d.get('fill') is None or max(d['fill'])>.3:continue
+ if d['type']!='f' or d.get('fill') is None:continue
+ red,green,blue=d['fill'];is_area=red>.65 and green<.3 and blue<.2
+ if max(d['fill'])>.3 and not is_area:continue
  rect=d['rect']
  if not (2<rect.height<15 and 1<rect.width<60):continue
  centre=Point((rect.x0+rect.x1)/2,(rect.y0+rect.y1)/2)
  if not len(parcel_tree.query(centre,predicate='covered_by')):continue
- path,_=drawing_path(d);label_paths.append(dict(path=path,drawingIndex=index))
+ path,_=drawing_path(d)
+ (area_paths if is_area else label_paths).append(dict(path=path,drawingIndex=index))
 
 LANDMARKS=[
  dict(id='club-house',name='Club House',kind='clubhouse',anchor=[1232,435],labelSource='CLUB HOUSE AREA',sourceLabelAnchor=[1154.05,503.25],areaClip=[1067.8,338.9,1427.1,536.1],priority=1),
@@ -193,6 +200,9 @@ LANDMARKS=[
  dict(id='taj-mahal',name='Taj Mahal',kind='monument',anchor=[2237,1770],labelSource='TAJ MAHAL',sourceLabelAnchor=[2238.25,1814.2],areaClip=[2190,1700,2310,1830],priority=1),
  dict(id='adventure-water-park',name='Adventure Park & Water Park',kind='waterpark',anchor=[1850,1610],labelSource='ADVENTURE PARK & WATER PARK',sourceLabelAnchor=[1817.5,1611.55],areaClip=[1765.7,1494.9,1995.1,1694.8],priority=1),
 ]
+for drawing_index,name,identity in [(1603,'Electrical substation','electrical-substation'),(4892,'Water treatment plant','water-treatment-plant')]:
+ rect=DRAWINGS[drawing_index]['rect']
+ LANDMARKS.append(dict(id=identity,name=name,kind='utility',anchor=[(rect.x0+rect.x1)/2,(rect.y0+rect.y1)/2],labelSource='ESS' if drawing_index==1603 else 'WTP',sourceLabelAnchor=[(rect.x0+rect.x1)/2,(rect.y0+rect.y1)/2],priority=2))
 for place in LANDMARKS:
  place.update(sourceRef=f'PDF page 1, {place["labelSource"]}; marker visually located within source artwork',review='source-position-reviewed',description='Shown in the supplied project layout. Construction and operating status are not verified.')
 # Reviewed camera extents, not cadastral boundaries or parcel-sector assignments.
@@ -242,28 +252,45 @@ for place in LANDMARKS:
 
 def svg_file(name,body):
  (OUT/name).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><title>Full project source-derived {html.escape(name)}</title>'+body+'</svg>',encoding='utf-8')
-road_svg=[]
+from pdf_artwork import build_artwork
+artwork,gallery=build_artwork(PAGE,svg,by_id,parents,road_sizes,candidates,road_paths,water_paths,OUT)
+road_texture=base64.b64encode((OUT/'road-asphalt.webp').read_bytes()).decode('ascii')
+road_svg=[f'<defs><pattern id="road-asphalt" patternUnits="userSpaceOnUse" width="48" height="48"><image href="data:image/webp;base64,{road_texture}" width="48" height="48" preserveAspectRatio="none"/></pattern></defs>']
+from road_geometry import joined_roads, svg_path
+road_surface=svg_path(joined_roads(road_paths,candidates,W,H,water_paths+space_paths))
+road_svg.append(f'<path d="{road_surface}" fill="url(#road-asphalt)" fill-rule="evenodd"/>')
+# Keep markings only on source stroke roads, clipped to the final footprint.
+road_svg.append(f'<defs><clipPath id="joined-road-surface"><path d="{road_surface}" clip-rule="evenodd"/></clipPath></defs>')
 for p in road_paths:
- if p.get('strokeWidth'):
-  for width,color in [(p['strokeWidth']+1.4,'#bfc6b8'),(p['strokeWidth'],'#fbfaf3')]:
-   road_svg.append(f'<path d="{p["path"]}" fill="none" stroke="{color}" stroke-width="{width}"/>')
- else:
-  road_svg.append(f'<path d="{p["path"]}" transform="{p["transform"]}" fill="#fbfaf3" stroke="#bfc6b8" stroke-width=".7" fill-rule="nonzero"/>')
+ if not p.get('strokeWidth'):continue
+ width=float(p['strokeWidth']);dash=max(3.2,width*.22);gap=max(2.6,width*.18)
+ road_svg.append(f'<path d="{p["path"]}" fill="none" stroke="#e6bb46" stroke-width="{max(0.8,width*.035):.2f}" stroke-dasharray="{dash:.2f} {gap:.2f}" clip-path="url(#joined-road-surface)"/>')
 svg_file('roads.svg',''.join(road_svg))
-svg_file('parcels.svg',''.join(f'<path d="{p["path"]}" fill="#dce1da" stroke="#96a38e" stroke-width=".65" fill-rule="nonzero"/>' for p in candidates))
+svg_file('parcels.svg',''.join(f'<path d="{p["path"]}" fill="#edf0e5" stroke="#748970" stroke-width=".8" fill-rule="nonzero"/>' for p in candidates if p.get('featureKind') not in ['block','duplicate']))
 svg_file('water.svg',''.join(f'<path d="{p["path"]}" transform="{p.get("transform","")}" fill="#a8d6df" stroke="#78b7c6" stroke-width=".6"/>' for p in water_paths))
 svg_file('spaces.svg',''.join(f'<path d="{p["path"]}" transform="{p["transform"]}" fill="#d1dfbf" stroke="#9ab182" stroke-width=".8"/>' for p in space_paths))
 # Native PDF text plus source curve outlines. Source areas stay in evidence, not labels.
 text_svg=''.join(f'<text x="{l["anchor"][0]}" y="{l["anchor"][1]}" text-anchor="middle" dominant-baseline="middle" transform="rotate({l["angle"]} {l["anchor"][0]} {l["anchor"][1]})" font-family="Arial" font-size="7" fill="#43543c">{l["number"]}</text>' for l in text_labels if l['color']==3089539 and len(parcel_tree.query(Point(l['anchor']),predicate='covered_by')))
 svg_file('plot-labels.svg',text_svg+''.join(f'<path d="{p["path"]}" fill="#43543c" fill-rule="nonzero"/>' for p in label_paths))
+area_svg=''.join(f'<text x="{l["anchor"][0]}" y="{l["anchor"][1]}" text-anchor="middle" dominant-baseline="middle" transform="rotate({l["angle"]} {l["anchor"][0]} {l["anchor"][1]})" font-family="Arial" font-size="{l["size"]}" fill="#9b482d">{html.escape(l["text"])}</text>' for l in area_labels if len(parcel_tree.query(Point(l['anchor']),predicate='covered_by')))
+svg_file('area-labels.svg',area_svg+''.join(f'<path d="{p["path"]}" fill="#9b482d" fill-rule="nonzero"/>' for p in area_paths))
 # Combined static reference is useful for alignment QA and source audit.
-svg_file('clean-map.svg','<rect width="100%" height="100%" fill="#e7ebdf"/>'+''.join((OUT/f).read_text().split('</title>',1)[1].rsplit('</svg>',1)[0] for f in ['roads.svg','spaces.svg','water.svg','parcels.svg','plot-labels.svg']))
-runtime=dict(width=W,height=H,sourceSha256=SHA,coordinateSystem='Full PDF page points, x right, y down; map boundary converts y once',parcels=[{k:v for k,v in p.items() if k not in ['path','numericEvidence']} for p in candidates],landmarks=LANDMARKS,sectors=SECTORS,labels=map_labels)
+svg_file('clean-map.svg','<rect width="100%" height="100%" fill="#e7ebdf"/>'+''.join((OUT/f).read_text().split('</title>',1)[1].rsplit('</svg>',1)[0] if '</title>' in (OUT/f).read_text() else (OUT/f).read_text().split('>',1)[1].rsplit('</svg>',1)[0] for f in ['roads.svg','spaces.svg','landscaping.svg','water.svg','parcels.svg','plot-labels.svg','area-labels.svg']))
+runtime=dict(width=W,height=H,sourceSha256=SHA,coordinateSystem='Full PDF page points, x right, y down; map boundary converts y once',parcels=[{k:v for k,v in p.items() if k not in ['path','numericEvidence']} for p in candidates],landmarks=LANDMARKS,sectors=SECTORS,labels=map_labels,gallery=gallery,compass=dict(northAngle=0,sourceRef='PDF page 1, N/E/S/W compass at 2509,1480'),coverage=completion)
 (OUT/'features.json').write_text(json.dumps(runtime,separators=(',',':')))
 # Small static catalog enables landmark search before the geometry payload loads.
 (ROOT/'src/data/project-places.json').write_text(json.dumps(dict(landmarks=LANDMARKS,sectors=SECTORS),indent=2))
 report=dict(sourceFile=SOURCE.name,sourceSha256=SHA,page=1,pageSize=[W,H],method='Original PDF vector paths and original vector clipping paths around neutral road textures. Native text and outlined label paths retained.',counts=dict(parcels=len(candidates),legacyLinked=sum(bool(p['inventoryId']) for p in candidates),unresolvedSector=sum(not p['inventoryId'] for p in candidates),roadFootprints=len(road_paths),roadTextures=len(road_images),waterFeatures=len(water_paths),outlinedLabels=len(label_paths),nativeNumericCandidates=len(text_labels),landmarks=len(LANDMARKS)),excludedDrawingCounts=dict(exclusions),roadTextureEvidence=road_images,roadPaths=road_paths,waterPaths=water_paths,spacePaths=space_paths,parcels=candidates,landmarks=LANDMARKS,sectors=SECTORS,issues=['Sector memberships outside existing reviewed inventory links remain unresolved; no nearest-label assignment.', 'Legacy Sector 5 IDs and bookings are retained; source also labels Sector 6.', 'Dinosaur Park is pictured in the promotional gallery only; no source-located marker added.', 'Source printed numbers beyond 906 are retained; no hardcoded number limit is applied.', 'Existing 43/44 source overlap and duplicate 770 label remain documented in the legacy audit.'])
+report['counts'].update(printedParcelAreas=sum(p['printedAreaSqFt'] is not None for p in candidates),outlinedAreaPaths=len(area_paths),areaCandidates=len(area_labels))
+report['counts'].update(completion,artworkFootprints=len(artwork))
+report['counts'].update(plotParcels=sum(p['featureKind']=='plot' for p in candidates),unlinkedInventory=sum(p['featureKind']=='plot' and not p['inventoryId'] for p in candidates),unresolvedSector=sum(p['featureKind']=='plot' and p['sector'] is None for p in candidates),printedPlotAreas=sum(p['featureKind']=='plot' and p['printedAreaSqFt'] is not None for p in candidates),namedSpaces=sum(p['featureKind']=='space' for p in candidates))
+report['issues'][0]='Source-labelled plot groups supply display sectors outside existing inventory; these are not surveyed perimeters.'
+report.update(artworkPaths=artwork,gallery=gallery)
 (OUT/'extraction-report.json').write_text(json.dumps(report,indent=2))
+from extract_roads import extract
+extract('project-roads','layout-full.jpg',True)
 import shutil
 shutil.copyfile(SOURCE,OUT/'source-layout.pdf')
 print(json.dumps(report['counts'],indent=2))
+import subprocess,sys
+subprocess.run([sys.executable,str(ROOT/'scripts/build_sector_audit.py')],check=True)

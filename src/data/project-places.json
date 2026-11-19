@@ -113,6 +113,42 @@
       "sourceRef": "PDF page 1, ADVENTURE PARK & WATER PARK; marker visually located within source artwork",
       "review": "source-position-reviewed",
       "description": "Shown in the supplied project layout. Construction and operating status are not verified."
+    },
+    {
+      "id": "electrical-substation",
+      "name": "Electrical substation",
+      "kind": "utility",
+      "anchor": [
+        2637.5836181640625,
+        1044.6343383789062
+      ],
+      "labelSource": "ESS",
+      "sourceLabelAnchor": [
+        2637.5836181640625,
+        1044.6343383789062
+      ],
+      "priority": 2,
+      "sourceRef": "PDF page 1, ESS; marker visually located within source artwork",
+      "review": "source-position-reviewed",
+      "description": "Shown in the supplied project layout. Construction and operating status are not verified."
+    },
+    {
+      "id": "water-treatment-plant",
+      "name": "Water treatment plant",
+      "kind": "utility",
+      "anchor": [
+        1974.2680053710938,
+        1564.5275268554688
+      ],
+      "labelSource": "WTP",
+      "sourceLabelAnchor": [
+        1974.2680053710938,
+        1564.5275268554688
+      ],
+      "priority": 2,
+      "sourceRef": "PDF page 1, WTP; marker visually located within source artwork",
+      "review": "source-position-reviewed",
+      "description": "Shown in the supplied project layout. Construction and operating status are not verified."
     }
   ],
   "sectors": [

@@ -1,4 +1,56 @@
-# Ambrosia Metro Homes ? local digital map
+# Ambrosia Metro Homes · local digital map
+
+The detailed map contains **1,974 clickable plot outlines**. Plot fills default
+to the original PDF colors, sampled from each source polygon's interior.
+Availability remains in plot details; Layers → Plot colors can switch to status
+colors. Numbers and square-foot areas recovered from outlined text are searchable
+by sector and plot, including queries such as `4-45`.
+
+All 362 supplied inventory records have map associations: 315 retain their
+original Sector 5 identities, and 47 use source-boundary aliases. Old source
+bookings, duplicate drawing aliases and reservations on former block outlines
+protect their associated plots from a second booking. Inventory areas and rates
+are retained separately from printed PDF areas.
+
+Layers also provides amenity artwork, original PDF appearance, and an amenities
+gallery. A north compass matches the PDF orientation. Two source shapes have no
+printed plot number; three have missing or conflicting printed areas. Original
+numbering discrepancies are retained rather than silently renumbered.
+
+To reproduce the deeper outline recognition with Windows English OCR installed:
+
+```powershell
+python scripts/prepare_map_ocr.py
+.\scripts\read_map_labels.ps1
+python scripts/recover_map_labels.py
+python scripts/build_full_project.py
+python scripts/check_pdf_completion.py
+python scripts/check_project_areas.py
+```
+
+Committed recovery evidence and visual corrections are tied to the PDF hash.
+`build_full_project.py` also refreshes the all-sector inventory audit. Browser
+checks include `scripts/check_pdf_map_browser.mjs` for source colors, search,
+gallery, compass and booking aliases, alongside the existing token checks.
+
+The whole-project map opens with all six source sector labels. Zoom in to see
+the original plot numbers and red printed square-foot areas. Layers includes
+an independent **Printed areas (sq ft)** switch. Native area text is associated
+with a parcel only when its anchor lies inside that boundary; text converted
+to vector outlines is preserved visually without guessing numeric values.
+Printed PDF areas are shown separately from inventory areas when available.
+
+Click a linked plot to see its recorded status. Available plots offer **Book
+token**, including in the collapsed phone panel. Plots without availability data default to Available at the owner's request.
+Explicit sold, token, pending approval and unavailable statuses are preserved.
+Source-boundary bookings use their unique PDF IDs even when plot numbers repeat. Token requests continue to use browser-local storage.
+
+Regenerate full-project assets with `python scripts/build_full_project.py`.
+Check area units and associations with `python scripts/check_project_areas.py`.
+With the local app on port 5199 and an isolated headless Chrome on port 9223,
+run `node scripts/check_map_token_browser.mjs` for desktop/mobile selection,
+status, area-layer, and token-form checks. It restores the QA browser's saved
+inventory after checking a sold plot.
 
 ## Run
 
@@ -55,6 +107,9 @@ Outputs include the digital SVG maps, coordinate metadata, original source paths
 
 ## Validation
 
+- Plot-area labels fit within their own rotated source polygons, with per-plot clipping. `src/data/road-label-reviews.json` retains 53 visually checked road names omitted by PDF text extraction because they were converted to outlines. Run `node scripts/check_label_map_browser.mjs` with the local server and CDP browser described below to check label bounds, neighbourhood road names and layer controls.
+- Full-project roads use joined PDF vector footprints, including Sector 5's tiled grey road pattern. Source edge ink is covered before smoothing; exact plots, spaces, amenities and canal outlines are excluded last. Roads are not extended from labels. `python scripts/build_full_project.py` rebuilds both the static and interactive road surfaces (requires Shapely).
+- Run `python scripts/check_road_geometry.py` for source coverage, preserved endings, plot exclusions and road/plot edge contact across all five sectors. With the dev server on port 5199 and Chrome CDP on 9223, `node scripts/check_road_map_browser.mjs` checks close zoom around plots 82/81, sector 6, selection and labels; screenshots are saved in `.cache/road-*.png`.
 - TypeScript and Vite production build pass.
 - Source checks cover all 315 identities, character-split labels, manual 04/05 references, curved 889, coordinate bounds, polygon validity, source-label containment, and documented overlap exceptions.
 - Source-document counts, preview files, OCR draft flags, measurement rows/ranges and workbook comparison counts are checked.

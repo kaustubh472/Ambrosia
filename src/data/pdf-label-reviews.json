@@ -1,0 +1,98 @@
+{
+  "sourceSha256": "33d2d73816d46a2a25f2afa66613d641b7f4be5d564d511bc767763f2aa972af",
+  "method": "Visual review of isolated original PDF vector outlines, including rotated labels",
+  "labels": {
+    "296": "47",
+    "353": "07",
+    "358": "141",
+    "377": "84",
+    "1445": "4920",
+    "1529": "07",
+    "1559": "47",
+    "1571": "141",
+    "3091": "445",
+    "3097": "451",
+    "3106": "459",
+    "3112": "460",
+    "3146": "47",
+    "3159": "141",
+    "3182": "439",
+    "3201": "87",
+    "3204": "84",
+    "3460": "499",
+    "3492": "469",
+    "3540": "344",
+    "3590": "07",
+    "3709": "4141",
+    "3778": "2443",
+    "4469": "67",
+    "4687": "67",
+    "4724": "141",
+    "4726": "144",
+    "4794": "1494",
+    "4802": "1494",
+    "4718": "07",
+    "4795": "1494",
+    "4803": "1494",
+    "4811": "1494"
+  },
+  "utilities": {
+    "1603": "ESS",
+    "4892": "WTP"
+  },
+  "parcelNumbers": {
+    "4587": 53,
+    "4619": 7,
+    "4633": 8,
+    "5200": 105,
+    "6156": 3,
+    "6157": 2,
+    "6158": 1
+  },
+  "parcelSectors": {
+    "6156": 5,
+    "6157": 5,
+    "6158": 5,
+    "881": 1,
+    "4967": 2,
+    "5779": 5,
+    "5811": 5,
+    "6204": 5,
+    "6205": 5,
+    "6241": 5,
+    "1906": 4,
+    "4895": 2
+  },
+  "namedSpaces": {
+    "257": "Adventure Park & Water Park",
+    "258": "Water Park",
+    "972": "Amenities Space",
+    "1067": "Open Space",
+    "3694": "Open Space",
+    "3696": "Open Space",
+    "3697": "Open Space",
+    "4389": "Adventure Park & Water Park",
+    "4748": "Gardens",
+    "4749": "Open Space",
+    "5322": "Party Lawn",
+    "6148": "Open Space",
+    "6206": "Open Space",
+    "6224": "Open Space"
+  },
+  "unprintedPlotNumbers": [
+    881,
+    4967
+  ],
+  "sourceDiscrepancies": [
+    "Sector 4 prints 115 beside 416 and 118 beside 419; retain printed labels rather than infer 415/418.",
+    "Sector 5 contains two spatially separate plots printed 770; retain both source identities.",
+    "Plot source-path-5857 prints both 1,733 and 331 sq ft; do not choose an area.",
+    "Source paths 881 and 4967 have no printed plot number; source path 5871 has no printed area."
+  ],
+  "inventoryLinks": {
+    "4967": {
+      "inventoryId": "2-20",
+      "method": "Visual source review: unprinted number, printed 2028 sq ft, neighbour 21 and opposite row 43; matched Sector 2 workbook plot 20. Printed source number remains null."
+    }
+  }
+}
