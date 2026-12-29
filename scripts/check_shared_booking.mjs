@@ -4,7 +4,7 @@ import { readFile, readdir } from 'node:fs/promises'
 // Run against embedded PostgreSQL. Supabase supplies these roles and auth.uid() in the office stack.
 const { PGlite } = await import(process.env.AMH_PGLITE ?? '@electric-sql/pglite')
 const db = new PGlite()
-const [admin, sales, other, request, second] = [1, 2, 3, 4, 5].map(n => `00000000-0000-0000-0000-00000000000${n}`)
+const [admin, sales, other, request, second, request6, request7] = [1, 2, 3, 4, 5, 6, 7].map(n => `00000000-0000-0000-0000-00000000000${n}`)
 const as = async (id, role = 'authenticated') => {
   await db.exec(`reset role; select set_config('request.jwt.claim.sub', '${id}', false); set role ${role}`)
 }
@@ -55,7 +55,7 @@ try {
   await as(admin)
   await assert.rejects(rpc('transition', { booking: booked, action: 'release' }), /reason/i)
   await rpc('transition', { booking: booked, action: 'approve' })
-  await rpc('transition', { booking: booked, action: 'release', reason: 'Customer withdrew' })
+  await rpc('transition', { booking: booked, action: 'release', reason: 'Customer withdrew', refund: 'Refunded' })
   await rpc('verify', { plot, area: 2000, rate: 1300 })
   assert.equal(Number((await db.query('select quoted_total from public.amh_bookings')).rows[0].quoted_total), input.expectedTotal)
   assert.equal((await db.query('select action from public.amh_audit')).rows.length, 5)
@@ -114,6 +114,62 @@ try {
   assert.equal((await db.query('select user_id from public.amh_staff')).rows.length, 1, 'Salespeople see only their own staff row')
   await assert.rejects(db.query("select public.amh_staff_admin('list', '{}')"), /admin/i)
   console.log('PASS: verified plot details, receipt folders, staff administration, and admin-only staff access')
+
+  // Booking corrections: salesperson withdraws own request; admin edits details and extends the follow-up.
+  await as(sales)
+  await rpc('transition', { booking: bookedB, action: 'withdraw' })
+  assert.equal((await db.query('select status from public.amh_plots where id = $1', [plotB])).rows[0].status, 'available', 'Withdrawn plots return to available')
+  await as(admin)
+  await assert.rejects(rpc('edit', { booking: bookedB, customer: '' }), /customer name/i)
+  await rpc('edit', { booking: bookedB, customer: 'Corrected Customer', phone: '9888888888', token: 6000, paidOn: '2026-12-28', paymentRef: 'R2', due: '2027-03-15' })
+  const corrected = (await db.query('select customer, phone, token, paid_on, payment_ref, due from public.amh_bookings where id = $1', [bookedB])).rows[0]
+  assert.equal(corrected.customer, 'Corrected Customer')
+  assert.equal(corrected.phone, '9888888888')
+  assert.equal(Number(corrected.token), 6000)
+  assert.equal(String(corrected.paid_on.toISOString().slice(0, 10)), '2026-12-28')
+  assert.equal(String(corrected.due.toISOString().slice(0, 10)), '2027-03-15')
+  await assert.rejects(rpc('edit', { booking: bookedB, token: 9999999 }), /no more than the quote/i)
+  await assert.rejects(rpc('edit', { booking: bookedB, due: '2020-01-01' }), /follow-up date must be on or after the payment date/i)
+  await as(sales)
+  await assert.rejects(rpc('edit', { booking: bookedB, customer: 'Hijack' }), /admin/i)
+
+  // Sale lifecycle completion: sell, reverse the sale, and release with a refund outcome.
+  await as(admin)
+  await rpc('verify', { plot: plotB, area: 1500, rate: 1000 })
+  await as(sales)
+  const bookedC = await rpc('book', { plot: plotB, request: request6, customer: 'Sale Customer', phone: '9876543210', token: 25000, due: '2030-06-01', paidOn: '2026-12-28', paymentRef: 'R6', expectedTotal: 1500000 })
+  await as(admin)
+  await rpc('transition', { booking: bookedC, action: 'approve' })
+  await rpc('transition', { booking: bookedC, action: 'sell', reason: 'Agreement AMH-77' })
+  assert.equal((await db.query('select status from public.amh_plots where id = $1', [plotB])).rows[0].status, 'sold')
+  await assert.rejects(rpc('transition', { booking: bookedC, action: 'reverse' }), /reason or agreement/i)
+  await rpc('transition', { booking: bookedC, action: 'reverse', reason: 'Agreement cancelled by the customer' })
+  assert.equal((await db.query('select status from public.amh_plots where id = $1', [plotB])).rows[0].status, 'available', 'Reversed sales return the plot to available')
+  assert.equal((await db.query('select status from public.amh_bookings where id = $1', [bookedC])).rows[0].status, 'released')
+  await assert.rejects(rpc('transition', { booking: bookedC, action: 'sell', reason: 'Again' }), /status changed/i)
+
+  // Release now records the refund outcome alongside the reason.
+  await as(sales)
+  const bookedD = await rpc('book', { plot: plotB, request: request7, customer: 'Refund Customer', phone: '9876500000', token: 25000, due: '2030-06-01', paidOn: '2026-12-28', paymentRef: 'R7', expectedTotal: 1500000 })
+  await as(admin)
+  await rpc('transition', { booking: bookedD, action: 'approve' })
+  await assert.rejects(rpc('transition', { booking: bookedD, action: 'release', reason: 'Customer postponed' }), /refund/i)
+  await rpc('transition', { booking: bookedD, action: 'release', reason: 'Customer postponed', refund: 'Pending' })
+  assert.match((await db.query('select note from public.amh_audit where booking_id = $1 order by id desc limit 1', [bookedD])).rows[0].note, /refund: Pending/i)
+
+  // Staff password reset through the guarded admin function.
+  await as(admin)
+  await db.exec('reset role')
+  const oldHash = (await db.query('select encrypted_password from auth.users where id = $1', [created.user_id])).rows[0].encrypted_password
+  assert.equal((await staffRpc('reset_password', { user: created.user_id, password: 'new-office-secret' })).password_reset, true)
+  const newHash = (await db.query('select encrypted_password from auth.users where id = $1', [created.user_id])).rows[0].encrypted_password
+  await as(admin)
+  assert.notEqual(newHash, oldHash, 'The password hash must change after a reset')
+  assert.notEqual(newHash, 'new-office-secret', 'Passwords must stay hashed')
+  await assert.rejects(staffRpc('reset_password', { user: created.user_id, password: 'short' }), /8 to 72/i)
+  await as(sales)
+  await assert.rejects(staffRpc('reset_password', { user: admin, password: 'new-office-secret' }), /admin/i)
+  console.log('PASS: booking edits, withdrawals, sale reversal, refund outcomes, and staff password resets')
 } finally {
   await db.close()
 }

@@ -33,6 +33,13 @@
 .staff-row small{font-size:11px;color:#849777}
 .staff-row select{max-width:120px}
 .request-card>button.secondary{align-self:flex-start}
+.request-card.is-highlighted{border-color:#c5974f;background:#fffcf2;box-shadow:0 0 0 3px #c5974f40}
+.plot-history{display:grid;gap:8px;margin-top:16px}
+.plot-history h3{font-size:13px;letter-spacing:1px;color:#5c744b;margin:0;text-transform:uppercase}
+.plot-history>div{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid #e3eadb;border-radius:9px;padding:9px 12px;font-size:12px;color:#4c6440}
+.plot-history .badge{font-size:10px;padding:3px 8px}
+.staff-reset{display:flex;flex-wrap:wrap;gap:6px}
+.staff-reset input{min-width:180px;max-width:220px;min-height:40px;border:1px solid #d9e3cd;border-radius:8px;padding:8px 10px;font-size:14px}
 
 /* Mobile hardening: never let one wide element expand the layout viewport and drag
    fixed bars (bottom navigation, toasts) off the visible screen. */

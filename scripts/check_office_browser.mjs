@@ -28,6 +28,12 @@ async function makePage(user, viewport) {
         Object.assign(plot, { rate: Number(input.rate), total: Number(input.area) * Number(input.rate), status: 'available' })
         return reply(plot)
       }
+      if (command === 'edit') {
+        const editable = bookings.find(item => item.id === input.booking)
+        if (!editable) return reply({ code: 'P0001', message: 'This request does not exist.' }, 400)
+        Object.assign(editable, { customer: input.customer, phone: input.phone, token: Number(input.token), paid_on: input.paidOn, payment_ref: input.paymentRef, due: input.due })
+        return reply(editable)
+      }
       if (command === 'book') {
         if (plot.status !== 'available') return reply({ code: 'P0001', message: 'This plot is no longer available.' }, 400)
         assert.equal(input.expectedTotal, plot.total)
@@ -36,8 +42,8 @@ async function makePage(user, viewport) {
         return reply(input.request)
       }
       const booking = bookings.find(item => item.id === input.booking)
-      booking.status = input.action === 'approve' ? 'token_taken' : 'released'
-      plot.status = input.action === 'approve' ? 'token_taken' : 'available'
+      booking.status = input.action === 'approve' ? 'token_taken' : input.action === 'sell' ? 'sold' : 'released'
+      plot.status = input.action === 'approve' ? 'token_taken' : input.action === 'sell' ? 'sold' : 'available'
       return reply(booking.status)
     }
     return reply({ message: 'Unknown test route' }, 404)

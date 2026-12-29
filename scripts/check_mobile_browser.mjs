@@ -30,7 +30,7 @@ async function makePage(user, width, height) {
     if (pathname.endsWith('/amh_staff')) return reply([{ role: user === 'administrator' ? 'admin' : 'sales' }])
     if (pathname.endsWith('/amh_plots')) return reply(plots)
     if (pathname.endsWith('/amh_bookings')) return reply(user === 'administrator' ? bookings : bookings.filter(b => b.owner === user))
-    if (pathname.endsWith('/amh_audit')) return reply([{ id: 1, booking_id: 'b2', action: 'approve', note: 'Token confirmed at the office counter' }])
+    if (pathname.endsWith('/amh_audit')) return reply([{ id: 1, actor: 'salesperson', plot_id: '5-8', booking_id: 'b1', action: 'approve', before_value: 'pending_approval', after_value: 'token_taken', note: 'Token confirmed at the office counter', created_at: '2026-12-28T10:00:00Z' }])
     if (pathname.includes('/object/sign/')) return reply({ signedUrl: 'https://receipt.example.test/b1.jpg' })
     if (pathname.endsWith('/rpc/amh_staff_admin')) {
       const { command, input } = route.request().postDataJSON()

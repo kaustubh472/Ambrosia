@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import type { FormEvent } from 'react'
 import imageCompression from 'browser-image-compression'
 import { labels } from '../lib/localStore'
@@ -75,7 +75,8 @@ export function OfficePlotForm({ plot, mode, office, onClose, onSaved }: {
   const [quote] = useState(plot.total)
   const [requested, setRequested] = useState(false)
   const [area, setArea] = useState(plot.area?.toString() ?? '')
-  const [rate, setRate] = useState(plot.rate?.toString() ?? '')
+  const lastVerified = office.snapshot?.notes?.find(row => row.action === 'verify' && row.plot_id.split('-')[0] === plot.id.split('-')[0] && typeof row.after_value === 'object' && row.after_value !== null && (row.after_value as { rate?: unknown }).rate != null)
+  const [rate, setRate] = useState(plot.rate?.toString() ?? (lastVerified ? String((lastVerified.after_value as { rate: number }).rate) : ''))
   const [availability, setAvailability] = useState(plot.status === 'unavailable' ? 'unavailable' : 'available')
   const [receipt, setReceipt] = useState<File | null>(null)
   const ready = mode === 'book' ? requested || canBook(plot) && plot.total === quote : office.snapshot?.role === 'admin'
@@ -149,18 +150,48 @@ export function OfficePlotForm({ plot, mode, office, onClose, onSaved }: {
   </Sheet>
 }
 
-type Action = 'approve' | 'reject' | 'release' | 'sell'
-const actions: Record<Action, string> = { approve: 'Approve token', reject: 'Reject request', release: 'Release plot', sell: 'Confirm sale' }
+type Action = 'approve' | 'reject' | 'release' | 'sell' | 'reverse' | 'withdraw'
+const actions: Record<Action, string> = { approve: 'Approve token', reject: 'Reject request', release: 'Release plot', sell: 'Confirm sale', reverse: 'Reverse sale', withdraw: 'Withdraw request' }
 
-export function OfficeRequests({ office, sector }: { office: SharedBooking; sector: number }) {
+function OfficeEditBooking({ record, office, onClose, onSaved }: { record: SharedRequest; office: SharedBooking; onClose: () => void; onSaved: () => void }) {
+  const [error, setError] = useState('')
+  const [busy, setBusy] = useState(false)
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault()
+    if (busy) return
+    const fields = new FormData(event.currentTarget)
+    setBusy(true)
+    setError('')
+    try {
+      await office.command('edit', { booking: record.id, customer: String(fields.get('customer')), phone: String(fields.get('phone')), token: Number(fields.get('token')), paidOn: String(fields.get('paidOn')), paymentRef: String(fields.get('paymentRef')), due: String(fields.get('due')) })
+      onSaved()
+    } catch (reason) { setError(message(reason)) } finally { setBusy(false) }
+  }
+  return <Sheet title={`Edit booking · Plot ${record.plot_id.split('-')[1]}`} onClose={() => { if (!busy) onClose() }} footer={<button className="primary full" form="office-edit-form" disabled={busy}>{busy ? 'Saving…' : 'Save corrections'}</button>}>
+    <form id="office-edit-form" onSubmit={submit} className="office-form">
+      <p className="form-intro">Corrections are recorded in the audit history together with the previous values.</p>
+      <label className="field">Customer name<input name="customer" required maxLength={160} defaultValue={record.customer}/></label>
+      <label className="field">Phone number<input name="phone" type="tel" required maxLength={40} defaultValue={record.phone}/></label>
+      <label className="field">Token amount in INR<input name="token" type="number" min="0.01" max={record.quoted_total} step="0.01" required defaultValue={record.token}/></label>
+      <label className="field">Payment date<input name="paidOn" type="date" required max={indiaDate()} defaultValue={record.paid_on}/></label>
+      <label className="field">Payment reference<input name="paymentRef" required maxLength={160} defaultValue={record.payment_ref}/></label>
+      <label className="field">Follow-up date<input name="due" type="date" required defaultValue={record.due}/></label>
+      {error && <p className="error" role="alert">{error}</p>}
+    </form>
+  </Sheet>
+}
+
+export function OfficeRequests({ office, sector, highlight }: { office: SharedBooking; sector: number; highlight?: string | null }) {
   const [query, setQuery] = useState('')
   const [overdueOnly, setOverdueOnly] = useState(false)
   const [decision, setDecision] = useState<{ id: string; action: Action } | null>(null)
+  const [editRecord, setEditRecord] = useState<SharedRequest | null>(null)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
+  useEffect(() => { if (highlight) document.getElementById('booking-' + highlight)?.scrollIntoView({ block: 'center', behavior: 'smooth' }) }, [highlight])
   if (!office.snapshot?.role) return <OfficeAccount office={office}/>
   if (sector !== 5) return <div className="information"><strong>Office bookings are open for Sector 5</strong><p>Select Sector 5 to see its requests.</p></div>
-  const { requests, role, notes } = office.snapshot
+  const { user, requests, role, notes } = office.snapshot
   const overdue = (record: SharedRequest) => (record.status === 'pending_approval' || record.status === 'token_taken') && record.due < indiaDate()
   const filtered = requests.filter(r => `${r.customer} ${r.phone} ${r.plot_id}`.toLowerCase().includes(query.trim().toLowerCase()) && (!overdueOnly || overdue(r)))
   const statusText = (status: SharedRequest['status']) => status === 'rejected' ? 'Rejected' : status === 'released' ? 'Released' : labels[status]
@@ -216,7 +247,7 @@ export function OfficeRequests({ office, sector }: { office: SharedBooking; sect
     setBusy(true)
     setError('')
     try {
-      await office.command('transition', { booking: decision.id, action: decision.action, reason: String(fields.get('reason') ?? '') })
+      await office.command('transition', { booking: decision.id, action: decision.action, reason: String(fields.get('reason') ?? ''), refund: String(fields.get('refund') ?? '') || null })
       setDecision(null)
     } catch (error) { setError(message(error)) }
     finally { setBusy(false) }
@@ -238,20 +269,23 @@ export function OfficeRequests({ office, sector }: { office: SharedBooking; sect
       <label><input type="checkbox" checked={overdueOnly} onChange={e => setOverdueOnly(e.target.checked)}/> Overdue follow-ups</label></div>
     {!filtered.length && <div className="empty">No matching requests.</div>}
     {filtered.map(record => {
-      const options: Action[] = record.status === 'pending_approval' ? ['approve', 'reject'] : record.status === 'token_taken' ? ['sell', 'release'] : []
+      const own = record.salesperson === user
+      const options: Action[] = record.status === 'pending_approval' ? role === 'admin' ? ['approve', 'reject'] : [] : record.status === 'token_taken' ? role === 'admin' ? ['sell', 'release'] : [] : record.status === 'sold' && role === 'admin' ? ['reverse'] : []
+      if (record.status === 'pending_approval' && own) options.push('withdraw')
       const badge = record.status === 'rejected' ? 'Rejected' : record.status === 'released' ? 'Released' : labels[record.status]
       const note = notes.find(item => item.booking_id === record.id)?.note
-      return <article className="request-card" key={record.id}>
+      return <article id={'booking-' + record.id} className={`request-card${highlight === record.id ? ' is-highlighted' : ''}`} key={record.id}>
         <div className="request-title"><div><h3>{record.customer}</h3><p>Sector 5 · Plot {record.plot_id.split('-')[1]} · {record.phone}</p></div><span className={`badge ${record.status}`}>{badge}</span></div>
         <dl><div><dt>Token</dt><dd>{inr(record.token)}</dd></div><div><dt>Quoted total</dt><dd>{inr(record.quoted_total)}</dd></div><div><dt>Follow-up</dt><dd className={overdue(record) ? 'overdue' : ''}>{record.due}</dd></div><div><dt>Payment</dt><dd>{record.paid_on} · {record.payment_ref}</dd></div></dl>
-        {record.receipt_path && <button className="secondary" onClick={() => { void openReceipt(record.receipt_path!) }}>View receipt</button>}
+        <div className="actions">{role === 'admin' && <button className="secondary" onClick={() => { setError(''); setEditRecord(record) }}>Edit</button>}{record.receipt_path && <button className="secondary" onClick={() => { void openReceipt(record.receipt_path!) }}>View receipt</button>}</div>
         {note && <p className="muted">{note}</p>}
-        {role === 'admin' && options.length > 0 && <div className="actions">{options.map(action => <button key={action} className="secondary" onClick={() => { setError(''); setDecision({ id: record.id, action }) }}>{actions[action]}</button>)}</div>}
+        {options.length > 0 && <div className="actions">{options.map(action => <button key={action} className="secondary" onClick={() => { setError(''); setDecision({ id: record.id, action }) }}>{actions[action]}</button>)}</div>}
       </article>
     })}
+    {editRecord && <OfficeEditBooking record={editRecord} office={office} onClose={() => setEditRecord(null)} onSaved={() => setEditRecord(null)}/>}
     {decision && <Sheet title={actions[decision.action]} onClose={() => { if (!busy) setDecision(null) }} footer={<button className="primary full" form="office-decision" disabled={busy}>{busy ? 'Saving…' : actions[decision.action]}</button>}>
       <form id="office-decision" onSubmit={submit} className="office-form">
-        {decision.action === 'approve' ? <p>Confirm the token payment was received.</p> : <label className="field">{decision.action === 'sell' ? 'Sale agreement reference' : 'Reason'}<textarea name="reason" required maxLength={500}/></label>}
+        {decision.action === 'approve' || decision.action === 'withdraw' ? <p>{decision.action === 'approve' ? 'Confirm the token payment was received.' : 'Withdraw this request? The plot becomes available for booking again.'}</p> : <><label className="field">{decision.action === 'sell' ? 'Sale agreement reference' : decision.action === 'reverse' ? 'Cancellation reason' : decision.action === 'release' ? 'Release reason' : 'Reason'}<textarea name="reason" required maxLength={500}/></label>{decision.action === 'release' && <label className="field">Refund outcome<select name="refund" required defaultValue="Refunded"><option value="Refunded">Token refunded</option><option value="Pending">Refund pending</option><option value="Not refunded">Not refunded</option></select></label>}</>}
         {error && <p className="error" role="alert">{error}</p>}
       </form>
     </Sheet>}
@@ -261,6 +295,8 @@ export function OfficeRequests({ office, sector }: { office: SharedBooking; sect
 export function StaffAdmin({ office }: { office: SharedBooking }) {
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
+  const [resettingFor, setResettingFor] = useState<string | null>(null)
+  const [resetValue, setResetValue] = useState('')
   if (!office.snapshot || office.snapshot.role !== 'admin') return null
   const staff = office.snapshot.staff
   async function run(action: () => Promise<unknown>) {
@@ -295,11 +331,53 @@ export function StaffAdmin({ office }: { office: SharedBooking }) {
           <option value="admin">Admin</option>
           <option value="sales">Sales</option>
         </select>
+        {resettingFor === person.user_id
+          ? <span className="staff-reset"><input aria-label={`New password for ${person.email}`} type="text" maxLength={72} placeholder="New password · 8 to 72" value={resetValue} onChange={e => setResetValue(e.target.value)}/><button className="secondary" disabled={busy || resetValue.length < 8} onClick={() => { void run(async () => { await office.staffAdmin('reset_password', { user: person.user_id, password: resetValue }); setResettingFor(null); setResetValue('') }) }}>Save</button><button className="secondary" onClick={() => { setResettingFor(null); setResetValue('') }}>Cancel</button></span>
+          : <button className="secondary" disabled={busy} onClick={() => { setResettingFor(person.user_id); setResetValue('') }}>Reset password</button>}
         <button className="secondary" disabled={busy}
           onClick={() => { void run(() => office.staffAdmin('set_active', { user: person.user_id, active: !person.active })) }}>{person.active ? 'Disable' : 'Enable'}</button>
       </div>)}
       {!staff.length && <p className="muted">No staff records loaded yet.</p>}
     </div>
     {error && <p className="error" role="alert">{error}</p>}
+  </section>
+}
+
+type AuditRow = { id: number; actor: string; plot_id: string; booking_id: string | null; action: string; before_value: unknown; after_value: unknown; note: string | null; created_at: string }
+
+export function AuditHistory({ office }: { office: SharedBooking }) {
+  const [query, setQuery] = useState('')
+  if (!office.snapshot || office.snapshot.role !== 'admin') return null
+  const { notes, staff } = office.snapshot
+  const staffEmail = (id: string) => staff.find(s => s.user_id === id)?.email ?? id
+  const asObject = (value: unknown) => typeof value === 'object' && value !== null ? value as Record<string, unknown> : null
+  function summarize(row: AuditRow) {
+    const before = asObject(row.before_value), after = asObject(row.after_value)
+    if (row.action === 'verify' && before && after) return `Area ${before.area ?? '—'} → ${after.area ?? '—'} sq ft · Rate ₹${before.rate ?? '—'} → ₹${after.rate ?? '—'} · ${after.status}`
+    if (row.action === 'edit' && before && after) return `${before.customer} ₹${before.token} (${before.payment_ref}) → ${after.customer} ₹${after.token} (${after.payment_ref})`
+    const side = (value: unknown) => value == null || typeof value === 'object' ? '—' : String(value)
+    return `${side(row.before_value)} → ${side(row.after_value)}${row.note ? ` · ${row.note}` : ''}`
+  }
+  const filtered = query.trim() ? notes.filter(row => [row.plot_id, row.action, row.note ?? '', row.booking_id ?? '', staffEmail(row.actor)].join(' ').toLowerCase().includes(query.trim().toLowerCase())) : notes
+  return <section className="request-card">
+    <h3>Audit history</h3>
+    <p className="form-intro">Every staff action with the values before and after. The latest 200 entries are shown.</p>
+    <div className="office-form"><label className="field">Search plot, action, staff or note<input value={query} onChange={e => setQuery(e.target.value)}/></label></div>
+    <div className="audit-table" tabIndex={0}><table><thead><tr><th>When</th><th>Staff</th><th>Action</th><th>Plot</th><th>Details</th></tr></thead>
+      <tbody>{filtered.map(row => <tr key={row.id}><td>{istDateTime(row.created_at)}</td><td>{staffEmail(row.actor)}</td><td>{row.action}</td><td>{row.plot_id}</td><td>{summarize(row)}</td></tr>)}</tbody></table></div>
+    {!filtered.length && <p className="muted">No matching audit entries.</p>}
+  </section>
+}
+
+export function RecentActivity({ office }: { office: SharedBooking }) {
+  if (!office.snapshot || office.snapshot.role !== 'admin' || !office.snapshot.notes.length) return null
+  const { notes, staff } = office.snapshot
+  const staffEmail = (id: string) => staff.find(s => s.user_id === id)?.email ?? id
+  const actionLabel: Record<string, string> = { book: 'Booked', verify: 'Verified', approve: 'Approved token', reject: 'Rejected', release: 'Released', sell: 'Confirmed sale', reverse: 'Reversed sale', withdraw: 'Withdrew', edit: 'Edited booking' }
+  return <section className="request-card recent-activity">
+    <h3>Recent activity</h3>
+    <div className="staff-list">{notes.slice(0, 6).map(row => <div className="staff-row" key={row.id}>
+      <span><strong>{actionLabel[row.action] ?? row.action} · Plot {row.plot_id.split('-')[1] ?? row.plot_id}</strong><small>{staffEmail(row.actor)} · {istDateTime(row.created_at)}{row.note ? ` · ${row.note}` : ''}</small></span>
+    </div>)}</div>
   </section>
 }

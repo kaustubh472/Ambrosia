@@ -11,7 +11,7 @@ export type SharedRequest = {
   salesperson?: string | null; receipt_path?: string | null; created_at?: string | null
 }
 export type SharedStaff = { user_id: string; email: string; role: StaffRole; active: boolean }
-type AuditNote = { id: number; booking_id: string; action: string; note: string | null }
+type AuditNote = { id: number; actor: string; plot_id: string; booking_id: string | null; action: string; before_value: unknown; after_value: unknown; note: string | null; created_at: string }
 type Snapshot = { user: string; role: StaffRole | null; plots: SharedPlot[]; requests: SharedRequest[]; notes: AuditNote[]; staff: SharedStaff[] }
 
 export const sharedConfigured = Boolean(supabase)
@@ -63,7 +63,7 @@ export function useSharedBooking() {
         const [plots, requests, notes, staff] = role ? await Promise.all([
           client.from('amh_plots').select('id,area,rate,total,status,facing,road_width_ft,corner,park_facing').abortSignal(abort.signal),
           client.from('amh_bookings').select('id,plot_id,customer,phone,token,due,paid_on,payment_ref,quoted_total,status,salesperson,receipt_path,created_at').order('created_at', { ascending: false }).abortSignal(abort.signal),
-          role === 'admin' ? client.from('amh_audit').select('id,booking_id,action,note').not('note', 'is', null).order('id', { ascending: false }).abortSignal(abort.signal) : null,
+          role === 'admin' ? client.from('amh_audit').select('id,actor,plot_id,booking_id,action,before_value,after_value,note,created_at').order('id', { ascending: false }).limit(200).abortSignal(abort.signal) : null,
           role === 'admin'
             ? client.rpc('amh_staff_admin', { command: 'list', input: {} }).abortSignal(abort.signal).then(r => r.error ? [] as SharedStaff[] : (r.data ?? []) as SharedStaff[])
             : Promise.resolve([] as SharedStaff[]),
@@ -85,7 +85,7 @@ export function useSharedBooking() {
     return () => { abort.abort(); clearTimeout(timer) }
   }, [user, revision])
 
-  async function command(action: 'verify' | 'book' | 'transition', input: Record<string, string | number | null>) {
+  async function command(action: 'verify' | 'book' | 'transition' | 'edit', input: Record<string, string | number | null>) {
     if (!supabase || !user) throw new Error('Sign in to the office workspace first.')
     const result = await supabase.rpc('amh_booking', { command: action, input })
     refresh()
@@ -93,7 +93,7 @@ export function useSharedBooking() {
     return result.data
   }
 
-  async function staffAdmin(staffCommand: 'list' | 'create' | 'set_role' | 'set_active', input: Record<string, string | boolean>) {
+  async function staffAdmin(staffCommand: 'list' | 'create' | 'set_role' | 'set_active' | 'reset_password', input: Record<string, string | boolean>) {
     if (!supabase) throw new Error('Sign in to the office workspace first.')
     const result = await supabase.rpc('amh_staff_admin', { command: staffCommand, input })
     if (result.error) throw new Error(result.error.code === 'P0001' ? result.error.message : 'The office database could not complete this request. Check the details and try again.')
