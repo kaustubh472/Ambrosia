@@ -75,6 +75,20 @@ const audit = async (page, name, width, fullPage = false) => {
   assert.equal(overflow, false, `${name} overflows at ${width}px: ${JSON.stringify(wide)}`)
 }
 
+async function pinchGesture(page, from, to) {
+  const session = await page.context().newCDPSession(page)
+  await session.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: from[0], y: from[1] }, { x: from[2], y: from[3] }] })
+  for (let step = 1; step <= 6; step++) {
+    const t = step / 6
+    await session.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [
+      { x: from[0] + (to[0] - from[0]) * t, y: from[1] + (to[1] - from[1]) * t },
+      { x: from[2] + (to[2] - from[2]) * t, y: from[3] + (to[3] - from[3]) * t }] })
+    await page.waitForTimeout(16)
+  }
+  await session.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+  await session.detach()
+}
+
 async function runPhone(width, height) {
   const page = await makePage('administrator', width, height)
   await audit(page, 'requests', width)
@@ -112,6 +126,36 @@ async function runPhone(width, height) {
     await page.getByRole('button', { name: 'More', exact: true }).filter({ visible: true }).click()
     await page.getByRole('button', { name: 'Source audit & digital map' }).click()
     await audit(page, 'sources', width)
+
+    // 3D overview: double-tap zooms, pinch zooms around the fingers, reset restores.
+    await page.getByRole('button', { name: 'Map', exact: true }).filter({ visible: true }).click()
+    await page.getByRole('button', { name: 'Map layers' }).click()
+    await page.getByRole('button', { name: 'Open 3D overview' }).click()
+    await page.locator('.overview-canvas').waitFor()
+    await page.waitForTimeout(800)
+    const canvasWidth = async () => parseFloat((await page.getAttribute('.overview-canvas', 'viewBox')).split(' ')[2])
+    const before = await canvasWidth()
+    const corner = await page.locator('.overview-canvas').boundingBox()
+    const tapX = corner.x + 24, tapY = corner.y + corner.height - 24
+    await page.touchscreen.tap(tapX, tapY)
+    await page.waitForTimeout(90)
+    await page.touchscreen.tap(tapX, tapY)
+    await page.waitForTimeout(350)
+    const doubleTapped = await canvasWidth()
+    assert.ok(doubleTapped < before * .95, `Double-tap must zoom the 3D overview in (viewBox width ${before} -> ${doubleTapped})`)
+    await pinchGesture(page, [120, 420, 270, 420], [40, 420, 350, 420])
+    await page.waitForTimeout(350)
+    const pinched = await canvasWidth()
+    assert.ok(pinched < doubleTapped * .6, `Pinch must zoom the 3D overview in (viewBox width ${doubleTapped} -> ${pinched})`)
+    await audit(page, '3d-pinch', width)
+    await page.getByRole('button', { name: 'Reset 3D view' }).click()
+    await page.waitForTimeout(250)
+    assert.equal(await canvasWidth(), before, 'Reset must restore the 3D overview')
+    await page.getByRole('button', { name: 'Zoom 3D map in' }).click()
+    await page.waitForTimeout(250)
+    assert.ok(await canvasWidth() < before, 'The 3D zoom-in button must be reachable on phones')
+    await page.getByRole('button', { name: 'Map layers' }).click()
+    await page.getByRole('button', { name: 'Return to 2D map' }).click()
   }
 
   await page.getByRole('button', { name: 'Requests', exact: true }).filter({ visible: true }).click()
