@@ -33,6 +33,7 @@
 .staff-row small{font-size:11px;color:#849777}
 .staff-row select{max-width:120px}
 .request-card>button.secondary{align-self:flex-start}
+.plot-note{display:block;width:100%;text-align:left;font-size:12px;line-height:1.5;color:#7d8c6f;background:#f2f6ec;border:1px solid #e0e8d6;border-radius:9px;padding:10px 12px}
 .request-card.is-highlighted{border-color:#c5974f;background:#fffcf2;box-shadow:0 0 0 3px #c5974f40}
 .plot-history{display:grid;gap:8px;margin-top:16px}
 .plot-history h3{font-size:13px;letter-spacing:1px;color:#5c744b;margin:0;text-transform:uppercase}

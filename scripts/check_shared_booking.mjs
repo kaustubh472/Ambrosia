@@ -4,7 +4,7 @@ import { readFile, readdir } from 'node:fs/promises'
 // Run against embedded PostgreSQL. Supabase supplies these roles and auth.uid() in the office stack.
 const { PGlite } = await import(process.env.AMH_PGLITE ?? '@electric-sql/pglite')
 const db = new PGlite()
-const [admin, sales, other, request, second, request6, request7] = [1, 2, 3, 4, 5, 6, 7].map(n => `00000000-0000-0000-0000-00000000000${n}`)
+const [admin, sales, other, request, second, request6, request7, request8] = [1, 2, 3, 4, 5, 6, 7, 8].map(n => `00000000-0000-0000-0000-00000000000${n}`)
 const as = async (id, role = 'authenticated') => {
   await db.exec(`reset role; select set_config('request.jwt.claim.sub', '${id}', false); set role ${role}`)
 }
@@ -170,6 +170,19 @@ try {
   await as(sales)
   await assert.rejects(staffRpc('reset_password', { user: admin, password: 'new-office-secret' }), /admin/i)
   console.log('PASS: booking edits, withdrawals, sale reversal, refund outcomes, and staff password resets')
+
+  // Office inventory covers every sector: verify and book a Sector 4 plot end to end.
+  const plotS4 = (await db.query("select id from public.amh_plots where id like '4-%' and area is not null order by id limit 1")).rows[0].id
+  assert.equal((await db.query("select count(*)::int as count from public.amh_plots where id not like '5-%'")).rows[0].count, 47, 'Sectors 1-4 office inventory must be seeded')
+  await as(admin)
+  await rpc('verify', { plot: plotS4, area: 2600, rate: 900, facing: 'west' })
+  assert.equal((await db.query('select status, facing from public.amh_plots where id = $1', [plotS4])).rows[0].facing, 'west')
+  await as(sales)
+  const bookedS4 = await rpc('book', { plot: plotS4, request: request8, customer: 'Sector Four Customer', phone: '9812345678', token: 30000, due: '2030-07-01', paidOn: '2026-12-29', paymentRef: 'R8', expectedTotal: 2340000 })
+  assert.equal((await db.query('select status from public.amh_plots where id = $1', [plotS4])).rows[0].status, 'pending_approval', 'A verified Sector 4 plot holds on booking')
+  await as(admin)
+  await rpc('transition', { booking: bookedS4, action: 'approve' })
+  console.log('PASS: all-sector office inventory books end to end')
 } finally {
   await db.close()
 }

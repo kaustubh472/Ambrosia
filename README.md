@@ -48,7 +48,7 @@ to vector outlines is preserved visually without guessing numeric values.
 Printed PDF areas are shown separately from inventory areas when available.
 
 Click a linked plot to see its recorded status. In the office workspace, an
-administrator verifies availability, area and price before a Sector 5 plot can
+administrator verifies availability, area and price before a plot can
 accept a token request. The map preview keeps source-only plots unverified.
 
 Regenerate full-project assets with `python scripts/build_full_project.py`.
@@ -67,7 +67,7 @@ npm run dev -- --host 127.0.0.1 --port 5180
 
 Open http://127.0.0.1:5180/. This starts the map preview. `npm run build` checks TypeScript and produces a local production build.
 
-## Sector 5 office bookings
+## Office bookings
 
 1. Install Docker Desktop or Podman and the [Supabase CLI](https://supabase.com/docs/guides/local-development/cli/getting-started). From the project folder, run `supabase start`, then `supabase status`. On an already running local stack, apply new migrations with `supabase migration up --local`.
 2. Copy `.env.example` to `.env.local`. Set `VITE_SUPABASE_ANON_KEY` to the local publishable or anon key shown by `supabase status`. Leave the URL at `http://127.0.0.1:54321` for testing on the host computer. Restart Vite after changing the file.
@@ -79,7 +79,7 @@ Open http://127.0.0.1:5180/. This starts the map preview. `npm run build` checks
    ```
 
    Set the staff row’s `active` value to `false` to remove office access. Public sign-up is disabled. After the first administrator signs in, **More → Staff accounts** creates further logins, changes roles and disables access inside the app, so the SQL above is only needed to bootstrap the first administrator.
-4. Sign in from **Requests** or **Account**. The 315 Sector 5 inventory matches start unverified. Before verifying any plot, reconcile its status with the current office records and any earlier browser bookings. Set ineligible plots to **Unavailable**. Workbook areas are suggestions until checked. Plot 906 needs an independently verified individual area.
+4. Sign in from **Requests** or **Account**. All 362 office inventory records (sectors 1–5) start unverified. Before verifying any plot, reconcile its status with the current office records and any earlier browser bookings. Set ineligible plots to **Unavailable**. Workbook areas are suggestions until checked. Plot 906 needs an independently verified individual area.
 5. For an office pilot, serve the built app and Supabase API using trusted HTTPS on the office network. Use that HTTPS API address as `VITE_SUPABASE_URL` before building. Keep Studio, PostgreSQL and privileged keys on the host. Open the same office app address from both staff devices. The app refreshes shared availability every few seconds. Test one verified plot with two salesperson accounts by opening the form on both devices and submitting both requests. One request should succeed. Then test manager approval and release. Only use test customer details during this check.
 
 The database holds a plot when the first request is accepted and records its quoted price. Sales staff can see their own requests, and admins can review all requests. Approval confirms the token was received. Release and rejection require a reason. Sale confirmation requires an agreement reference. Payments are recorded manually.

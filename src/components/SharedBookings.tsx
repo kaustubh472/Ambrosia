@@ -190,15 +190,15 @@ export function OfficeRequests({ office, sector, highlight }: { office: SharedBo
   const [error, setError] = useState('')
   useEffect(() => { if (highlight) document.getElementById('booking-' + highlight)?.scrollIntoView({ block: 'center', behavior: 'smooth' }) }, [highlight])
   if (!office.snapshot?.role) return <OfficeAccount office={office}/>
-  if (sector !== 5) return <div className="information"><strong>Office bookings are open for Sector 5</strong><p>Select Sector 5 to see its requests.</p></div>
   const { user, requests, role, notes } = office.snapshot
+  const sectorRequests = requests.filter(r => r.plot_id.split('-')[0] === String(sector))
   const overdue = (record: SharedRequest) => (record.status === 'pending_approval' || record.status === 'token_taken') && record.due < indiaDate()
-  const filtered = requests.filter(r => `${r.customer} ${r.phone} ${r.plot_id}`.toLowerCase().includes(query.trim().toLowerCase()) && (!overdueOnly || overdue(r)))
+  const filtered = sectorRequests.filter(r => `${r.customer} ${r.phone} ${r.plot_id}`.toLowerCase().includes(query.trim().toLowerCase()) && (!overdueOnly || overdue(r)))
   const statusText = (status: SharedRequest['status']) => status === 'rejected' ? 'Rejected' : status === 'released' ? 'Released' : labels[status]
   const { staff, plots } = office.snapshot
   const staffEmail = (id?: string | null) => staff.find(s => s.user_id === id)?.email ?? id ?? ''
   const agreementNote = (id: string) => notes.find(n => n.booking_id === id && n.action === 'sell')?.note ?? ''
-  const openHolds = requests.filter(r => r.status === 'pending_approval' || r.status === 'token_taken')
+  const openHolds = sectorRequests.filter(r => r.status === 'pending_approval' || r.status === 'token_taken')
 
   async function openReceipt(path: string) {
     if (!supabase) return
@@ -212,11 +212,11 @@ export function OfficeRequests({ office, sector, highlight }: { office: SharedBo
   }
   function downloadAgreedSales() {
     downloadCsv('amh-agreed-sale-values.csv', ['Plot', 'Customer', 'Phone', 'Agreed sale value INR', 'Agreement reference', 'Requested at', 'Salesperson'],
-      requests.filter(r => r.status === 'sold').map(r => [r.plot_id, r.customer, r.phone, r.quoted_total, agreementNote(r.id), istDateTime(r.created_at), staffEmail(r.salesperson)]))
+      requests.filter(r => r.status === 'sold' && r.plot_id.split('-')[0] === String(sector)).map(r => [r.plot_id, r.customer, r.phone, r.quoted_total, agreementNote(r.id), istDateTime(r.created_at), staffEmail(r.salesperson)]))
   }
   function downloadOverdue() {
     downloadCsv('amh-overdue-follow-ups.csv', ['Plot', 'Customer', 'Phone', 'Follow-up due', 'Status', 'Token INR', 'Salesperson'],
-      requests.filter(overdue).map(r => [r.plot_id, r.customer, r.phone, r.due, statusText(r.status), r.token, staffEmail(r.salesperson)]))
+      sectorRequests.filter(overdue).map(r => [r.plot_id, r.customer, r.phone, r.due, statusText(r.status), r.token, staffEmail(r.salesperson)]))
   }
   function downloadInventory() {
     downloadCsv('amh-inventory.csv', ['Plot', 'Area sq ft', 'Rate INR', 'Total INR', 'Status', 'Facing', 'Road width ft', 'Corner', 'Park facing'],
@@ -228,7 +228,7 @@ export function OfficeRequests({ office, sector, highlight }: { office: SharedBo
   }
   function downloadActivity() {
     const counts = new Map<string, { requests: number; token: number; sold: number }>()
-    for (const r of requests) {
+    for (const r of sectorRequests) {
       const key = staffEmail(r.salesperson)
       const row = counts.get(key) ?? { requests: 0, token: 0, sold: 0 }
       row.requests += 1
@@ -263,7 +263,7 @@ export function OfficeRequests({ office, sector, highlight }: { office: SharedBo
         <button className="secondary" onClick={downloadInventory}>Inventory</button>
         <button className="secondary" onClick={downloadActivity}>Salesperson activity</button>
       </div>
-      <p className="muted">CSV downloads cover Sector 5. Token receipts and agreed sale values are kept as separate files.</p>
+      <p className="muted">CSV downloads cover the selected sector. Token receipts and agreed sale values are kept as separate files.</p>
     </section>}
     <div className="office-form"><label className="field">Search customer, phone or plot<input value={query} onChange={e => setQuery(e.target.value)}/></label>
       <label><input type="checkbox" checked={overdueOnly} onChange={e => setOverdueOnly(e.target.checked)}/> Overdue follow-ups</label></div>
@@ -275,7 +275,7 @@ export function OfficeRequests({ office, sector, highlight }: { office: SharedBo
       const badge = record.status === 'rejected' ? 'Rejected' : record.status === 'released' ? 'Released' : labels[record.status]
       const note = notes.find(item => item.booking_id === record.id)?.note
       return <article id={'booking-' + record.id} className={`request-card${highlight === record.id ? ' is-highlighted' : ''}`} key={record.id}>
-        <div className="request-title"><div><h3>{record.customer}</h3><p>Sector 5 · Plot {record.plot_id.split('-')[1]} · {record.phone}</p></div><span className={`badge ${record.status}`}>{badge}</span></div>
+        <div className="request-title"><div><h3>{record.customer}</h3><p>Sector {record.plot_id.split('-')[0]} · Plot {record.plot_id.split('-')[1]} · {record.phone}</p></div><span className={`badge ${record.status}`}>{badge}</span></div>
         <dl><div><dt>Token</dt><dd>{inr(record.token)}</dd></div><div><dt>Quoted total</dt><dd>{inr(record.quoted_total)}</dd></div><div><dt>Follow-up</dt><dd className={overdue(record) ? 'overdue' : ''}>{record.due}</dd></div><div><dt>Payment</dt><dd>{record.paid_on} · {record.payment_ref}</dd></div></dl>
         <div className="actions">{role === 'admin' && <button className="secondary" onClick={() => { setError(''); setEditRecord(record) }}>Edit</button>}{record.receipt_path && <button className="secondary" onClick={() => { void openReceipt(record.receipt_path!) }}>View receipt</button>}</div>
         {note && <p className="muted">{note}</p>}

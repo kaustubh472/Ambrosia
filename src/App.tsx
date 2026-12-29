@@ -70,13 +70,16 @@ export default function App(){
  const canVerify=(plot?: {status:string})=>office.snapshot?.role==='admin'&&plot&&['unverified','available','unavailable'].includes(plot.status)
  const openOfficePlot=(id:string,mode:'booking'|'verify')=>{setOfficePlotId(id);setDialog(mode)}
  const activeRequestFor=(plot?:{id:string})=>plot?office.snapshot?.requests.find(r=>r.plot_id===plot.id&&['pending_approval','token_taken','sold'].includes(r.status))??null:null
- function openRequestFor(id:string){if(activeSector!==5)switchSector(5);setHighlightRequest(id);setScreen('requests')}
+ function openRequestFor(id:string,plotId:string){const sectorId=Number(plotId.split('-')[0]);if(activeSector!==sectorId)switchSector(sectorId);setHighlightRequest(id);setScreen('requests')}
  const officeActions=(plot?: typeof selectedOfficePlot)=><>
   {plot&&canBook(plot)&&<button className="primary full" onClick={()=>openOfficePlot(plot.id,'booking')}>Book token <ArrowRight size={17}/></button>}
   {plot&&canVerify(plot)&&<button className="secondary full" onClick={()=>openOfficePlot(plot.id,'verify')}>Verify availability &amp; price</button>}
-  {plot&&activeRequestFor(plot)&&<button className="secondary full" onClick={()=>openRequestFor(activeRequestFor(plot)!.id)}>View request <ArrowRight size={17}/></button>}
+  {plot&&activeRequestFor(plot)&&<button className="secondary full" onClick={()=>openRequestFor(activeRequestFor(plot)!.id,plot.id)}>View request <ArrowRight size={17}/></button>}
+  {plot&&plot.status==='unverified'&&!canVerify(plot)&&<span className="plot-note">Awaiting admin verification before booking</span>}
+  {plot&&plot.status==='unavailable'&&!canVerify(plot)&&<span className="plot-note">This plot is marked unavailable for booking</span>}
+  {!sharedConfigured&&<span className="plot-note">Booking needs the office workspace</span>}
  </>
- const plotFooter=selected&&(canBook(selectedOfficePlot)||canVerify(selectedOfficePlot)||selectedCanEdit)
+ const plotFooter=selected&&((canBook(selectedOfficePlot)||canVerify(selectedOfficePlot)||selectedCanEdit)||!sharedConfigured)
   ? <div className="plot-detail-actions">{officeActions(selectedOfficePlot)}{selectedCanEdit&&<button className="secondary full" onClick={()=>setEditingParcelId(selectedEditSource.id)}>Edit plot details</button>}</div>
   : undefined
  const knownIds=new Set(sectorPlots.map(p=>p.id))
@@ -141,7 +144,7 @@ export default function App(){
  {screen==='map'&&<div className="workspace-legend">{mapColorMode==='pdf'?<><span className="pdf-color-swatches" aria-hidden="true"><i/><i/><i/><i/><i/></span><span>PDF plot colors</span><span>Select a plot for availability</span></>:Object.entries(labels).map(([k,v])=><span key={k}><i className={k}/>{v}</span>)}</div>}
  {screen==='plots'&&plotCards}
  {screen==='requests'&&<OfficeRequests office={office} sector={activeSector} highlight={highlightRequest}/>}
- {screen==='overview'&&<><section className="project-summary"><div><span>Project inventory</span><strong>{data.plots.length}</strong><small>All five sectors</small></div>{sectors.map(s=><button key={s.id} onClick={()=>{switchSector(s.id);setScreen('plots')}}><span>Sector {s.id}</span><strong>{data.plots.filter(p=>p.sector===s.id).length}</strong><small>{inventoryPlots.filter(p=>p.sector===s.id&&p.status==='available').length} available ? {s.mapReady?'map linked':'map pending'}</small></button>)}</section><h2 className="source-section-heading">Sector {activeSector} status</h2><section className="metrics">{Object.entries(labels).map(([k,v])=><button className="metric" key={k} onClick={()=>{setStatus(k);setScreen('plots')}}><span><i className={k}/>{v}</span><strong>{sectorPlots.filter(p=>p.status===k).length}</strong><small>Sector {activeSector} inventory <ArrowRight size={15}/></small></button>)}</section><RecentActivity office={office}/><div className="information"><strong>Availability needs reconciliation</strong><p>The office booking pilot covers Sector 5. Other sectors are available for map and inventory reference.</p></div></>}
+ {screen==='overview'&&<><section className="project-summary"><div><span>Project inventory</span><strong>{data.plots.length}</strong><small>All five sectors</small></div>{sectors.map(s=><button key={s.id} onClick={()=>{switchSector(s.id);setScreen('plots')}}><span>Sector {s.id}</span><strong>{data.plots.filter(p=>p.sector===s.id).length}</strong><small>{inventoryPlots.filter(p=>p.sector===s.id&&p.status==='available').length} available ? {s.mapReady?'map linked':'map pending'}</small></button>)}</section><h2 className="source-section-heading">Sector {activeSector} status</h2><section className="metrics">{Object.entries(labels).map(([k,v])=><button className="metric" key={k} onClick={()=>{setStatus(k);setScreen('plots')}}><span><i className={k}/>{v}</span><strong>{sectorPlots.filter(p=>p.status===k).length}</strong><small>Sector {activeSector} inventory <ArrowRight size={15}/></small></button>)}</section><RecentActivity office={office}/><div className="information"><strong>Availability needs reconciliation</strong><p>Office bookings cover every sector. A plot becomes bookable once an administrator verifies its availability and price.</p></div></>}
  {screen==='sources'&&<Suspense fallback={<div className="empty">Loading source reports...</div>}><SourceReview sector={activeSector}/></Suspense>}
  {screen==='audit'&&office.snapshot?.role==='admin'&&<AuditHistory office={office}/>}
  {screen==='more'&&<section className="settings">
