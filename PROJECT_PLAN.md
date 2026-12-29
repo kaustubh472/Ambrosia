@@ -164,3 +164,13 @@ These details have not been supplied, so implementation must keep them configura
 - OCR drafts remain separate from source-checked records; source checking is not survey verification. No dimensions are assigned across sector identities.
 - Preserved source area differences and the Plot 84 formula/printed-area discrepancy; repaired Plot 130 expression from the scan.
 - Existing browser data is merged with missing baseline sectors without replacing bookings, rates or token/sold statuses.
+
+
+## Implemented office operations
+
+- Optional receipt images: bookings store a compressed JPG/PNG/WebP in the private `receipts` bucket; admins and the requesting salesperson can open signed links from Requests. Upload paths stay inside the submitting account's folder and the booking command re-checks that rule server-side.
+- Availability changes are published over Realtime on the plots table only; private booking data is never broadcast. The four-second refresh remains as a fallback.
+- Admin CSV reports from the Requests screen: token receipts, agreed sale values (kept separate), overdue follow-ups, inventory with verified details, and salesperson activity.
+- Staff accounts screen for administrators, backed by a guarded `amh_staff_admin` function: create logins (passwords hashed through pgcrypto), change roles, and disable/enable access. Self-disable and self-demote are blocked, and a security-definer `amh_is_admin()` helper keeps the new staff policy recursion-free.
+- Verified plots can record facing, adjoining road width, and corner/park-facing flags. Unconfirmed values remain "Not verified" in details and reports and never gate availability.
+- `node scripts/check_shared_booking.mjs` covers the new rules: detail verification and clearing, receipt folder restrictions, staff lifecycle, disabled-account access, and admin-only staff reads.

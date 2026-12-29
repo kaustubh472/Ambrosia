@@ -1,0 +1,476 @@
+{
+  "sourcePage": 1,
+  "layer": "/project/amenity-artwork.webp",
+  "printedAnnotations": [
+    [
+      2609.4710693359375,
+      1099.0343627929688
+    ],
+    [
+      2941.3558349609375,
+      1189.3692016601562
+    ],
+    [
+      1361.6087646484375,
+      470.9575958251953
+    ],
+    [
+      1965.7171020507812,
+      955.1506958007812
+    ],
+    [
+      2308.329345703125,
+      320.4082489013672
+    ],
+    [
+      1822.368896484375,
+      1651.9234008789062
+    ],
+    [
+      1921.3881225585938,
+      1686.781494140625
+    ],
+    [
+      2098.6212158203125,
+      1556.2717895507812
+    ],
+    [
+      950.893798828125,
+      1188.1622314453125
+    ],
+    [
+      1042.1648254394531,
+      495.25257873535156
+    ],
+    [
+      2235.602294921875,
+      1883.7402954101562
+    ]
+  ],
+  "areas": [
+    {
+      "id": "amenity-space-51597",
+      "clip": "clip_48",
+      "parcel": "source-path-972",
+      "sourceRef": "PDF page 1, 51,597 sq ft AMENITY SPACE beside plot 69"
+    },
+    {
+      "id": "open-space-11420",
+      "clip": "clip_23",
+      "sourceBoundary": true,
+      "sourceRef": "PDF page 1, 11,420 sq ft OPEN SPACE above plots 133\u2013143, excluding ESS"
+    },
+    {
+      "id": "club-house",
+      "clip": "clip_74",
+      "landmark": "club-house",
+      "sourceRef": "PDF page 1, clubhouse site plan beside CLUB HOUSE AREA"
+    },
+    {
+      "id": "party-lawn",
+      "clip": "clip_192",
+      "parcel": "source-path-5322",
+      "landmark": "party-lawn",
+      "sourceRef": "PDF page 1, lawn artwork inside PARTY LAWN"
+    },
+    {
+      "id": "statue-of-liberty",
+      "clip": "clip_1207",
+      "landmark": "statue-of-liberty",
+      "sourceRef": "PDF page 1, plan illustration labelled STATUE OF LIBERTY"
+    },
+    {
+      "id": "taj-mahal",
+      "landmark": "taj-mahal",
+      "sourceRef": "PDF page 1, drawing 4747: complete Taj Mahal garden plan and inset monument photo",
+      "sourceDrawing": 4747,
+      "boundary": {
+        "path": "M2317.978 1735.1968 L2277.1321 1897.0688 L2183.3943 1897.0688 L2183.3943 1755.6486 L2183.3943 1755.6128 L2183.3943 1735.1968 L2317.978 1735.1968 Z",
+        "bounds": [
+          2183.394287109375,
+          1735.19677734375,
+          2317.97802734375,
+          1897.06884765625
+        ]
+      }
+    },
+    {
+      "id": "adventure-park",
+      "clip": "clip_13",
+      "parcel": "source-path-257",
+      "landmark": "adventure-water-park",
+      "sourceRef": "PDF page 1, west part of the ADVENTURE PARK & WATER PARK illustration"
+    },
+    {
+      "id": "water-park",
+      "clip": "clip_9",
+      "parcel": "source-path-258",
+      "landmark": "adventure-water-park",
+      "sourceRef": "PDF page 1, east part of the ADVENTURE PARK & WATER PARK illustration"
+    },
+    {
+      "id": "gardens-across-canal",
+      "clip": "clip_125",
+      "parcel": "source-path-4389",
+      "displayName": "Landscaped area",
+      "sourceRef": "PDF page 1, 21,954 sq ft landscaped illustration across the canal from the park label"
+    },
+    {
+      "id": "canal-open-space",
+      "clip": "clip_172",
+      "parcel": "source-path-4749",
+      "sourceRef": "PDF page 1, open space next to the east end of the park canal"
+    },
+    {
+      "id": "sector-4-open-space",
+      "clip": "clip_79",
+      "parcel": "source-path-3697",
+      "sourceRef": "PDF page 1, park photograph east of the Sector 4 label below plot 535"
+    },
+    {
+      "id": "north-open-space",
+      "clip": "clip_77",
+      "parcel": "source-path-3696",
+      "sourceRef": "PDF page 1, open space photograph above plots 440\u2013447"
+    },
+    {
+      "id": "open-space-15551",
+      "clip": "clip_39",
+      "sourceBoundary": true,
+      "photo": "park-lawn",
+      "rotation": 12.5,
+      "focal": [
+        0.5,
+        0.65
+      ],
+      "name": "15,551 sq ft open space",
+      "sourceRef": "PDF page 1, 15,551 sq ft open space; online image is illustrative"
+    },
+    {
+      "id": "north-amenity-51597",
+      "clip": "clip_41",
+      "sourceBoundary": true,
+      "photo": "picnic-trees",
+      "rotation": 12.5,
+      "focal": [
+        0.5,
+        0.65
+      ],
+      "name": "Northern 51,597 sq ft amenity space",
+      "sourceRef": "PDF page 1, Northern 51,597 sq ft amenity space; online image is illustrative"
+    },
+    {
+      "id": "open-space-31211",
+      "clip": "clip_43",
+      "parcel": "source-path-1067",
+      "photo": "garden-gazebo",
+      "rotation": 12.5,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "name": "31,211 sq ft open space",
+      "sourceRef": "PDF page 1, 31,211 sq ft open space; online image is illustrative"
+    },
+    {
+      "id": "north-park-72134",
+      "clip": "clip_68",
+      "sourceBoundary": true,
+      "photo": "park-lawn",
+      "rotation": 0,
+      "focal": [
+        0.5,
+        0.62
+      ],
+      "name": "72,134 sq ft northern park",
+      "sourceRef": "PDF page 1, 72,134 sq ft northern park; online image is illustrative"
+    },
+    {
+      "id": "open-space-30619",
+      "clip": "clip_70",
+      "parcel": "source-path-3694",
+      "photo": "park-path",
+      "rotation": 12,
+      "focal": [
+        0.5,
+        0.6
+      ],
+      "name": "30,619 sq ft open space",
+      "sourceRef": "PDF page 1, 30,619 sq ft open space; online image is illustrative"
+    },
+    {
+      "id": "open-space-47576",
+      "clip": "clip_81",
+      "sourceBoundary": true,
+      "photo": "shaded-walk",
+      "rotation": 11,
+      "focal": [
+        0.5,
+        0.55
+      ],
+      "name": "47,576 sq ft open space",
+      "sourceRef": "PDF page 1, 47,576 sq ft open space; online image is illustrative"
+    },
+    {
+      "id": "open-space-32808",
+      "clip": "clip_83",
+      "sourceBoundary": true,
+      "photo": "garden-arch",
+      "rotation": 11,
+      "focal": [
+        0.5,
+        0.55
+      ],
+      "name": "32,808 sq ft open space",
+      "sourceRef": "PDF page 1, 32,808 sq ft open space; online image is illustrative"
+    },
+    {
+      "id": "western-adventure-park",
+      "clip": "clip_122",
+      "sourceBoundary": true,
+      "photo": "adventure-ropes",
+      "rotation": -35,
+      "focal": [
+        0.48,
+        0.5
+      ],
+      "name": "Western Adventure Park section",
+      "sourceRef": "PDF page 1, Western Adventure Park section; online image is illustrative"
+    },
+    {
+      "id": "small-park-658",
+      "clip": "clip_1024",
+      "parcel": "source-path-6148",
+      "photo": "garden-landscape",
+      "rotation": 11,
+      "focal": [
+        0.5,
+        0.55
+      ],
+      "name": "Small open space near plots 658-659",
+      "sourceRef": "PDF page 1, Small open space near plots 658-659; online image is illustrative"
+    },
+    {
+      "id": "south-landscaped-wedge",
+      "clip": "clip_1029",
+      "sourceBoundary": true,
+      "photo": "garden-arch",
+      "rotation": -11,
+      "focal": [
+        0.5,
+        0.55
+      ],
+      "name": "Landscaped wedge below plot 01",
+      "sourceRef": "PDF page 1, Landscaped wedge below plot 01; online image is illustrative",
+      "clearsRoadBackdrop": true
+    },
+    {
+      "id": "open-space-6400",
+      "clip": "clip_1140",
+      "parcel": "source-path-6206",
+      "photo": "flower-garden",
+      "rotation": 0,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "name": "6,400 sq ft open space",
+      "sourceRef": "PDF page 1, 6,400 sq ft open space; online image is illustrative"
+    },
+    {
+      "id": "open-space-127000",
+      "clip": "clip_1182",
+      "sourceBoundary": true,
+      "photo": "shaded-walk",
+      "rotation": -20,
+      "focal": [
+        0.5,
+        0.55
+      ],
+      "name": "1.27 lakh sq ft open space",
+      "sourceRef": "PDF page 1, 1.27 lakh sq ft open space; online image is illustrative",
+      "clearsRoadBackdrop": true
+    },
+    {
+      "id": "gardens-31183",
+      "parcel": "source-path-4748",
+      "photo": "garden-landscape",
+      "rotation": 0,
+      "focal": [
+        0.55,
+        0.55
+      ],
+      "name": "31,183 sq ft gardens",
+      "sourceRef": "PDF page 1, 31,183 sq ft gardens; online image is illustrative"
+    },
+    {
+      "id": "open-space-15700",
+      "parcel": "source-path-6224",
+      "photo": "park-path",
+      "rotation": 0,
+      "focal": [
+        0.5,
+        0.65
+      ],
+      "name": "15,700 sq ft open space",
+      "sourceRef": "PDF page 1, 15,700 sq ft open space; online image is illustrative"
+    }
+  ],
+  "details": {
+    "club-house": {
+      "src": "/project/gallery/club-house.webp",
+      "sourceRef": "PDF page 1, Club House brochure gallery crop"
+    },
+    "party-lawn": {
+      "src": "/project/landmarks/party-lawn.webp",
+      "areas": [
+        "party-lawn"
+      ],
+      "sourceRef": "PDF page 1, PARTY LAWN layout crop"
+    },
+    "statue-of-liberty": {
+      "src": "/project/landmarks/statue-of-liberty.webp",
+      "areas": [
+        "statue-of-liberty"
+      ],
+      "sourceRef": "PDF page 1, STATUE OF LIBERTY layout crop"
+    },
+    "taj-mahal": {
+      "src": "/project/landmarks/taj-mahal.webp",
+      "areas": [
+        "taj-mahal"
+      ],
+      "sourceRef": "PDF page 1, complete TAJ MAHAL grounds, 34,214 sq ft; drawing 4747"
+    },
+    "adventure-water-park": {
+      "src": "/project/landmarks/adventure-water-park.webp",
+      "areas": [
+        "adventure-park",
+        "water-park"
+      ],
+      "sourceRef": "PDF page 1, ADVENTURE PARK & WATER PARK layout crop"
+    },
+    "source-path-258": {
+      "src": "/project/gallery/water-park.webp",
+      "sourceRef": "PDF page 1, Water Park brochure gallery crop"
+    },
+    "source-path-1067": {
+      "src": "/project/online-amenities/garden-gazebo.webp",
+      "sourceRef": "Illustrative photo: Pexels / Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/wooden-gazebo-on-the-garden-12582102/",
+      "illustrative": true
+    },
+    "source-path-3694": {
+      "src": "/project/online-amenities/park-path.webp",
+      "sourceRef": "Illustrative photo: Pexels / Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/empty-pathway-between-lawn-and-trees-in-town-5142973/",
+      "illustrative": true
+    },
+    "source-path-6148": {
+      "src": "/project/online-amenities/garden-landscape.webp",
+      "sourceRef": "Illustrative photo: Nguyen Tien Thinh / Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/serene-garden-path-with-lush-greenery-and-flowers-35457218/",
+      "illustrative": true
+    },
+    "source-path-6206": {
+      "src": "/project/online-amenities/flower-garden.webp",
+      "sourceRef": "Illustrative photo: Bao Minh / Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/charming-garden-pathway-with-blooming-flowers-31182410/",
+      "illustrative": true
+    },
+    "source-path-4748": {
+      "src": "/project/online-amenities/garden-landscape.webp",
+      "sourceRef": "Illustrative photo: Nguyen Tien Thinh / Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/serene-garden-path-with-lush-greenery-and-flowers-35457218/",
+      "illustrative": true
+    },
+    "source-path-6224": {
+      "src": "/project/online-amenities/park-path.webp",
+      "sourceRef": "Illustrative photo: Pexels / Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/empty-pathway-between-lawn-and-trees-in-town-5142973/",
+      "illustrative": true
+    }
+  },
+  "photos": {
+    "park-lawn": {
+      "src": "/project/online-amenities/park-lawn.webp",
+      "downloadUrl": "https://images.pexels.com/photos/13282273/pexels-photo-13282273.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "sourceUrl": "https://www.pexels.com/photo/green-lawn-and-trees-in-a-park-13282273/",
+      "credit": "Petr Ganaj",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    "park-path": {
+      "src": "/project/online-amenities/park-path.webp",
+      "downloadUrl": "https://images.pexels.com/photos/5142973/pexels-photo-5142973.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "sourceUrl": "https://www.pexels.com/photo/empty-pathway-between-lawn-and-trees-in-town-5142973/",
+      "credit": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    "flower-walk": {
+      "src": "/project/online-amenities/flower-walk.webp",
+      "downloadUrl": "https://images.pexels.com/photos/12030380/pexels-photo-12030380.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "sourceUrl": "https://www.pexels.com/photo/a-long-paver-walkway-between-rows-of-beautiful-flowers-12030380/",
+      "credit": "Alex Quezada",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    "garden-arch": {
+      "src": "/project/online-amenities/garden-arch.webp",
+      "downloadUrl": "https://images.pexels.com/photos/28370134/pexels-photo-28370134.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "sourceUrl": "https://www.pexels.com/photo/a-walkway-with-a-archway-and-plants-28370134/",
+      "credit": "cami",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    "picnic-trees": {
+      "src": "/project/online-amenities/picnic-trees.webp",
+      "downloadUrl": "https://images.pexels.com/photos/17833731/pexels-photo-17833731.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "sourceUrl": "https://www.pexels.com/photo/green-trees-in-park-17833731/",
+      "credit": "Emanuel Prado",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    "garden-landscape": {
+      "src": "/project/online-amenities/garden-landscape.webp",
+      "downloadUrl": "https://images.pexels.com/photos/35457218/pexels-photo-35457218.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "sourceUrl": "https://www.pexels.com/photo/serene-garden-path-with-lush-greenery-and-flowers-35457218/",
+      "credit": "Nguyen Tien Thinh",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    "flower-garden": {
+      "src": "/project/online-amenities/flower-garden.webp",
+      "downloadUrl": "https://images.pexels.com/photos/31182410/pexels-photo-31182410.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "sourceUrl": "https://www.pexels.com/photo/charming-garden-pathway-with-blooming-flowers-31182410/",
+      "credit": "Bao Minh",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    "adventure-ropes": {
+      "src": "/project/online-amenities/adventure-ropes.webp",
+      "downloadUrl": "https://images.pexels.com/photos/11690089/pexels-photo-11690089.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "sourceUrl": "https://www.pexels.com/photo/kid-riding-a-bike-on-a-rope-11690089/",
+      "credit": "Maria Voskresenskaya",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    "garden-gazebo": {
+      "src": "/project/online-amenities/garden-gazebo.webp",
+      "downloadUrl": "https://images.pexels.com/photos/12582102/pexels-photo-12582102.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "sourceUrl": "https://www.pexels.com/photo/wooden-gazebo-on-the-garden-12582102/",
+      "credit": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    "shaded-walk": {
+      "src": "/project/online-amenities/shaded-walk.webp",
+      "downloadUrl": "https://images.pexels.com/photos/9533800/pexels-photo-9533800.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "sourceUrl": "https://www.pexels.com/photo/pathway-through-green-grass-and-trees-9533800/",
+      "credit": "Michael Telitsyn",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "illustrative": true
+    }
+  }
+}

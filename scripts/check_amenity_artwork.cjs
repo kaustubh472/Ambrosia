@@ -1,0 +1,47 @@
+const fs = require('node:fs')
+const path = require('node:path')
+const assert = require('node:assert/strict')
+const { createHash } = require('node:crypto')
+
+const root = path.resolve(__dirname, '..')
+const read = name => fs.readFileSync(path.join(root, name))
+const config = require('../src/data/amenity-artwork.json')
+const project = require('../public/project/features.json')
+const report = require('../public/project/extraction-report.json')
+const clips = new Set(report.artworkPaths.map(clip => clip.id))
+const parcels = new Map(project.parcels.map(parcel => [parcel.id, parcel]))
+const landmarks = new Set(project.landmarks.map(place => place.id))
+
+assert.equal(config.sourcePage, 1)
+assert.equal(createHash('sha256').update(read('public/project/source-layout.pdf')).digest('hex'), project.sourceSha256)
+assert.equal(config.layer, '/project/amenity-artwork.webp')
+assert.ok(read('public' + config.layer).length > 10000)
+const seen = new Set()
+for (const { id, clip, parcel, landmark, boundary, sourceDrawing, sourceBoundary, sourceRef } of config.areas) {
+  assert.ok(clip ? clips.has(clip) : parcel || (Number.isInteger(sourceDrawing) && boundary?.path), `Missing source boundary for ${id}`)
+  if (clip) assert.ok(!seen.has(clip), `Duplicate artwork clip ${clip}`)
+  assert.ok(parcel || landmark || sourceBoundary === true, `Missing map feature or source boundary for ${id}`)
+  assert.ok(sourceRef.startsWith('PDF page 1'), `Missing provenance for ${id}`)
+  if (parcel) assert.equal(parcels.get(parcel)?.featureKind, 'space')
+  if (landmark) assert.ok(landmarks.has(landmark))
+  if (clip) seen.add(clip)
+}
+assert.equal(config.areas.find(area => area.id === 'club-house')?.clip, 'clip_74')
+assert.equal(config.areas.find(area => area.parcel === 'source-path-972')?.clip, 'clip_48')
+assert.equal(config.areas.find(area => area.id === 'open-space-11420')?.clip, 'clip_23')
+assert.equal(config.areas.find(area => area.parcel === 'source-path-4389')?.id, 'gardens-across-canal')
+assert.ok(config.areas.some(area => area.parcel === 'source-path-6224'), 'Missing 15,700 sq ft open-space image')
+assert.ok(config.areas.some(area => area.parcel === 'source-path-4748'), 'Missing 31,183 sq ft garden image')
+assert.equal(config.areas.filter(area => area.photo).length, 14, 'Restore all 14 audited regions')
+for (const [id, photo] of Object.entries(config.photos)) {
+  assert.ok(read('public' + photo.src).length > 1000, `Missing local online photo ${id}`)
+  assert.equal(photo.illustrative, true)
+  assert.match(photo.sourceUrl, /^https:\/\/www\.pexels\.com\/photo\//)
+}
+assert.ok(project.gallery.some(item => item.id === 'dinosaur-park') && !landmarks.has('dinosaur-park'))
+for (const id of ['club-house', 'party-lawn', 'statue-of-liberty', 'taj-mahal', 'adventure-water-park']) {
+  assert.ok(config.details[id], `Missing brochure artwork for ${id}`)
+  assert.ok(read('public' + config.details[id].src).length > 1000)
+  assert.match(config.details[id].sourceRef, /PDF page 1/)
+}
+console.log(`PASS: ${config.areas.length} artwork areas and ${Object.keys(config.details).length} detail images`)

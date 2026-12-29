@@ -26,7 +26,7 @@ assert.equal(await evaluate(`document.querySelector('.selection-panel h2').textC
 assert.ok(await evaluate(`document.querySelector('.selection-body').textContent.includes('No Sector 6 inventory')`));
 await evaluate(`document.querySelector('.selection-panel header button').click();document.querySelector('path.source-parcel').dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}))`);await wait(200);
 assert.equal(await evaluate(`!!document.querySelector('.selection-body .detail-list, .selection-body .source-feature-ref')`),false);
-assert.equal(await evaluate(`document.querySelector('.selection-panel footer button').textContent`),'Book token');
+assert.equal(await evaluate(`!!document.querySelector('.selection-panel footer button')`),false);
 await evaluate(`document.querySelector('.selection-panel header button').click()`);
 assert.ok(await evaluate(`(()=>{const before=${saved},after=JSON.parse(localStorage.getItem('amh-local-v1'));return ['plots','bookings','sourceStatuses','role'].every(key=>JSON.stringify(before[key])===JSON.stringify(after[key]))})()`),'Source selections must preserve inventory, bookings and recorded statuses');
 await evaluate(`document.querySelector('[aria-label="Map layers"]').click()`);await wait(100);
@@ -48,4 +48,4 @@ for(const width of [320,390,767]){
  assert.ok(await evaluate(`(()=>{const p=document.querySelector('.selection-panel').getBoundingClientRect(),c=document.querySelector('.map-tools').getBoundingClientRect();return p.top>=c.bottom})()`));
  await evaluate(`document.querySelector('.selection-panel header button').click()`)
 }
-assert.deepEqual(errors,[]);console.log(`PASS: ${901+expectedSourceCount} plot outlines; landmarks; Sector 6; booking actions; independent layers; preserved saved data; desktop and 320/390/767px phones`);ws.close();
+assert.deepEqual(errors,[]);console.log(`PASS: ${901+expectedSourceCount} plot outlines; landmarks; Sector 6; preview booking protection; independent layers; preserved saved data; desktop and 320/390/767px phones`);ws.close();

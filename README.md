@@ -7,15 +7,22 @@ colors. Numbers and square-foot areas recovered from outlined text are searchabl
 by sector and plot, including queries such as `4-45`.
 
 All 362 supplied inventory records have map associations: 315 retain their
-original Sector 5 identities, and 47 use source-boundary aliases. Old source
-bookings, duplicate drawing aliases and reservations on former block outlines
-protect their associated plots from a second booking. Inventory areas and rates
-are retained separately from printed PDF areas.
+original Sector 5 identities, and 47 use source-boundary aliases. Inventory areas
+and rates are retained separately from printed PDF areas.
 
 Layers also provides amenity artwork, original PDF appearance, and an amenities
 gallery. A north compass matches the PDF orientation. Two source shapes have no
 printed plot number; three have missing or conflicting printed areas. Original
 numbering discrepancies are retained rather than silently renumbered.
+
+The **Amenity artwork** layer uses reviewed images from the supplied PDF in
+their original map positions. Open spaces without a confirmed image stay green
+and show their labels at close zoom. The gallery is kept separate from mapped
+locations. Rebuild the artwork with `python scripts/build_amenity_artwork.py`
+after changing its source manifest. Run `npm run check:amenity-artwork` to
+check the image files and map mask. `node scripts/check_amenity_browser.mjs`
+checks the layer, detail images, and gallery in Chrome with `playwright-core`
+available. `AMH_PLAYWRIGHT` and `AMH_CHROME` can override the test paths.
 
 To reproduce the deeper outline recognition with Windows English OCR installed:
 
@@ -40,16 +47,15 @@ with a parcel only when its anchor lies inside that boundary; text converted
 to vector outlines is preserved visually without guessing numeric values.
 Printed PDF areas are shown separately from inventory areas when available.
 
-Click a linked plot to see its recorded status. Available plots offer **Book
-token**, including in the collapsed phone panel. Plots without availability data default to Available at the owner's request.
-Explicit sold, token, pending approval and unavailable statuses are preserved.
-Source-boundary bookings use their unique PDF IDs even when plot numbers repeat. Token requests continue to use browser-local storage.
+Click a linked plot to see its recorded status. In the office workspace, an
+administrator verifies availability, area and price before a Sector 5 plot can
+accept a token request. The map preview keeps source-only plots unverified.
 
 Regenerate full-project assets with `python scripts/build_full_project.py`.
 Check area units and associations with `python scripts/check_project_areas.py`.
 With the local app on port 5199 and an isolated headless Chrome on port 9223,
 run `node scripts/check_map_token_browser.mjs` for desktop/mobile selection,
-status, area-layer, and token-form checks. It restores the QA browser's saved
+status and area-layer checks. It restores the QA browser's saved
 inventory after checking a sold plot.
 
 ## Run
@@ -59,7 +65,28 @@ npm install
 npm run dev -- --host 127.0.0.1 --port 5180
 ```
 
-Open http://127.0.0.1:5180/. `npm run build` checks TypeScript and produces a local production build. Supabase and Docker are not required for this version. Nothing is deployed.
+Open http://127.0.0.1:5180/. This starts the map preview. `npm run build` checks TypeScript and produces a local production build.
+
+## Sector 5 office bookings
+
+1. Install Docker Desktop or Podman and the [Supabase CLI](https://supabase.com/docs/guides/local-development/cli/getting-started). From the project folder, run `supabase start`, then `supabase status`. On an already running local stack, apply new migrations with `supabase migration up --local`.
+2. Copy `.env.example` to `.env.local`. Set `VITE_SUPABASE_ANON_KEY` to the local publishable or anon key shown by `supabase status`. Leave the URL at `http://127.0.0.1:54321` for testing on the host computer. Restart Vite after changing the file.
+3. In local Supabase Studio, create accounts under **Authentication → Users** and mark their emails confirmed. Use individual passwords. In the Studio SQL editor, grant each account a role with its Auth user ID:
+
+   ```sql
+   insert into public.amh_staff (user_id, role)
+   values ('<admin-user-uuid>', 'admin'), ('<salesperson-user-uuid>', 'sales');
+   ```
+
+   Set the staff row’s `active` value to `false` to remove office access. Public sign-up is disabled. After the first administrator signs in, **More → Staff accounts** creates further logins, changes roles and disables access inside the app, so the SQL above is only needed to bootstrap the first administrator.
+4. Sign in from **Requests** or **Account**. The 315 Sector 5 inventory matches start unverified. Before verifying any plot, reconcile its status with the current office records and any earlier browser bookings. Set ineligible plots to **Unavailable**. Workbook areas are suggestions until checked. Plot 906 needs an independently verified individual area.
+5. For an office pilot, serve the built app and Supabase API using trusted HTTPS on the office network. Use that HTTPS API address as `VITE_SUPABASE_URL` before building. Keep Studio, PostgreSQL and privileged keys on the host. Open the same office app address from both staff devices. The app refreshes shared availability every few seconds. Test one verified plot with two salesperson accounts by opening the form on both devices and submitting both requests. One request should succeed. Then test manager approval and release. Only use test customer details during this check.
+
+The database holds a plot when the first request is accepted and records its quoted price. Sales staff can see their own requests, and admins can review all requests. Approval confirms the token was received. Release and rejection require a reason. Sale confirmation requires an agreement reference. Payments are recorded manually.
+
+Receipt images are optional: the booking form compresses a JPG/PNG/WebP receipt and stores it in the private `receipts` bucket, and admins and the requesting salesperson can open it from Requests. Availability changes are pushed with Realtime (plots table only — private booking data is never broadcast) and the periodic refresh remains as a fallback. Administrators can download CSV reports from the Requests screen — token receipts, agreed sale values, overdue follow-ups, inventory and salesperson activity — with token receipts and agreed sale values kept as separate files. Verified plots can also record facing, adjoining road width and corner/park-facing flags; anything unconfirmed stays “Not verified” in details and reports.
+
+Run `node scripts/check_shared_booking.mjs` to exercise the SQL against embedded PostgreSQL (`@electric-sql/pglite` is a dev dependency); it covers exclusive holds, quote history, verified plot details, receipt folder rules and the staff administration lifecycle. Run `node scripts/check_office_browser.mjs` with `playwright-core` and Chrome to check the screens against a simulated office API (both packages are dev dependencies). `AMH_PGLITE`, `AMH_PLAYWRIGHT` and `AMH_CHROME` can point to alternative installations and Chrome paths.
 
 ## Digital layout
 
@@ -83,9 +110,9 @@ Handwritten sector identification, OCR values, grouped plot ranges and units req
 
 ## Local data
 
-Inventory and requests persist in browser storage under `amh-local-v1`. Source boundary updates are attached on load while retaining customer bookings and status edits. There are 362 workbook entries overall; Sector 5 initially has 314 Available and one Unverified area (906).
+Historical browser inventory and requests persist under `amh-local-v1`. In map preview, **More → Download browser backup** exports them. **Restore browser backup** validates a JSON backup and previews its contents before replacing the browser records. Export any browser records needed for reconciliation before connecting the office database.
 
-**More ? Download backup** exports browser data. Back up before clearing browser storage. The demo-role selector previews sales/admin workflows; it is not secure authentication. Local requests do not collect payments, upload receipts, or offer shared multiuser concurrency. Supabase remains future work.
+For the office pilot, use PostgreSQL’s `pg_dump --format=custom` against the local database connection shown by `supabase status`. Keep the full dump, including Auth users and AMH tables, in a restricted backup folder. Test `pg_restore` on an isolated Supabase instance with the same versions and confirm that staff can sign in and see the expected plot, booking and audit records before relying on the backup. The browser backup holds preview data only.
 
 ## Reproduce the source audit
 
@@ -107,6 +134,7 @@ Outputs include the digital SVG maps, coordinate metadata, original source paths
 
 ## Validation
 
+- The **Plot dimensions (ft)** layer displays reviewed measurements at close zoom when they fit beside existing labels. Selected plots retain a dimension callout at every zoom, and details default to converted feet with original metres available. Coverage is currently 133 Sector 3 plots; other plots explicitly show that dimensions are unavailable. `node scripts/check_dimensions_browser.mjs` checks fitting, area-label collisions, source/inventory selection, conversions, grouped and irregular formulas, layer controls, missing data and mobile layouts using the local server/CDP browser described below.
 - Plot-area labels fit within their own rotated source polygons, with per-plot clipping. `src/data/road-label-reviews.json` retains 53 visually checked road names omitted by PDF text extraction because they were converted to outlines. Run `node scripts/check_label_map_browser.mjs` with the local server and CDP browser described below to check label bounds, neighbourhood road names and layer controls.
 - Full-project roads use joined PDF vector footprints, including Sector 5's tiled grey road pattern. Source edge ink is covered before smoothing; exact plots, spaces, amenities and canal outlines are excluded last. Roads are not extended from labels. `python scripts/build_full_project.py` rebuilds both the static and interactive road surfaces (requires Shapely).
 - Run `python scripts/check_road_geometry.py` for source coverage, preserved endings, plot exclusions and road/plot edge contact across all five sectors. With the dev server on port 5199 and Chrome CDP on 9223, `node scripts/check_road_map_browser.mjs` checks close zoom around plots 82/81, sector 6, selection and labels; screenshots are saved in `.cache/road-*.png`.

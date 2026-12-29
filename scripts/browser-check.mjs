@@ -14,11 +14,8 @@ await evaluate(`document.querySelector('.panel-expand').click()`);await wait(300
 assert.equal(await evaluate(`document.querySelector('.panel-expand').getAttribute('aria-expanded')`),'true');
 console.log('expanded phone',await evaluate(`({panel:document.querySelector('.selection-panel').getBoundingClientRect().toJSON(),controls:document.querySelector('.map-tools').getBoundingClientRect().toJSON(),scroll:document.querySelector('.selection-body').scrollHeight>document.querySelector('.selection-body').clientHeight})`));
 await fs.writeFile('.cache/map-phone-expanded.png',Buffer.from((await send('Page.captureScreenshot',{format:'png'})).data,'base64'));
-await evaluate(`document.querySelector('.selection-panel>footer button').click()`);await wait(200);
-assert.equal(await evaluate(`document.querySelector('[role=dialog]').getAttribute('aria-modal')`),'true');
-assert.equal(await evaluate(`document.querySelector('[role=dialog] input').value`),'');
-await evaluate(`document.querySelector('[aria-label="Close dialog"]').click()`);await wait(150);
-assert.equal(await evaluate(`!!document.querySelector('.selection-panel')`),false);
+assert.equal(await evaluate(`!!document.querySelector('.selection-panel>footer button')`),false);
+await evaluate(`document.querySelector('[aria-label="Close plot details"]').click()`);
 for(const text of ['Fit project','Fit sector 5']){await evaluate(`Array.from(document.querySelectorAll('.map-fit-controls button')).find(b=>b.textContent.includes('${text}')).click()`);await wait(300);assert.equal(await evaluate(`document.querySelectorAll('path.leaflet-interactive[role=button]:not(.source-parcel):not(.source-space)').length`),901)}
 await evaluate(`(()=>{const i=document.querySelector('[aria-label="Search sector and plot number"]');Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(i,'3-81');i.dispatchEvent(new Event('input',{bubbles:true}))})()`);await wait(250);
 assert.ok(await evaluate(`document.querySelector('.map-search-results').textContent.includes('Sector 3')`));
@@ -46,5 +43,5 @@ assert.equal(await evaluate(`matchMedia('(prefers-reduced-motion:reduce)').match
 await evaluate(`document.querySelector('.map-fit-controls button').click()`);await wait(100);
 assert.equal(await evaluate(`document.querySelectorAll('path.leaflet-interactive[role=button]:not(.source-parcel):not(.source-space)').length`),901);
 assert.deepEqual(errors,[]);
-console.log('PASS: desktop/phone layouts, keyboard parcel selection, 901 parcels after both fits, expandable details, modal booking, cross-sector search and correct source measurements');ws.close();
+console.log('PASS: desktop/phone layouts, keyboard parcel selection, 901 parcels after both fits, expandable details, read-only preview, cross-sector search and correct source measurements');ws.close();
 

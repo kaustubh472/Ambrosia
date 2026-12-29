@@ -1,23 +1,22 @@
 import { useState } from 'react'
+import { MapPin } from 'lucide-react'
+import artwork from '../data/amenity-artwork.json'
 
-const artwork: Record<string, string> = {
-  'club-house': '/project/landmarks/club-house.jpg',
-  'party-lawn': '/project/landmarks/party-lawn.jpg',
-  'statue-of-liberty': '/project/landmarks/statue-of-liberty.jpg',
-  'taj-mahal': '/project/landmarks/taj-mahal.jpg',
-  'adventure-water-park': '/project/landmarks/adventure-water-park.jpg',
-}
-
-export function landmarkArtwork(id: string) {
-  return artwork[id]
-}
+const details: Record<string, { src: string; sourceRef: string; sourceUrl?: string; illustrative?: boolean }> = artwork.details
+const landmarkForSpace = new Map(artwork.areas.flatMap(area=>
+  'parcel' in area && 'landmark' in area && area.parcel && area.landmark ? [[area.parcel, area.landmark]] : []))
 
 export function LandmarkArtwork({ id, name, compact = false }: { id: string; name: string; compact?: boolean }) {
-  const [failed, setFailed] = useState(false)
-  const src = landmarkArtwork(id)
-  return <figure className={`landmark-artwork ${compact ? 'is-compact' : ''} ${failed || !src ? 'is-unavailable' : ''}`}>
-    {src && <img src={src} alt={`${name} — project brochure artwork`} loading="lazy" onError={() => setFailed(true)} />}
-    <figcaption>Project brochure artwork.</figcaption>
-    <span className="landmark-artwork-fallback" role="img" aria-label={`${name} artwork unavailable`}>Artwork unavailable</span>
+  const [failedImage, setFailedImage] = useState<string>()
+  const detail = details[id] ?? details[landmarkForSpace.get(id) ?? '']
+
+  if (compact) return <span className="amenity-search-icon" aria-hidden="true"><MapPin size={18}/></span>
+
+  if (!detail || failedImage === id) return null
+  return <figure className="landmark-artwork project-brochure-artwork">
+    <img src={detail.src} alt={`${name}, ${detail.illustrative ? 'illustrative amenity photo' : 'artwork from the project brochure'}`} loading="lazy" onError={() => setFailedImage(id)} />
+    <figcaption>
+      <a href={detail.sourceUrl ?? '/project/source-layout.pdf#page=1'} target="_blank" rel="noreferrer" title={detail.sourceRef}>{detail.illustrative ? 'Illustrative photo · source & credit' : 'Project brochure artwork'}</a>
+    </figcaption>
   </figure>
 }

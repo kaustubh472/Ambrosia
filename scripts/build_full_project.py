@@ -197,7 +197,7 @@ LANDMARKS=[
  dict(id='club-house',name='Club House',kind='clubhouse',anchor=[1232,435],labelSource='CLUB HOUSE AREA',sourceLabelAnchor=[1154.05,503.25],areaClip=[1067.8,338.9,1427.1,536.1],priority=1),
  dict(id='party-lawn',name='Party Lawn',kind='lawn',anchor=[1038,462],labelSource='PARTY LAWN',sourceLabelAnchor=[1040.7,487.45],priority=2),
  dict(id='statue-of-liberty',name='Statue of Liberty',kind='monument',anchor=[925,1245],labelSource='STATUE OF / LIBERTY',sourceLabelAnchor=[846.1,1201.75],areaClip=[776.1,1031.2,1038,1432.9],priority=1),
- dict(id='taj-mahal',name='Taj Mahal',kind='monument',anchor=[2237,1770],labelSource='TAJ MAHAL',sourceLabelAnchor=[2238.25,1814.2],areaClip=[2190,1700,2310,1830],priority=1),
+ dict(id='taj-mahal',name='Taj Mahal',kind='monument',anchor=[2237,1770],labelSource='TAJ MAHAL',sourceLabelAnchor=[2238.25,1814.2],areaClip=[2183.3943,1735.1968,2317.978,1897.0688],priority=1),
  dict(id='adventure-water-park',name='Adventure Park & Water Park',kind='waterpark',anchor=[1850,1610],labelSource='ADVENTURE PARK & WATER PARK',sourceLabelAnchor=[1817.5,1611.55],areaClip=[1765.7,1494.9,1995.1,1694.8],priority=1),
 ]
 for drawing_index,name,identity in [(1603,'Electrical substation','electrical-substation'),(4892,'Water treatment plant','water-treatment-plant')]:
@@ -254,6 +254,16 @@ def svg_file(name,body):
  (OUT/name).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><title>Full project source-derived {html.escape(name)}</title>'+body+'</svg>',encoding='utf-8')
 from pdf_artwork import build_artwork
 artwork,gallery=build_artwork(PAGE,svg,by_id,parents,road_sizes,candidates,road_paths,water_paths,OUT)
+# The western road texture is a backdrop beneath these source-clipped amenities.
+# Preserve the reviewed holes when rebuilding the complete map from the PDF.
+amenity_config=json.loads((ROOT/'src/data/amenity-artwork.json').read_text(encoding='utf-8'))
+for area in amenity_config['areas']:
+ if area.get('boundary') and area.get('landmark'):
+  space_paths=[p for p in space_paths if p['id']!=area['landmark']]
+  space_paths.append(dict(area['boundary'],id=area['landmark'],sourceRef=area['sourceRef']))
+ if area.get('clearsRoadBackdrop'):
+  clip=next(clip for clip in artwork if clip['id']==area['clip'])
+  space_paths.append(dict(clip,id='amenity-'+area['clip'],sourceRef=area['sourceRef']))
 road_texture=base64.b64encode((OUT/'road-asphalt.webp').read_bytes()).decode('ascii')
 road_svg=[f'<defs><pattern id="road-asphalt" patternUnits="userSpaceOnUse" width="48" height="48"><image href="data:image/webp;base64,{road_texture}" width="48" height="48" preserveAspectRatio="none"/></pattern></defs>']
 from road_geometry import joined_roads, svg_path
@@ -291,6 +301,8 @@ from extract_roads import extract
 extract('project-roads','layout-full.jpg',True)
 import shutil
 shutil.copyfile(SOURCE,OUT/'source-layout.pdf')
+from build_amenity_artwork import build_reviewed_artwork
+build_reviewed_artwork()
 print(json.dumps(report['counts'],indent=2))
 import subprocess,sys
 subprocess.run([sys.executable,str(ROOT/'scripts/build_sector_audit.py')],check=True)

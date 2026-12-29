@@ -71,8 +71,8 @@
       "name": "Taj Mahal",
       "kind": "monument",
       "anchor": [
-        2237,
-        1770
+        2233,
+        1867
       ],
       "labelSource": "TAJ MAHAL",
       "sourceLabelAnchor": [
@@ -80,13 +80,13 @@
         1814.2
       ],
       "areaClip": [
-        2190,
-        1700,
-        2310,
-        1830
+        2183.3943,
+        1735.1968,
+        2317.978,
+        1897.0688
       ],
       "priority": 1,
-      "sourceRef": "PDF page 1, TAJ MAHAL; marker visually located within source artwork",
+      "sourceRef": "PDF page 1, TAJ MAHAL; marker located at the garden entry, clear of the inset monument photo",
       "review": "source-position-reviewed",
       "description": "Shown in the supplied project layout. Construction and operating status are not verified."
     },
