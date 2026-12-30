@@ -26,6 +26,30 @@ export function useSharedBooking() {
   const [state, setState] = useState<Snapshot | null>(null)
   const [error, setError] = useState('')
   const [revision, setRevision] = useState(0)
+  // Public availability feed: visitors (not signed in) still see booked/available per plot.
+  const [publicPlots, setPublicPlots] = useState(new Map<string, { status: PlotStatus; area: number | null; rate: number | null }>())
+  const [publicDimensions, setPublicDimensions] = useState(new Map<string, { a: number; b: number }>())
+  useEffect(() => {
+    const client = supabase
+    if (!client) return
+    let alive = true
+    let timer: ReturnType<typeof setTimeout>
+    async function poll() {
+      if (!client) return
+      try {
+        const [plotsRes, dimsRes] = await Promise.all([
+          client.from('amh_plots').select('id,status,area,rate'),
+          client.from('amh_dimensions').select('plot_id,dim_a_ft,dim_b_ft'),
+        ])
+        if (!alive || plotsRes.error || dimsRes.error) return
+        setPublicPlots(new Map((plotsRes.data ?? []).map(p => [p.id, { status: p.status as PlotStatus, area: p.area as number | null, rate: p.rate as number | null }])))
+        setPublicDimensions(new Map((dimsRes.data ?? []).map(d => [d.plot_id, { a: d.dim_a_ft as number, b: d.dim_b_ft as number }])))
+      } catch { /* public feed — ignore transient errors */ }
+      if (alive) timer = setTimeout(poll, 4000)
+    }
+    void poll()
+    return () => { alive = false; clearTimeout(timer) }
+  }, [])
   const refresh = useCallback(() => setRevision(value => value + 1), [])
 
   useEffect(() => {
@@ -103,8 +127,15 @@ export function useSharedBooking() {
     return result.data as SharedStaff[] | SharedStaff
   }
 
+  const bookPublic = useCallback(async (input: { plot_id: string; customer: string; phone: string; token: number; rate: number; area?: number | null; payment_ref?: string }) => {
+    if (!supabase) throw new Error('Booking is unavailable.')
+    const res = await supabase.rpc('amh_public_book', { input })
+    const body = res.data as { error?: string } | null
+    if (body?.error) throw new Error(body.error)
+    return body
+  }, [])
   const snapshot = user && state?.user === user && !error ? state : null
-  return { session, snapshot, error: user ? error : '', command, staffAdmin, refresh }
+  return { session, snapshot, error: user ? error : '', command, staffAdmin, refresh, publicPlots, publicDimensions, bookPublic }
 }
 
 export type SharedBooking = ReturnType<typeof useSharedBooking>
