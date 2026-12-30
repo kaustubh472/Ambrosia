@@ -6,7 +6,7 @@ import { validCorrection } from './plotDetails'
 import type { PlotCorrections } from './plotDetails'
 
 export type Booking = { id:string; plotId:string; sourceLabel?:string; sourceRef?:string; customer:string; phone:string; token:number; due:string; created:string; status:'pending_approval'|'token_taken'|'sold'|'rejected'|'released'; paidOn?:string; paymentRef?:string; quotedTotal?:number; note?:string; salesperson?:string }
-export type LocalData = { plots:Plot[]; bookings:Booking[]; sourceStatuses:Record<string,PlotStatus>; plotCorrections:PlotCorrections; availableDefaultsApplied:boolean; role:'admin'|'sales'; activeSector:number }
+export type LocalData = { plots:Plot[]; bookings:Booking[]; sourceStatuses:Record<string,PlotStatus>; plotCorrections:PlotCorrections; dimensionOverrides:Record<string,{a:number;b:number;kind?:'manual'|'estimated'|'placeholder';updated?:string}>; availableDefaultsApplied:boolean; role:'admin'|'sales'; activeSector:number }
 export function sourceStatus(statuses:Record<string,PlotStatus>,id:string,parentId?:string,aliasIds:string[]=[]):PlotStatus{
  const inherited=[...(parentId?[statuses[parentId]]:[]),...aliasIds.map(alias=>statuses[alias])]
  const recorded=[statuses[id],...inherited].filter(Boolean)
@@ -86,7 +86,15 @@ function mergeLocalData(saved: Partial<LocalData>): LocalData {
     const correction=validCorrection(value)
     if(Object.keys(correction).length)plotCorrections[id]=correction
   }
-  return { plots,bookings:Array.isArray(saved.bookings)?saved.bookings:[],sourceStatuses,plotCorrections,availableDefaultsApplied:true,role:saved.role === 'admin'?'admin':'sales',activeSector:[1,2,3,4,5].includes(saved.activeSector??0)?saved.activeSector!:5 }
+  const dimensionOverrides:LocalData['dimensionOverrides']={}
+  if(saved.dimensionOverrides&&typeof saved.dimensionOverrides==='object')for(const [id,entry] of Object.entries(saved.dimensionOverrides)){
+    if(!plotIdentity.test(id)||!entry||typeof entry!=='object')continue
+    const a=Number(entry.a),b=Number(entry.b)
+    if(!(a>0)||!(b>0))continue
+    const kind=entry.kind
+    dimensionOverrides[id]={a,b,kind:kind==='estimated'||kind==='placeholder'||kind==='manual'?kind:undefined,updated:typeof entry.updated==='string'?entry.updated:undefined}
+  }
+  return { plots,bookings:Array.isArray(saved.bookings)?saved.bookings:[],sourceStatuses,plotCorrections,dimensionOverrides,availableDefaultsApplied:true,role:saved.role === 'admin'?'admin':'sales',activeSector:[1,2,3,4,5].includes(saved.activeSector??0)?saved.activeSector!:5 }
 }
 export const labels = {available:'Available',pending_approval:'Pending approval',token_taken:'Token taken',sold:'Sold',unverified:'Unverified',unavailable:'Unavailable'}
 export const plainLabels:Record<PlotStatus,string>={available:'Available',pending_approval:'Booked — pending approval',token_taken:'Booked — token taken',sold:'Sold',unverified:'Not set up',unavailable:'Not available'}
@@ -122,6 +130,13 @@ export function parseBrowserBackup(text: string): LocalData {
       (booking.quotedTotal != null && (typeof booking.quotedTotal !== 'number' || !Number.isFinite(booking.quotedTotal) || booking.quotedTotal <= 0))
     ) throw new Error('The backup contains an invalid or duplicate booking.')
     bookingIds.add(booking.id)
+  }
+  if (value.dimensionOverrides != null) {
+    if (!isObject(value.dimensionOverrides)) throw new Error('The backup contains invalid dimension overrides.')
+    for (const [id, entry] of Object.entries(value.dimensionOverrides)) {
+      if (!plotIdentity.test(id) || !isObject(entry) || !Number.isFinite(Number((entry as { a?: unknown }).a)) || Number((entry as { a?: unknown }).a) <= 0 ||
+        !Number.isFinite(Number((entry as { b?: unknown }).b)) || Number((entry as { b?: unknown }).b) <= 0) throw new Error('The backup contains invalid dimension overrides.')
+    }
   }
   const sourceStatuses = value.sourceStatuses
   if (sourceStatuses != null && (!isObject(sourceStatuses) || Object.entries(sourceStatuses).some(([id, status]) => !plotIdentity.test(id) || typeof status !== 'string' || !Object.hasOwn(labels, status)))) {

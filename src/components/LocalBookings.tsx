@@ -7,7 +7,7 @@ import { indiaDate, inr } from '../lib/sharedBooking'
 import type { PlotStatus } from '../types'
 import { Sheet } from './Sheet'
 
-export type LocalPlotShape = { id: string; number: number; status: PlotStatus; area: number | null; rate?: number | null; facing?: string | null }
+export type LocalPlotShape = { id: string; sector?: number; number: number; status: PlotStatus; area: number | null; rate?: number | null; facing?: string | null }
 
 // Browser bookings reuse the office form fields and rules without the office database:
 // verification gates booking, and the request lifecycle matches Requests in the office.

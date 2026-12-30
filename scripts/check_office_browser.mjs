@@ -19,6 +19,7 @@ async function makePage(user, viewport) {
     const reply = (json, status = 200) => route.fulfill({ status, json, headers: { 'access-control-allow-origin': '*' } })
     if (pathname === '/auth/v1/token') return reply({ access_token: token(user), refresh_token: `test-${user}`, token_type: 'bearer', expires_in: 3600, user: { id: user, email: `${user}@example.test` } })
     if (pathname.endsWith('/amh_staff')) return reply([{ role: user === fakeUsers.admin ? 'admin' : 'sales' }])
+      if (pathname.endsWith('/amh_dimensions')) return reply([])
     if (pathname.endsWith('/amh_plots')) return reply([plot])
     if (pathname.endsWith('/amh_bookings')) return reply(bookings.filter(booking => user === fakeUsers.admin || booking.owner === user))
     if (pathname.endsWith('/amh_audit')) return reply([])

@@ -2,6 +2,9 @@ import assert from 'node:assert/strict'
 import { spawn } from 'node:child_process'
 import fs from 'node:fs'
 
+process.env.VITE_SUPABASE_URL = ''
+process.env.VITE_SUPABASE_ANON_KEY = ''
+
 const { createServer } = await import('vite')
 const { chromium } = await import(process.env.AMH_PLAYWRIGHT ?? 'playwright-core')
 

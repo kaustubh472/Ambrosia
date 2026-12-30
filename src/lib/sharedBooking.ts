@@ -11,8 +11,9 @@ export type SharedRequest = {
   salesperson?: string | null; receipt_path?: string | null; created_at?: string | null
 }
 export type SharedStaff = { user_id: string; email: string; role: StaffRole; active: boolean }
+export type SharedDimension = { plot_id: string; dim_a_ft: number; dim_b_ft: number }
 type AuditNote = { id: number; actor: string; plot_id: string; booking_id: string | null; action: string; before_value: unknown; after_value: unknown; note: string | null; created_at: string }
-type Snapshot = { user: string; role: StaffRole | null; plots: SharedPlot[]; requests: SharedRequest[]; notes: AuditNote[]; staff: SharedStaff[] }
+type Snapshot = { user: string; role: StaffRole | null; plots: SharedPlot[]; requests: SharedRequest[]; notes: AuditNote[]; staff: SharedStaff[]; dimensions: SharedDimension[] }
 
 export const sharedConfigured = Boolean(supabase)
 export const inr = (amount: number) => amount.toLocaleString('en-IN', { style: 'currency', currency: 'INR' })
@@ -60,18 +61,19 @@ export function useSharedBooking() {
         const profile = await client.from('amh_staff').select('role').eq('user_id', user).abortSignal(abort.signal).maybeSingle()
         if (profile.error) throw profile.error
         const role = (profile.data?.role ?? null) as StaffRole | null
-        const [plots, requests, notes, staff] = role ? await Promise.all([
+        const [plots, requests, notes, staff, dimensions] = role ? await Promise.all([
           client.from('amh_plots').select('id,area,rate,total,status,facing,road_width_ft,corner,park_facing').abortSignal(abort.signal),
           client.from('amh_bookings').select('id,plot_id,customer,phone,token,due,paid_on,payment_ref,quoted_total,status,salesperson,receipt_path,created_at').order('created_at', { ascending: false }).abortSignal(abort.signal),
           role === 'admin' ? client.from('amh_audit').select('id,actor,plot_id,booking_id,action,before_value,after_value,note,created_at').order('id', { ascending: false }).limit(200).abortSignal(abort.signal) : null,
           role === 'admin'
             ? client.rpc('amh_staff_admin', { command: 'list', input: {} }).abortSignal(abort.signal).then(r => r.error ? [] as SharedStaff[] : (r.data ?? []) as SharedStaff[])
             : Promise.resolve([] as SharedStaff[]),
-        ]) : [null, null, null, [] as SharedStaff[]]
-        const failure = plots?.error ?? requests?.error ?? notes?.error
+          client.from('amh_dimensions').select('plot_id,dim_a_ft,dim_b_ft').abortSignal(abort.signal),
+        ]) : [null, null, null, [] as SharedStaff[], null]
+        const failure = plots?.error ?? requests?.error ?? notes?.error ?? dimensions?.error
         if (failure) throw failure
         if (!abort.signal.aborted) {
-          const next = { user, role, plots: (plots?.data ?? []) as SharedPlot[], requests: (requests?.data ?? []) as SharedRequest[], notes: (notes?.data ?? []) as AuditNote[], staff }
+          const next = { user, role, plots: (plots?.data ?? []) as SharedPlot[], requests: (requests?.data ?? []) as SharedRequest[], notes: (notes?.data ?? []) as AuditNote[], staff, dimensions: (dimensions?.data ?? []) as SharedDimension[] }
           setState(previous => JSON.stringify(previous) === JSON.stringify(next) ? previous : next)
           setError(role ? '' : 'This account needs office access from an administrator.')
         }
