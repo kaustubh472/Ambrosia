@@ -7,6 +7,8 @@
     "dev": "vite --host 0.0.0.0",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
+    "serve": "node scripts/shared-server.mjs",
+    "share": "node scripts/share.mjs",
     "typecheck": "tsc -b",
     "check:amenity-artwork": "node scripts/check_amenity_artwork.cjs && python scripts/check_amenity_artwork_images.py"
   },

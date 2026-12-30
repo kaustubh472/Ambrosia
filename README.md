@@ -67,6 +67,25 @@ npm run dev -- --host 127.0.0.1 --port 5180
 
 Open http://127.0.0.1:5180/. This starts the map preview. `npm run build` checks TypeScript and produces a local production build.
 
+## Bookings in map preview
+
+Without the office database, Requests works on this device. Switch **More → Map preview
+permissions** to **Map editor** to verify a plot's availability, area, rate and facing —
+the same gate the office applies before a plot accepts a token. Verified plots show
+**Book token**; the request holds the plot as **Pending approval** on the map, and the
+Map editor approves it, rejects it with a reason, releases it with a refund outcome,
+confirms the sale with an agreement reference, or reverses a sale. Viewers can withdraw
+their own pending requests and see the booking history on the plot. Everything stays in
+this browser, travels with **Download browser backup**, and never reaches the office
+database. Anyone on this device can click a plot and choose **Book this plot** — even
+outlines without an inventory record (booking creates their record with the printed
+area). Set an optional rate during booking or verify it later as Map editor. The map
+switches to availability colors on the first booking so booked plots stand out, and
+records travel with **Download browser backup** without ever reaching the office. For a public link, run `npm run share` — it serves the shared room from this Mac and prints an https link every device can open (manager actions need the room PIN)
+database. Run
+`AMH_CHROME="<chrome path>" node scripts/check_local_booking_browser.mjs` to exercise
+the whole browser-booking lifecycle end to end.
+
 ## Office bookings
 
 1. Install Docker Desktop or Podman and the [Supabase CLI](https://supabase.com/docs/guides/local-development/cli/getting-started). From the project folder, run `supabase start`, then `supabase status`. On an already running local stack, apply new migrations with `supabase migration up --local`.

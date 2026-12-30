@@ -7,13 +7,14 @@ import { labels } from '../lib/localStore'
 import type { PlotStatus } from '../types'
 import { parcelArea,parcelNumber } from '../lib/plotDetails'
 import { MeasurementDetails } from './MeasurementDetails'
-export function SourceFeaturePanel({selection,onClose,status='unverified',salesActions,onEdit}:{selection:SourceSelection;onClose:()=>void;status?:PlotStatus;salesActions?:ReactNode;onEdit?:()=>void}){
+export function SourceFeaturePanel({selection,onClose,status='unverified',statusLine,salesActions,onEdit}:{selection:SourceSelection;onClose:()=>void;status?:PlotStatus;statusLine?:ReactNode;salesActions?:ReactNode;onEdit?:()=>void}){
  const utility=selection.kind==='parcel'&&(selection.parcel.featureKind==='utility'||selection.parcel.featureKind==='space')
  const title=selection.kind==='landmark'?selection.landmark.name:selection.kind==='sector'?`Sector ${selection.sector.id}`:selection.parcel.displayName??(parcelNumber(selection.parcel)!==null?`Plot ${parcelNumber(selection.parcel)}`:'Plot')
  const source=selection.kind==='landmark'?selection.landmark.sourceRef:selection.kind==='sector'?selection.sector.sourceRef:selection.parcel.sourceRef
  const id=selection.kind==='landmark'?selection.landmark.id:selection.kind==='sector'?String(selection.sector.id):selection.parcel.id
  return <DetailPanel id={`${selection.kind}-${id}`} title={title} eyebrow={selection.kind==='landmark'?'PROJECT LANDMARK':selection.kind==='parcel'&&selection.parcel.sector?`SECTOR ${selection.parcel.sector}`:'PROJECT MAP'} summary={utility?(selection.kind==='parcel'&&selection.parcel.featureKind==='space'?'Project amenity':'Project utility'):selection.kind==='parcel'?<span className={`badge ${status}`} role="status">{labels[status]}</span>:selection.kind==='sector'?'Source-labelled area':'Position checked against the supplied layout'} onClose={onClose} footer={salesActions||onEdit?<div className="plot-detail-actions">{salesActions}{onEdit&&<button className="secondary full" onClick={onEdit}>Edit plot details</button>}</div>:undefined}>
  <div className="source-feature-heading"><MapPin size={28}/><h3>{title}</h3></div>
+ {statusLine}
  {selection.kind==='parcel'&&parcelArea(selection.parcel)!=null&&<div className="area-display"><strong>{parcelArea(selection.parcel)!.toLocaleString('en-IN')}</strong><span>sq ft</span></div>}
  {selection.kind==='parcel'&&!utility&&<MeasurementDetails key={selection.parcel.id} plot={{sector:selection.parcel.sector??0,number:parcelNumber(selection.parcel)??0,area:parcelArea(selection.parcel)}}/>}
  {selection.kind==='parcel'&&selection.parcel.featureKind==='space'&&<LandmarkArtwork id={selection.parcel.id} name={title}/>}
